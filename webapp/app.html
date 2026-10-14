@@ -3,7 +3,17 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <script>
+        (() => {
+            const preference = new URLSearchParams(location.search).get('theme');
+            const theme = preference === 'dark' || preference === 'light' ? preference
+                : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.dataset.theme = theme;
+            document.documentElement.style.colorScheme = theme;
+        })();
+    </script>
+    <style>html{background:#f3f0e8}html[data-theme="dark"]{background:#20211f}</style>
     <title>Diclo — Entraînement Oral & Découpage Audio</title>
     <meta name="description"
         content="Entraînez votre prononciation anglaise avec Diclo. Alignement texte-audio synchronisé mot à mot, auto-pause adaptative, enregistrement vocal comparatif.">
@@ -17,22 +27,23 @@
     <meta property="og:type" content="website">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" as="style">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-    </noscript>
+    <link rel="preload" href="fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="design-system.css">
+    <link rel="stylesheet" href="app-design.css">
+    <script src="design-system.js" defer></script>
 </head>
 
 <body>
+    <a class="skip-link" href="#app-main">Aller au contenu</a>
 
     <!-- ============================================
          TOP BAR
     ============================================ -->
     <header class="topbar" id="topbar">
         <div class="topbar-left">
-            <a href="index.html" class="topbar-logo" title="Retour à l'accueil">Diclo</a>
+            <a href="index.html" class="topbar-logo brand" title="Retour à l'accueil"><span class="logo-slot" data-asset-slot="logo" aria-hidden="true"></span><span>Diclo<span class="brand-dot">.</span></span></a>
         </div>
         <div class="topbar-tabs">
             <button class="topbar-tab active" data-target="panel-shadowing"
@@ -40,6 +51,7 @@
             <button class="topbar-tab" data-target="panel-decoupage" id="tab-mode-decoupage">Découpage</button>
         </div>
         <div class="topbar-right">
+            <button type="button" class="theme-toggle" aria-label="Changer de thème" title="Changer de thème"><span aria-hidden="true">◐</span></button>
             <button class="topbar-icon" id="btn-open-shortcuts" title="Raccourcis clavier (?)"
                 aria-label="Raccourcis clavier">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -52,15 +64,16 @@
         </div>
     </header>
 
-    <main class="app-main">
+    <main class="app-main" id="app-main">
         <!-- ============================================
              PANEL: DÉCOUPAGE
         ============================================ -->
         <section id="panel-decoupage" class="panel">
             <div class="panel-content panel-content--narrow">
                 <div class="panel-intro">
+                    <p class="eyebrow">L’ATELIER / VOS SUPPORTS</p>
                     <h1>Découpage & espacement</h1>
-                    <p>Détecte les silences et insère des pauses calibrées pour créer vos audios d'entraînement.</p>
+                    <p>Détectez les silences et insérez des pauses pour créer vos audios d’entraînement.</p>
                 </div>
 
                 <div class="drop-zone" id="decoupage-drop-zone">
@@ -135,42 +148,31 @@
             <!-- ---- VIEW: LIBRARY (visible initially) ---- -->
             <div class="view-library" id="view-library">
                 <div class="library-header">
+                    <p class="eyebrow library-eyebrow">L’ATELIER / ENTRAÎNEMENT</p>
                     <div class="library-title-row">
-                        <h1>Bibliothèque</h1>
+                        <h1>Votre prochaine séance.</h1>
                         <span class="badge" id="search-count">134 textes</span>
                     </div>
+                    <p class="library-description">Un sujet, quelques minutes et le temps de vous écouter.</p>
 
                     <div class="library-tabs">
                         <button class="source-tab active" id="tab-library" data-source="library">CC-INP</button>
                         <button class="source-tab" id="tab-custom" data-source="custom">Importer</button>
                     </div>
                 </div>
+                <aside class="library-guide" aria-label="Comment s’entraîner">
+                    <div class="library-art" data-asset-slot="library-illustration" role="img" aria-label="Emplacement réservé à une illustration de l’entraînement"><span class="eyebrow">FIG. 03</span><span class="library-art-label">Illustration à venir</span></div>
+                    <p class="eyebrow">LE PETIT RITUEL</p>
+                    <h2>Écouter.<br>Répéter.<br>Recommencer.</h2>
+                    <p>Suivez le texte, répétez pendant la pause et comparez votre voix à l’original.</p>
+                    <span class="guide-note">Pas de course. Juste votre rythme.</span>
+                </aside>
 
                 <!-- SOURCE: Library -->
                 <div class="source-container" id="source-library">
-                    <div class="search-wrap">
-                        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="11" cy="11" r="8" />
-                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
-                        </svg>
-                        <input type="text" id="library-search" placeholder="Rechercher un texte…" autocomplete="off"
-                            aria-label="Rechercher un texte">
-                        <button id="clear-search" class="clear-search hidden" title="Effacer"
-                            aria-label="Effacer">&times;</button>
-                    </div>
-
-                    <!-- Empty state -->
-                    <div class="empty-state hidden" id="library-empty-state">
-                        <p class="empty-state-title">Aucun résultat</p>
-                        <p class="empty-state-desc">Essayez un autre mot-clé ou numéro.</p>
-                        <button type="button" class="btn btn--ghost btn--sm"
-                            id="btn-reset-search">Réinitialiser</button>
-                    </div>
-
                     <div id="library-select-group">
                         <div class="select-header">
-                            <label for="library-select">Sélectionner un texte</label>
+                            <label for="library-picker-trigger">Sélectionner un texte</label>
                             <button type="button" class="btn-inline" id="btn-random-lesson" title="Sujet aléatoire"><svg
                                     width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
@@ -182,7 +184,21 @@
                                     <line x1="4" y1="4" x2="9" y2="9" />
                                 </svg>Aléatoire</button>
                         </div>
-                        <select id="library-select" class="select-input" aria-label="Liste des textes">
+                        <button type="button" id="library-picker-trigger" class="select-input library-picker-trigger"
+                            aria-expanded="false" aria-controls="library-picker" aria-label="Choisir un texte CC-INP" disabled>
+                            <span id="library-picker-title">Chargement…</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                        </button>
+                        <div class="lesson-switcher library-picker hidden" id="library-picker" role="region" aria-label="Choisir un texte CC-INP">
+                            <label class="lesson-switcher-label" for="library-search">Choisir un texte CC-INP</label>
+                            <div class="search-wrap">
+                                <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                                <input type="search" id="library-search" placeholder="Rechercher un titre ou un numéro…" autocomplete="off" aria-label="Rechercher un texte">
+                                <button type="button" id="clear-search" class="clear-search hidden" title="Effacer" aria-label="Effacer">&times;</button>
+                            </div>
+                            <div class="lesson-switcher-list" id="library-picker-list"></div>
+                        </div>
+                        <select id="library-select" class="hidden" aria-hidden="true" tabindex="-1">
                             <option value="">Chargement…</option>
                         </select>
                     </div>
@@ -228,26 +244,29 @@
                 <!-- Player top bar with lesson info -->
                 <div class="player-header">
                     <div class="player-lesson-info">
-                        <button class="player-back" id="change-lesson-btn" title="Retour à la bibliothèque"
-                            aria-label="Retour à la bibliothèque">
+                        <button class="player-back" id="change-lesson-btn" title="Choisir un texte CC-INP ou importer"
+                            aria-label="Choisir un texte CC-INP ou importer">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="15 18 9 12 15 6" />
                             </svg>
                         </button>
-                        <div class="player-lesson-text">
+                        <button type="button" class="player-lesson-text lesson-switcher-trigger" id="lesson-switcher-trigger"
+                            aria-expanded="false" aria-controls="lesson-switcher" aria-label="Choisir un autre texte">
                             <span class="player-badge" id="active-lesson-num">Texte 1</span>
-                            <span class="player-title" id="active-lesson-title">Titre</span>
-                        </div>
+                            <span class="lesson-title-row"><span class="player-title" id="active-lesson-title">Titre</span>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                            </span>
+                        </button>
                     </div>
                     <div class="player-header-actions">
-                        <button class="topbar-icon" id="prev-lesson-btn" title="Texte précédent">
+                        <button class="topbar-icon" id="prev-lesson-btn" title="Texte précédent" aria-label="Texte précédent">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2.5">
                                 <polyline points="15 18 9 12 15 6" />
                             </svg>
                         </button>
-                        <button class="topbar-icon" id="next-lesson-btn" title="Texte suivant">
+                        <button class="topbar-icon" id="next-lesson-btn" title="Texte suivant" aria-label="Texte suivant">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2.5">
                                 <polyline points="9 6 15 12 9 18" />
@@ -270,6 +289,14 @@
                     </div>
                 </div>
 
+                <div class="lesson-switcher hidden" id="lesson-switcher" role="region" aria-label="Changer de texte">
+                    <label class="lesson-switcher-label" for="lesson-switcher-search">Choisir un texte CC-INP</label>
+                    <input type="search" id="lesson-switcher-search" placeholder="Rechercher un titre ou un numéro…" autocomplete="off">
+                    <p class="lesson-switcher-feedback hidden" id="lesson-switcher-feedback" role="status"></p>
+                    <div class="lesson-switcher-list" id="lesson-switcher-list"></div>
+                    <button type="button" class="lesson-switcher-import" id="lesson-switcher-import">Bibliothèque / importer un texte</button>
+                </div>
+
                 <!-- STATUS BAR -->
                 <div class="status-bar" id="shadowing-status">
                     <div class="status-inner">
@@ -289,6 +316,7 @@
                 </div>
 
                 <!-- TRANSCRIPT -->
+                <p id="mic-feedback" class="mic-feedback hidden" role="status" aria-live="polite"></p>
                 <div class="transcript-card" id="text-area-card">
                     <div class="transcript-toolbar">
                         <div class="toolbar-left">
@@ -296,11 +324,15 @@
                             <button type="button" class="toolbar-btn" id="btn-font-increase"
                                 title="Agrandir">A+</button>
                         </div>
+                        <div class="toolbar-favorites" aria-label="Actions favoris">
+                            <button type="button" class="toolbar-btn favorite-mark" id="toolbar-star-btn" aria-label="Ajouter le passage aux favoris" aria-pressed="false" title="Ajouter le passage aux favoris"><span class="star-icon" aria-hidden="true"></span></button>
+                            <button type="button" class="toolbar-btn favorite-filter" id="toolbar-filter-starred-btn" aria-label="Afficher uniquement les favoris" aria-pressed="false" title="Afficher uniquement les favoris"><span class="favorite-filter-icon" aria-hidden="true"></span><span id="toolbar-starred-count">0</span></button>
+                        </div>
                         <div class="toolbar-right">
                             <button type="button" class="toolbar-btn" id="btn-toggle-focus"
                                 title="Mode focus">Focus</button>
                             <button type="button" class="toolbar-btn" id="btn-copy-text"
-                                title="Copier le texte">Copier</button>
+                                title="Copier le texte" aria-label="Copier le texte"><span class="toolbar-copy-label">Copier</span><svg class="toolbar-copy-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button>
                         </div>
                     </div>
                     <div class="text-display" id="shadowing-text" tabindex="0" role="region" aria-label="Transcription">
@@ -316,13 +348,13 @@
                                 <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
                                 <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
                                 <line x1="12" x2="12" y1="19" y2="22" />
-                            </svg>Enregistrement — <span id="comp-segment-label">Segment 1</span></span>
+                            </svg>Votre voix · <span id="comp-segment-label">Segment 1</span></span>
+                        <span id="comp-audio-status" role="status" aria-live="polite">Prêt à réécouter</span>
                     </div>
                     <div class="comp-actions">
                         <button type="button" class="btn btn--ghost btn--sm" id="comp-play-original">Modèle
                             natif</button>
-                        <button type="button" class="btn btn--ghost btn--sm comp-user-btn" id="comp-play-user">Ma
-                            voix</button>
+                        <button type="button" class="btn btn--ghost btn--sm comp-user-btn" id="comp-play-user" aria-pressed="false">Écouter ma voix</button>
                         <button type="button" class="btn btn--ghost btn--sm" id="comp-retry-seg">Réessayer</button>
                     </div>
                 </div>
@@ -383,7 +415,7 @@
                             </svg>
                         </button>
 
-                        <button class="dc-btn dc-star" id="star-current-btn" title="Favori (S)" aria-label="Favori">
+                        <button class="dc-btn dc-star favorite-mark" id="star-current-btn" title="Ajouter aux favoris (S)" aria-label="Ajouter le passage aux favoris" aria-pressed="false">
                             <span class="star-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
                                     stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                     stroke-linejoin="round" class="inline-icon">
@@ -392,13 +424,13 @@
                                 </svg></span>
                         </button>
 
-                        <button class="dc-btn" id="filter-starred-btn" title="Filtrer favoris">
+                        <button class="dc-btn favorite-filter" id="filter-starred-btn" title="Afficher uniquement les favoris" aria-label="Afficher uniquement les favoris" aria-pressed="false">
                             <span><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"
                                     stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                     stroke-linejoin="round" class="inline-icon">
                                     <polygon
                                         points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                                </svg></span> <span id="filter-starred-count">0</span>
+                                </svg></span><span>Favoris</span><span id="filter-starred-count">0</span>
                         </button>
                     </div>
 
@@ -496,7 +528,7 @@
                         <span><kbd>Espace</kbd> Play</span>
                         <span><kbd>←</kbd><kbd>→</kbd> Segments</span>
                         <span><kbd>R</kbd> Rejouer</span>
-                        <span><kbd>S</kbd> Favori</span>
+                        <span class="favorite-action"><kbd>S</kbd> Favori</span>
                         <span><kbd>H</kbd> Masquer</span>
                         <span><kbd>L</kbd> Boucle</span>
                         <span><kbd>+</kbd><kbd>-</kbd> Vitesse</span>
@@ -555,20 +587,6 @@
                                 <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
                                 <line x1="12" x2="12" y1="19" y2="22" />
                             </svg></button>
-                        <button class="mobile-bar-btn" id="mobile-settings-btn" aria-label="Réglages">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <line x1="4" y1="21" x2="4" y2="14" />
-                                <line x1="4" y1="10" x2="4" y2="3" />
-                                <line x1="12" y1="21" x2="12" y2="12" />
-                                <line x1="12" y1="8" x2="12" y2="3" />
-                                <line x1="20" y1="21" x2="20" y2="16" />
-                                <line x1="20" y1="12" x2="20" y2="3" />
-                                <line x1="1" y1="14" x2="7" y2="14" />
-                                <line x1="9" y1="8" x2="15" y2="8" />
-                                <line x1="17" y1="16" x2="23" y2="16" />
-                            </svg>
-                        </button>
                     </div>
                 </div>
 
@@ -606,7 +624,7 @@
                         <span class="drawer-label">Vitesse</span>
                         <strong id="drawer-speed-val">1.00x</strong>
                     </div>
-                    <input type="range" id="drawer-speed" min="0.5" max="2.0" step="0.05" value="1.0">
+                    <input type="range" id="drawer-speed" min="0.5" max="2.0" step="0.05" value="1.0" aria-label="Vitesse de lecture">
                     <div class="speed-pills" id="drawer-speed-pills">
                         <button type="button" class="speed-pill" data-speed="0.75">0.75</button>
                         <button type="button" class="speed-pill active" data-speed="1.0">1.0</button>
@@ -620,7 +638,7 @@
                         <span class="drawer-label">Durée de pause</span>
                         <strong id="drawer-pause-val">1.2x</strong>
                     </div>
-                    <input type="range" id="drawer-pause-mult" min="0.5" max="4.0" step="0.1" value="1.2">
+                    <input type="range" id="drawer-pause-mult" min="0.5" max="4.0" step="0.1" value="1.2" aria-label="Durée de pause">
                 </div>
 
                 <div class="drawer-control">
@@ -628,7 +646,7 @@
                         <span class="drawer-label">Temps de préparation</span>
                         <strong id="drawer-prep-val">1.0s</strong>
                     </div>
-                    <input type="range" id="drawer-prep-time" min="0" max="3.0" step="0.5" value="1.0">
+                    <input type="range" id="drawer-prep-time" min="0" max="3.0" step="0.5" value="1.0" aria-label="Temps de préparation">
                 </div>
 
                 <div class="drawer-control">
@@ -748,7 +766,7 @@
                             <td><kbd>R</kbd></td>
                             <td>Rejouer le segment</td>
                         </tr>
-                        <tr>
+                        <tr class="favorite-action">
                             <td><kbd>S</kbd></td>
                             <td>Favori <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
                                     stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -810,6 +828,350 @@
     <script src="https://unpkg.com/wavesurfer.js@7/dist/wavesurfer.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/lamejs@1.2.1/lame.min.js"></script>
     <script src="app.js"></script>
-</body>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  const DEFAULT_LINE_HEIGHT = 16;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_BY") {
+      const { deltaX, deltaY, deltaMode } = event.data;
+      if (!scrollForwarding || !Number.isFinite(deltaX) || !Number.isFinite(deltaY)) return;
+      if (deltaMode !== 0 && deltaMode !== 1 && deltaMode !== 2) return;
+      const lineHeight =
+        parseFloat(getComputedStyle(document.documentElement).lineHeight) || DEFAULT_LINE_HEIGHT;
+      const scaleX = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerWidth : 1;
+      const scaleY = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerHeight : 1;
+      // The selection overlay receives the wheel event instead of this iframe.
+      // Instant scrolling preserves trackpad deltas even on smooth-scroll sites.
+      window.scrollBy({ left: deltaX * scaleX, top: deltaY * scaleY, behavior: "instant" });
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
 
 </html>

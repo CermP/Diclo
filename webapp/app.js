@@ -6,6 +6,7 @@
 // ========================================================
 
 document.addEventListener('DOMContentLoaded', () => {
+    const previewMemory = new Map();
 
     // ========================================================
     // TOAST NOTIFICATIONS
@@ -63,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function loadSettings() {
         try {
-            const saved = localStorage.getItem(SETTINGS_KEY);
+            const saved = previewMemory.get(SETTINGS_KEY);
             if (!saved) return { ...defaultSettings };
             const parsed = JSON.parse(saved);
             if (parsed.pauseMult === 2.0 || parsed.pauseMult === '2.0' || parsed.pauseMult === 2) {
@@ -76,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } catch (e) { return { ...defaultSettings }; }
     }
     function saveSettings(settings) {
-        try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings)); }
+        try { previewMemory.set(SETTINGS_KEY, JSON.stringify(settings)); }
         catch (e) {}
     }
 
@@ -88,7 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function getStarredKey(lessonId) { return `diclo_starred_lesson_${lessonId}`; }
     function getStarredSegments(lessonId) {
         try {
-            const data = localStorage.getItem(getStarredKey(lessonId));
+            const data = previewMemory.get(getStarredKey(lessonId));
             return data ? JSON.parse(data) : [];
         } catch (e) { return []; }
     }
@@ -101,7 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } else {
             list.splice(idx, 1);
         }
-        try { localStorage.setItem(getStarredKey(lessonId), JSON.stringify(list)); } catch (e) {}
+        try { previewMemory.set(getStarredKey(lessonId), JSON.stringify(list)); } catch (e) {}
         return list;
     }
 
@@ -114,6 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function switchMode(targetPanelId) {
         modeBtns.forEach(btn => btn.classList.toggle('active', btn.dataset.target === targetPanelId));
         panels.forEach(panel => panel.classList.toggle('active', panel.id === targetPanelId));
+        window.scrollTo({ top: 0, behavior: 'instant' });
         
         const playerEl = document.getElementById('view-player');
         if (targetPanelId === 'panel-shadowing' && playerEl && !playerEl.classList.contains('hidden')) {
@@ -141,7 +143,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const settingsOverlay = document.getElementById('settings-drawer-overlay');
     const settingsCloseBtn = document.getElementById('settings-drawer-close');
     const btnOpenSettings = document.getElementById('btn-open-settings');
-    const mobileSettingsBtn = document.getElementById('mobile-settings-btn');
 
     function openDrawer() {
         settingsDrawer.classList.remove('hidden');
@@ -157,7 +158,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     if (btnOpenSettings) btnOpenSettings.addEventListener('click', openDrawer);
-    if (mobileSettingsBtn) mobileSettingsBtn.addEventListener('click', openDrawer);
     if (settingsCloseBtn) settingsCloseBtn.addEventListener('click', closeDrawer);
     if (settingsOverlay) settingsOverlay.addEventListener('click', closeDrawer);
 
@@ -468,13 +468,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const librarySearch = document.getElementById('library-search');
     const clearSearchBtn = document.getElementById('clear-search');
     const searchCountBadge = document.getElementById('search-count');
-    const libraryEmptyState = document.getElementById('library-empty-state');
-    const librarySelectGroup = document.getElementById('library-select-group');
     const btnRandomLesson = document.getElementById('btn-random-lesson');
-    const btnResetSearch = document.getElementById('btn-reset-search');
     const librarySelect = document.getElementById('library-select');
+    const libraryPickerTrigger = document.getElementById('library-picker-trigger');
+    const libraryPickerTitle = document.getElementById('library-picker-title');
+    const libraryPicker = document.getElementById('library-picker');
+    const libraryPickerList = document.getElementById('library-picker-list');
     const libraryStartBtn = document.getElementById('library-start-btn');
-    const lessonPreviewCard = document.getElementById('lesson-preview-card');
     const previewNum = document.getElementById('preview-lesson-num');
     const previewTitle = document.getElementById('preview-lesson-title');
     const previewDuration = document.getElementById('preview-lesson-duration');
@@ -492,6 +492,15 @@ document.addEventListener('DOMContentLoaded', () => {
     const changeLessonBtn = document.getElementById('change-lesson-btn');
     const filterStarredBtn = document.getElementById('filter-starred-btn');
     const filterStarredCount = document.getElementById('filter-starred-count');
+    const toolbarStarBtn = document.getElementById('toolbar-star-btn');
+    const toolbarFilterBtn = document.getElementById('toolbar-filter-starred-btn');
+    const toolbarStarredCount = document.getElementById('toolbar-starred-count');
+    const lessonSwitcherTrigger = document.getElementById('lesson-switcher-trigger');
+    const lessonSwitcher = document.getElementById('lesson-switcher');
+    const lessonSwitcherSearch = document.getElementById('lesson-switcher-search');
+    const lessonSwitcherList = document.getElementById('lesson-switcher-list');
+    const lessonSwitcherFeedback = document.getElementById('lesson-switcher-feedback');
+    let lessonLoadGeneration = 0;
 
     // Timeline
     const timelineContainer = document.getElementById('timeline-container');
@@ -608,14 +617,21 @@ document.addEventListener('DOMContentLoaded', () => {
     let filterOnlyStarred = false;
     let lastRecordedSegmentIndex = -1;
     let lastActiveWordIdx = -1;
+    let lastHighlightPosition = -1;
+    let playbackGeneration = 0;
 
     // Mic
     let mediaRecorder = null;
     let audioStream = null;
-    let recordedChunks = [];
     let lastUserAudioBlobUrl = null;
     let lastOriginalSegmentSlice = null;
     let isRecordingIntended = false;
+    let microphoneRequest = null;
+    let microphoneEpoch = 0;
+    let recordingGeneration = 0;
+    let comparisonPlaybackToken = 0;
+    const micFeedback = document.getElementById('mic-feedback');
+    const compAudioStatus = document.getElementById('comp-audio-status');
 
     // Beep
     let beepCtx = null;
@@ -649,35 +665,105 @@ document.addEventListener('DOMContentLoaded', () => {
         return (micRecordToggle && micRecordToggle.checked) || (drawerMic && drawerMic.checked);
     }
 
-    async function startRecording(segmentIndex) {
+    function setMicFeedback(message, state = 'ready') {
+        if (!micFeedback) return;
+        micFeedback.textContent = message;
+        micFeedback.dataset.state = state;
+        micFeedback.classList.toggle('hidden', !message);
+    }
+    function microphoneErrorMessage(error) {
+        if (/invalid security origin|permissions policy|disallowed by permissions/i.test(error.message || '')) {
+            return 'Micro bloqué par cet aperçu. Cette fonction nécessite la version hébergée de Diclo en HTTPS.';
+        }
+        if (error.name === 'NotAllowedError') {
+            return 'Micro non autorisé. Autorisez le microphone pour Diclo dans votre navigateur, puis réessayez.';
+        }
+        if (error.name === 'NotFoundError') return 'Aucun microphone détecté. Branchez un micro puis réessayez.';
+        return error.message || 'Micro indisponible. Vérifiez votre entrée audio.';
+    }
+
+    function releaseMicrophone() {
+        microphoneEpoch++;
+        stopRecording();
+        if (audioStream) audioStream.getTracks().forEach(track => track.stop());
+        audioStream = null;
+        microphoneRequest = null;
+    }
+
+    async function ensureMicrophone() {
+        if (!window.isSecureContext || !navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {
+            throw new Error('Le micro nécessite HTTPS et un navigateur compatible avec l’enregistrement.');
+        }
+        if (audioStream?.getAudioTracks().some(track => track.readyState === 'live')) return audioStream;
+        if (microphoneRequest) return microphoneRequest;
+        const epoch = microphoneEpoch;
+        microphoneRequest = navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } })
+            .then(stream => {
+                if (epoch !== microphoneEpoch || !isMicEnabled()) {
+                    stream.getTracks().forEach(track => track.stop());
+                    return null;
+                }
+                audioStream = stream;
+                return stream;
+            }).finally(() => {
+                if (epoch === microphoneEpoch) microphoneRequest = null;
+            });
+        return microphoneRequest;
+    }
+
+    function resetComparison() {
+        recordingGeneration++;
+        comparisonPlaybackToken++;
+        stopRecording();
+        if (userAudio) { userAudio.pause(); userAudio.removeAttribute('src'); userAudio.load(); }
+        if (lastUserAudioBlobUrl) URL.revokeObjectURL(lastUserAudioBlobUrl);
+        lastUserAudioBlobUrl = null;
+        lastOriginalSegmentSlice = null;
+        lastRecordedSegmentIndex = -1;
+        comparisonCard?.classList.add('hidden');
+    }
+
+    async function startRecording(segmentIndex, playback = playbackGeneration) {
         if (!isMicEnabled()) return;
         isRecordingIntended = true;
         try {
-            if (!audioStream) audioStream = await navigator.mediaDevices.getUserMedia({ audio: true });
-            if (!isRecordingIntended || !shadIsPlaying) return;
-            recordedChunks = [];
+            const stream = await ensureMicrophone();
+            if (!stream || !isRecordingIntended || !shadIsPlaying || playback !== playbackGeneration) return;
+            const generation = recordingGeneration;
+            const originalSlice = { start: shadSegments[segmentIndex].start, end: shadSegments[segmentIndex].end };
+            const chunks = [];
             const mimeType = (typeof MediaRecorder.isTypeSupported === 'function' && MediaRecorder.isTypeSupported('audio/webm;codecs=opus'))
                 ? 'audio/webm;codecs=opus'
                 : ((typeof MediaRecorder.isTypeSupported === 'function' && MediaRecorder.isTypeSupported('audio/webm')) ? 'audio/webm'
                 : ((typeof MediaRecorder.isTypeSupported === 'function' && MediaRecorder.isTypeSupported('audio/mp4')) ? 'audio/mp4' : ''));
-            mediaRecorder = mimeType ? new MediaRecorder(audioStream, { mimeType }) : new MediaRecorder(audioStream);
-            mediaRecorder.ondataavailable = (e) => { if (e.data.size > 0) recordedChunks.push(e.data); };
-            mediaRecorder.onstop = () => {
-                const blob = new Blob(recordedChunks, { type: mimeType || 'audio/webm' });
+            const recorder = mimeType ? new MediaRecorder(stream, { mimeType }) : new MediaRecorder(stream);
+            mediaRecorder = recorder;
+            recorder.ondataavailable = (e) => { if (e.data.size > 0) chunks.push(e.data); };
+            recorder.onstop = () => {
+                if (generation !== recordingGeneration) return;
+                const blob = new Blob(chunks, { type: recorder.mimeType || mimeType || 'audio/webm' });
+                if (!blob.size) { setMicFeedback('Aucun son enregistré. Activez le micro puis réessayez.', 'error'); return; }
                 if (lastUserAudioBlobUrl) URL.revokeObjectURL(lastUserAudioBlobUrl);
                 lastUserAudioBlobUrl = URL.createObjectURL(blob);
-                if (userAudio) userAudio.src = lastUserAudioBlobUrl;
+                if (userAudio) { userAudio.src = lastUserAudioBlobUrl; userAudio.load(); }
+                lastOriginalSegmentSlice = originalSlice;
                 if (comparisonCard && compSegmentLabel) {
                     lastRecordedSegmentIndex = segmentIndex;
                     compSegmentLabel.textContent = `Segment ${segmentIndex + 1}`;
                     comparisonCard.classList.remove('hidden');
+                    if (compAudioStatus) compAudioStatus.textContent = 'Prêt à réécouter';
+                    setMicFeedback('');
                 }
             };
-            mediaRecorder.start();
+            recorder.start();
+            setMicFeedback('Enregistrement en cours. Répétez à voix haute.');
         } catch (err) {
             console.warn("Micro:", err);
             syncMicToggle(false);
-            showToast("Accès au micro impossible", APP_ICONS.warning);
+            userSettings.micRecord = false;
+            saveSettings(userSettings);
+            releaseMicrophone();
+            setMicFeedback(microphoneErrorMessage(err), 'error');
         }
     }
 
@@ -689,13 +775,24 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     if (compPlayOriginalBtn) {
-        compPlayOriginalBtn.addEventListener('click', () => {
+        compPlayOriginalBtn.addEventListener('click', async () => {
             if (lastOriginalSegmentSlice && shadAudio) {
-                shadAudio.pause();
-                shadAudio.currentTime = lastOriginalSegmentSlice.start;
-                shadAudio.play();
+                stopShadowing();
+                userAudio?.pause();
+                const token = ++comparisonPlaybackToken;
+                const slice = { ...lastOriginalSegmentSlice };
+                shadAudio.currentTime = slice.start;
+                try { await shadAudio.play(); } catch (err) {
+                    if (compAudioStatus) compAudioStatus.textContent = 'Lecture impossible. Réessayez.';
+                    return;
+                }
+                if (compAudioStatus) compAudioStatus.textContent = 'Écoute du modèle';
                 const stopAt = () => {
-                    if (shadAudio.currentTime >= lastOriginalSegmentSlice.end) shadAudio.pause();
+                    if (token !== comparisonPlaybackToken) return;
+                    if (shadAudio.currentTime >= slice.end) {
+                        shadAudio.pause();
+                        if (compAudioStatus) compAudioStatus.textContent = 'Prêt à réécouter';
+                    }
                     else requestAnimationFrame(stopAt);
                 };
                 requestAnimationFrame(stopAt);
@@ -703,10 +800,26 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
     if (compPlayUserBtn) {
-        compPlayUserBtn.addEventListener('click', () => {
-            if (userAudio && lastUserAudioBlobUrl) { userAudio.currentTime = 0; userAudio.play(); }
+        compPlayUserBtn.addEventListener('click', async () => {
+            if (!userAudio || !lastUserAudioBlobUrl) return;
+            if (!userAudio.paused) { userAudio.pause(); return; }
+            stopShadowing();
+            comparisonPlaybackToken++;
+            userAudio.currentTime = 0;
+            try { await userAudio.play(); } catch (err) {
+                if (compAudioStatus) compAudioStatus.textContent = 'Lecture impossible. Réessayez.';
+            }
         });
     }
+    function updateUserPlayback() {
+        const playing = userAudio && !userAudio.paused && !userAudio.ended;
+        if (compPlayUserBtn) {
+            compPlayUserBtn.textContent = playing ? 'Pause ma voix' : 'Écouter ma voix';
+            compPlayUserBtn.setAttribute('aria-pressed', String(playing));
+        }
+        if (compAudioStatus) compAudioStatus.textContent = playing ? 'Écoute de votre voix' : 'Prêt à réécouter';
+    }
+    if (userAudio) ['play', 'pause', 'ended'].forEach(event => userAudio.addEventListener(event, updateUserPlayback));
     if (compRetrySegBtn) {
         compRetrySegBtn.addEventListener('click', () => {
             if (lastRecordedSegmentIndex >= 0) { jumpToSegment(lastRecordedSegmentIndex); startShadowing(); }
@@ -781,7 +894,11 @@ document.addEventListener('DOMContentLoaded', () => {
     function syncMicToggle(checked) {
         if (micRecordToggle) micRecordToggle.checked = checked;
         if (drawerMic) drawerMic.checked = checked;
-        if (mobileMicBtn) mobileMicBtn.classList.toggle('is-active', checked);
+        if (mobileMicBtn) {
+            mobileMicBtn.classList.toggle('is-active', checked);
+            mobileMicBtn.setAttribute('aria-pressed', String(checked));
+            mobileMicBtn.setAttribute('aria-label', checked ? 'Désactiver le micro' : 'Activer le micro');
+        }
     }
 
     function syncLoopUI(mode) {
@@ -945,19 +1062,30 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Mic
-    function handleMicToggle(checked) {
+    async function handleMicToggle(checked) {
         syncMicToggle(checked);
         userSettings.micRecord = checked;
         saveSettings(userSettings);
         if (checked) {
-            navigator.mediaDevices.getUserMedia({ audio: true }).then(s => {
-                audioStream = s;
-            }).catch(e => {
+            setMicFeedback('Autorisez le micro pour enregistrer votre répétition.');
+            try {
+                const stream = await ensureMicrophone();
+                if (stream) {
+                    syncAutoPause(true);
+                    userSettings.autoPause = true;
+                    saveSettings(userSettings);
+                    setMicFeedback('Micro prêt. Votre voix sera enregistrée pendant la pause.');
+                }
+            } catch (e) {
                 syncMicToggle(false);
                 userSettings.micRecord = false;
                 saveSettings(userSettings);
-                showToast("Accès au micro impossible", APP_ICONS.warning);
-            });
+                releaseMicrophone();
+                setMicFeedback(microphoneErrorMessage(e), 'error');
+            }
+        } else {
+            releaseMicrophone();
+            setMicFeedback('');
         }
     }
 
@@ -1107,6 +1235,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ========================================================
     sourceTabs.forEach(tab => {
         tab.addEventListener('click', () => {
+            closeLibraryPicker();
             sourceTabs.forEach(t => t.classList.remove('active'));
             tab.classList.add('active');
             if (tab.dataset.source === 'library') {
@@ -1130,10 +1259,13 @@ document.addEventListener('DOMContentLoaded', () => {
             if (libraryLessons.length > 0) {
                 librarySelect.value = initialIdx;
                 updatePreviewCard(libraryLessons[initialIdx]);
+                libraryPickerTrigger.disabled = false;
             }
         } catch (e) {
             console.warn("Bibliothèque indisponible:", e);
             if (librarySelect) librarySelect.innerHTML = '<option value="">⚠️ Ouvrir en serveur local</option>';
+            if (libraryPickerTitle) libraryPickerTitle.textContent = 'Bibliothèque indisponible';
+            if (libraryStartBtn) libraryStartBtn.disabled = true;
         }
     }
 
@@ -1154,6 +1286,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (previewTitle) previewTitle.textContent = lesson.title;
         if (previewDuration) previewDuration.textContent = lesson.duration;
         if (previewWords) previewWords.textContent = `${lesson.wordsCount} mots`;
+        if (libraryPickerTitle) libraryPickerTitle.textContent = `${lesson.id}. ${lesson.title} (${lesson.duration})`;
     }
 
     if (librarySelect) {
@@ -1163,98 +1296,143 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    if (librarySearch) {
-        librarySearch.addEventListener('input', (e) => {
-            const q = e.target.value.toLowerCase().trim();
-            if (clearSearchBtn) clearSearchBtn.classList.toggle('hidden', !q);
-            if (!q) {
-                if (libraryEmptyState) libraryEmptyState.classList.add('hidden');
-                if (librarySelectGroup) librarySelectGroup.classList.remove('hidden');
-                if (lessonPreviewCard) lessonPreviewCard.classList.remove('hidden');
-                populateLibrarySelect(libraryLessons);
-                if (searchCountBadge) searchCountBadge.textContent = `${libraryLessons.length} textes`;
-                if (libraryLessons.length > 0) updatePreviewCard(libraryLessons[0]);
-                return;
-            }
-            const filtered = libraryLessons.filter(l => l.title.toLowerCase().includes(q) || String(l.id).includes(q));
-            if (searchCountBadge) searchCountBadge.textContent = `${filtered.length} texte${filtered.length > 1 ? 's' : ''}`;
-            if (filtered.length === 0) {
-                if (libraryEmptyState) libraryEmptyState.classList.remove('hidden');
-                if (librarySelectGroup) librarySelectGroup.classList.add('hidden');
-                if (lessonPreviewCard) lessonPreviewCard.classList.add('hidden');
-            } else {
-                if (libraryEmptyState) libraryEmptyState.classList.add('hidden');
-                if (librarySelectGroup) librarySelectGroup.classList.remove('hidden');
-                if (lessonPreviewCard) lessonPreviewCard.classList.remove('hidden');
-                populateLibrarySelect(filtered);
-                updatePreviewCard(filtered[0]);
-            }
-        });
-    }
+    librarySearch?.addEventListener('input', () => {
+        clearSearchBtn?.classList.toggle('hidden', !librarySearch.value);
+        renderLibraryChoices();
+    });
 
     function resetSearch() {
         if (librarySearch) librarySearch.value = '';
         if (clearSearchBtn) clearSearchBtn.classList.add('hidden');
-        if (libraryEmptyState) libraryEmptyState.classList.add('hidden');
-        if (librarySelectGroup) librarySelectGroup.classList.remove('hidden');
-        if (lessonPreviewCard) lessonPreviewCard.classList.remove('hidden');
-        populateLibrarySelect(libraryLessons);
-        if (searchCountBadge) searchCountBadge.textContent = `${libraryLessons.length} textes`;
-        if (libraryLessons.length > 0) updatePreviewCard(libraryLessons[0]);
+        renderLibraryChoices();
     }
 
-    if (btnResetSearch) btnResetSearch.addEventListener('click', resetSearch);
     if (clearSearchBtn) clearSearchBtn.addEventListener('click', resetSearch);
 
     if (btnRandomLesson) {
         btnRandomLesson.addEventListener('click', () => {
             if (!libraryLessons.length) return;
             const randIdx = Math.floor(Math.random() * libraryLessons.length);
+            closeLibraryPicker();
             resetSearch();
             if (librarySelect) librarySelect.value = randIdx;
             updatePreviewCard(libraryLessons[randIdx]);
         });
     }
 
+    function closeLibraryPicker(restoreFocus = false) {
+        libraryPicker?.classList.add('hidden');
+        libraryPickerTrigger?.setAttribute('aria-expanded', 'false');
+        if (restoreFocus) libraryPickerTrigger?.focus();
+    }
+    function renderLibraryChoices() {
+        renderLessonChoiceList(libraryPickerList, librarySearch?.value || '', parseInt(librarySelect.value, 10), index => {
+            librarySelect.value = index;
+            updatePreviewCard(libraryLessons[index]);
+            closeLibraryPicker(true);
+        }, 'Sélectionné');
+    }
+    function positionLibraryPicker() {
+        const rect = libraryPickerTrigger.getBoundingClientRect();
+        const viewportTop = window.visualViewport?.offsetTop || 0;
+        const viewportHeight = window.visualViewport?.height || window.innerHeight;
+        const bottomSpace = viewportTop + viewportHeight - rect.bottom - 16;
+        const topSpace = rect.top - viewportTop - 16;
+        const below = bottomSpace >= 220 || bottomSpace >= topSpace;
+        const height = Math.min(440, below ? bottomSpace : topSpace);
+        libraryPicker.style.left = `${Math.max(12, rect.left)}px`;
+        libraryPicker.style.width = `${Math.min(rect.width, innerWidth - 24)}px`;
+        libraryPicker.style.top = below ? `${rect.bottom + 8}px` : 'auto';
+        libraryPicker.style.bottom = below ? 'auto' : `${innerHeight - rect.top + 8}px`;
+        libraryPicker.style.maxHeight = `${Math.max(120, height)}px`;
+    }
+    libraryPickerTrigger?.addEventListener('click', () => {
+        if (!libraryPicker.classList.contains('hidden')) { closeLibraryPicker(); return; }
+        closeLessonSwitcher();
+        resetSearch();
+        positionLibraryPicker();
+        libraryPicker.classList.remove('hidden');
+        libraryPickerTrigger.setAttribute('aria-expanded', 'true');
+        // No autofocus on touch: keep the full list visible before typing.
+        if (!matchMedia('(pointer: coarse)').matches) librarySearch.focus({ preventScroll: true });
+    });
+    libraryPicker?.addEventListener('keydown', e => handleLessonPickerKeydown(e, libraryPickerList, () => closeLibraryPicker(true)));
+    document.addEventListener('pointerdown', e => {
+        if (!libraryPicker?.contains(e.target) && !libraryPickerTrigger?.contains(e.target)) closeLibraryPicker();
+    });
+    document.addEventListener('focusin', e => {
+        if (!libraryPicker?.contains(e.target) && !libraryPickerTrigger?.contains(e.target)) closeLibraryPicker();
+    });
+    function repositionOpenLibraryPicker() {
+        if (libraryPicker && !libraryPicker.classList.contains('hidden')) positionLibraryPicker();
+    }
+    window.addEventListener('resize', repositionOpenLibraryPicker);
+    window.visualViewport?.addEventListener('resize', repositionOpenLibraryPicker);
+    window.visualViewport?.addEventListener('scroll', repositionOpenLibraryPicker);
+    window.addEventListener('scroll', e => {
+        if (!libraryPicker?.contains(e.target)) repositionOpenLibraryPicker();
+    }, true);
+
     // ========================================================
     // LOAD LESSON
     // ========================================================
     function showPlayer() {
+        closeLibraryPicker();
         viewLibrary.classList.add('hidden');
         viewPlayer.classList.remove('hidden');
         // Mark hidden controls bar visible for keyboard shortcut checks
         shadControlsBar.classList.remove('hidden');
         document.body.classList.add('training-active');
+        window.scrollTo({ top: 0, behavior: 'instant' });
     }
 
     function showLibrary() {
+        closeLessonSwitcher();
+        lessonLoadGeneration++;
+        if (libraryStartBtn) { libraryStartBtn.disabled = false; libraryStartBtn.textContent = "Commencer l'entraînement"; }
         stopShadowing();
+        handleMicToggle(false);
+        userAudio?.pause();
         viewPlayer.classList.add('hidden');
         viewLibrary.classList.remove('hidden');
         shadControlsBar.classList.add('hidden');
         if (shadTextDisplay) shadTextDisplay.innerHTML = '';
         document.body.classList.remove('training-active');
+        window.scrollTo({ top: 0, behavior: 'instant' });
     }
 
     async function loadLibraryLesson(index) {
         if (index < 0 || index >= libraryLessons.length) return;
-        stopShadowing();
-        shadAudio.pause();
-        shadAudio.currentTime = 0;
         const lesson = libraryLessons[index];
-        currentLessonIndex = index;
-        currentLessonId = lesson.id;
-        userSettings.lastLessonIndex = index;
-        saveSettings(userSettings);
+        const request = ++lessonLoadGeneration;
 
         if (libraryStartBtn) { libraryStartBtn.disabled = true; libraryStartBtn.textContent = "Chargement…"; }
+        if (lessonSwitcherFeedback) {
+            lessonSwitcherFeedback.textContent = 'Chargement du texte…';
+            lessonSwitcherFeedback.classList.remove('hidden');
+        }
 
         try {
             const res = await fetch(lesson.jsonUrl);
             if (!res.ok) throw new Error("Échec du chargement JSON.");
-            shadWords = await res.json();
+            const words = await res.json();
+            if (request !== lessonLoadGeneration) return;
+            // Commit only after the new text is available; opening/searching
+            // the selector (or a failed request) leaves the session untouched.
+            stopShadowing();
+            resetComparison();
+            shadAudio.pause();
+            shadAudio.currentTime = 0;
+            shadWords = words;
+            currentLessonIndex = index;
+            currentLessonId = lesson.id;
+            userSettings.lastLessonIndex = index;
+            saveSettings(userSettings);
+            filterOnlyStarred = false;
+            closeLessonSwitcher(true);
             shadAudio.src = lesson.audioUrl;
             shadAudio.load(); // Reinitialize the audio element properly
+            shadAudio.playbackRate = userSettings.speed;
             buildSegments(); renderText();
 
             if (activeLessonNum) activeLessonNum.textContent = `Texte ${lesson.id}`;
@@ -1272,11 +1450,93 @@ document.addEventListener('DOMContentLoaded', () => {
             segmentCurrentDisplay.textContent = '1';
             highlightSegment(0);
         } catch (err) {
-            alert("Erreur: " + err.message);
+            if (request !== lessonLoadGeneration) return;
+            if (lessonSwitcherFeedback) {
+                lessonSwitcherFeedback.textContent = 'Texte indisponible. Votre séance actuelle est conservée.';
+                lessonSwitcherFeedback.classList.remove('hidden');
+            }
+            showToast("Texte indisponible. Réessayez.", APP_ICONS.warning);
         } finally {
-            if (libraryStartBtn) { libraryStartBtn.disabled = false; libraryStartBtn.textContent = "Commencer l'entraînement"; }
+            if (request === lessonLoadGeneration && libraryStartBtn) { libraryStartBtn.disabled = false; libraryStartBtn.textContent = "Commencer l'entraînement"; }
         }
     }
+
+    function closeLessonSwitcher(restoreFocus = false) {
+        lessonSwitcher?.classList.add('hidden');
+        lessonSwitcherTrigger?.setAttribute('aria-expanded', 'false');
+        if (restoreFocus) lessonSwitcherTrigger?.focus();
+    }
+
+    function renderLessonChoiceList(list, search, selectedIndex, onChoose, selectedLabel) {
+        if (!list) return;
+        const query = search.toLocaleLowerCase().trim();
+        list.replaceChildren();
+        libraryLessons.forEach((lesson, index) => {
+            if (query && !`${lesson.id} ${lesson.title}`.toLocaleLowerCase().includes(query)) return;
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'lesson-choice';
+            button.dataset.lessonIndex = index;
+            button.setAttribute('aria-current', String(index === selectedIndex));
+            const number = document.createElement('span');
+            number.className = 'lesson-choice-number';
+            number.textContent = String(lesson.id).padStart(2, '0');
+            const title = document.createElement('span');
+            title.className = 'lesson-choice-title';
+            title.textContent = lesson.title;
+            const meta = document.createElement('span');
+            meta.className = 'lesson-choice-meta';
+            meta.textContent = index === selectedIndex ? selectedLabel : lesson.duration;
+            button.append(number, title, meta);
+            button.addEventListener('click', () => onChoose(index));
+            list.append(button);
+        });
+        if (!list.childElementCount) {
+            const empty = document.createElement('p');
+            empty.className = 'lesson-switcher-feedback';
+            empty.textContent = libraryLessons.length ? 'Aucun texte ne correspond.' : 'Bibliothèque indisponible. Vous pouvez importer un texte.';
+            list.append(empty);
+        }
+        list.scrollTop = 0;
+    }
+    function renderLessonChoices() {
+        renderLessonChoiceList(lessonSwitcherList, lessonSwitcherSearch?.value || '', currentLessonIndex, index => {
+            if (index === currentLessonIndex) {
+                lessonLoadGeneration++;
+                if (libraryStartBtn) { libraryStartBtn.disabled = false; libraryStartBtn.textContent = "Commencer l'entraînement"; }
+                closeLessonSwitcher(true);
+            } else loadLibraryLesson(index);
+        }, 'En cours');
+    }
+    function handleLessonPickerKeydown(e, list, close) {
+        if (e.key === 'Escape') {
+            e.preventDefault(); e.stopPropagation(); close();
+        } else if (['ArrowDown', 'ArrowUp'].includes(e.key)) {
+            e.preventDefault(); e.stopPropagation();
+            const choices = [...list.querySelectorAll('button')];
+            if (!choices.length) return;
+            const index = choices.indexOf(document.activeElement);
+            choices[(index + (e.key === 'ArrowDown' ? 1 : -1) + choices.length) % choices.length].focus();
+        }
+    }
+    lessonSwitcherTrigger?.addEventListener('click', () => {
+        if (!lessonSwitcher.classList.contains('hidden')) { closeLessonSwitcher(); return; }
+        lessonSwitcherSearch.value = '';
+        lessonSwitcherFeedback.classList.add('hidden');
+        renderLessonChoices();
+        lessonSwitcher.classList.remove('hidden');
+        lessonSwitcherTrigger.setAttribute('aria-expanded', 'true');
+        lessonSwitcherSearch.focus({ preventScroll: true });
+    });
+    lessonSwitcherSearch?.addEventListener('input', renderLessonChoices);
+    lessonSwitcher?.addEventListener('keydown', e => handleLessonPickerKeydown(e, lessonSwitcherList, () => closeLessonSwitcher(true)));
+    document.addEventListener('pointerdown', e => {
+        if (!lessonSwitcher?.contains(e.target) && !lessonSwitcherTrigger?.contains(e.target)) closeLessonSwitcher();
+    });
+    document.addEventListener('focusin', e => {
+        if (!lessonSwitcher?.contains(e.target) && !lessonSwitcherTrigger?.contains(e.target)) closeLessonSwitcher();
+    });
+    document.getElementById('lesson-switcher-import')?.addEventListener('click', showLibrary);
 
     if (libraryStartBtn) {
         libraryStartBtn.addEventListener('click', () => {
@@ -1293,14 +1553,19 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
             stopShadowing();
+            lessonLoadGeneration++;
+            closeLessonSwitcher();
+            resetComparison();
             shadAudio.pause();
             shadAudio.currentTime = 0;
             shadAudio.src = URL.createObjectURL(shadAudioInput.files[0]);
             shadAudio.load();
+            shadAudio.playbackRate = userSettings.speed;
             try {
                 shadWords = JSON.parse(await shadJsonInput.files[0].text());
                 currentLessonIndex = -1;
                 currentLessonId = 'custom_' + shadAudioInput.files[0].name;
+                filterOnlyStarred = false;
                 buildSegments(); renderText();
                 if (activeLessonNum) activeLessonNum.textContent = "Import";
                 if (activeLessonTitle) activeLessonTitle.textContent = shadAudioInput.files[0].name;
@@ -1351,6 +1616,13 @@ document.addEventListener('DOMContentLoaded', () => {
     function renderText() {
         shadTextDisplay.innerHTML = '';
         const starredList = getStarredSegments(currentLessonId);
+        if (filterOnlyStarred && !starredList.length) {
+            const empty = document.createElement('p');
+            empty.className = 'favorites-empty';
+            empty.textContent = 'Aucun passage favori. Désactivez le filtre, puis marquez un passage avec l’étoile.';
+            shadTextDisplay.append(empty);
+            return;
+        }
         shadSegments.forEach((seg, i) => {
             const isStarred = starredList.includes(i);
             if (filterOnlyStarred && !isStarred) return;
@@ -1395,7 +1667,19 @@ document.addEventListener('DOMContentLoaded', () => {
         if (userSettings.highlightWord === false) return;
         const seg = shadSegments[segmentIndex];
         if (!seg || !seg.words) return;
-        const activeWordIdx = seg.words.findIndex(w => currentTime >= w.start && currentTime <= w.end);
+        // Prefer the latest-started word when source timestamps overlap.
+        let activeWordIdx = -1;
+        for (let i = seg.words.length - 1; i >= 0; i--) {
+            const word = seg.words[i];
+            if (currentTime >= word.start && currentTime < word.end) {
+                activeWordIdx = i;
+                break;
+            }
+        }
+        // A clock correction must not briefly reactivate an earlier word.
+        // An intentional jump/replay resets this marker in highlightSegment.
+        if (activeWordIdx >= 0 && activeWordIdx < lastHighlightPosition) return;
+        if (activeWordIdx >= 0) lastHighlightPosition = activeWordIdx;
         if (activeWordIdx === lastActiveWordIdx) return;
         lastActiveWordIdx = activeWordIdx;
         const currentSegEl = document.querySelector(`.segment-span[data-index="${segmentIndex}"]`);
@@ -1408,18 +1692,33 @@ document.addEventListener('DOMContentLoaded', () => {
     function clearActiveWordHighlight() {
         document.querySelectorAll('.word-span.is-active-word').forEach(el => el.classList.remove('is-active-word'));
         lastActiveWordIdx = -1;
+        lastHighlightPosition = -1;
     }
 
     function updateStarredCounter() {
-        if (!filterStarredCount) return;
         const list = getStarredSegments(currentLessonId);
-        filterStarredCount.textContent = list.length;
+        [filterStarredCount, toolbarStarredCount].forEach(el => { if (el) el.textContent = list.length; });
         const isStarred = list.includes(shadCurrentSegmentIndex);
-        if (starCurrentBtn) {
-            starCurrentBtn.classList.toggle('is-starred', isStarred);
-            const icon = starCurrentBtn.querySelector('.star-icon');
+        [starCurrentBtn, toolbarStarBtn].forEach(button => {
+            if (!button) return;
+            button.classList.toggle('is-starred', isStarred);
+            button.setAttribute('aria-pressed', String(isStarred));
+            const label = isStarred ? 'Retirer le passage des favoris' : 'Ajouter le passage aux favoris';
+            button.setAttribute('aria-label', label);
+            button.title = label;
+            const icon = button.querySelector('.star-icon');
             if (icon) icon.innerHTML = isStarred ? APP_ICONS.starFilled : APP_ICONS.starOutline;
-        }
+        });
+        [filterStarredBtn, toolbarFilterBtn].forEach(button => {
+            if (!button) return;
+            button.classList.toggle('active', filterOnlyStarred);
+            button.setAttribute('aria-pressed', String(filterOnlyStarred));
+            const label = filterOnlyStarred ? 'Afficher tous les passages' : `Afficher uniquement les favoris (${list.length})`;
+            button.setAttribute('aria-label', label);
+            button.title = label;
+        });
+        const filterIcon = toolbarFilterBtn?.querySelector('.favorite-filter-icon');
+        if (filterIcon) filterIcon.innerHTML = APP_ICONS.starFilled;
         // Mobile star
         if (mobileStarBtn) {
             const icon = mobileStarBtn.querySelector('.star-icon');
@@ -1435,19 +1734,20 @@ document.addEventListener('DOMContentLoaded', () => {
             if (currentEl) {
                 currentEl.classList.toggle('is-starred', getStarredSegments(currentLessonId).includes(shadCurrentSegmentIndex));
             }
+            if (filterOnlyStarred) { renderText(); highlightSegment(shadCurrentSegmentIndex); }
         }
     }
 
     if (starCurrentBtn) starCurrentBtn.addEventListener('click', handleStarClick);
     if (mobileStarBtn) mobileStarBtn.addEventListener('click', handleStarClick);
+    if (toolbarStarBtn) toolbarStarBtn.addEventListener('click', handleStarClick);
 
-    if (filterStarredBtn) {
-        filterStarredBtn.addEventListener('click', () => {
+    [filterStarredBtn, toolbarFilterBtn].forEach(button => {
+        button?.addEventListener('click', () => {
             filterOnlyStarred = !filterOnlyStarred;
-            filterStarredBtn.classList.toggle('active', filterOnlyStarred);
             renderText(); highlightSegment(shadCurrentSegmentIndex);
         });
-    }
+    });
 
     function highlightSegment(index) {
         clearActiveWordHighlight();
@@ -1590,6 +1890,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function stopShadowing() {
+        playbackGeneration++;
+        comparisonPlaybackToken++;
         shadIsPlaying = false;
         updatePlayButtonUI(false);
         shadAudio.pause();
@@ -1607,6 +1909,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function startShadowing() {
+        comparisonPlaybackToken++;
+        userAudio?.pause();
         if (shadCurrentSegmentIndex >= shadSegments.length) shadCurrentSegmentIndex = 0;
         shadIsPlaying = true;
         updatePlayButtonUI(true);
@@ -1626,6 +1930,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function playSegment(index) {
         if (!shadIsPlaying) return;
+        const generation = ++playbackGeneration;
+        cancelAnimationFrame(shadAnimFrame);
         if (index >= shadSegments.length) {
             stopShadowing();
             shadStatusText.textContent = "Terminé ! Bravo";
@@ -1644,39 +1950,20 @@ document.addEventListener('DOMContentLoaded', () => {
         shadProgress.style.width = '0%';
         countdownTimer.classList.add('hidden');
 
-        const doPlay = () => {
-            if (!shadIsPlaying) return; // Prevent rogue playback if stopped before loadedmetadata fires
-            
-            // First set currentTime in case it works synchronously (for non-Safari)
-            shadAudio.currentTime = seg.start;
-            
-            const playPromise = shadAudio.play();
-            if (playPromise !== undefined) {
-                playPromise.then(() => {
-                    // Safari/mobile workaround: enforce seek after playback starts
-                    if (Math.abs(shadAudio.currentTime - seg.start) > 0.3) {
-                        shadAudio.currentTime = seg.start;
-                    }
-                }).catch(() => {});
-            }
-        };
-        
-        if (shadAudio.readyState >= 1) {
-            doPlay();
-        } else {
-            shadAudio.addEventListener('loadedmetadata', doPlay, { once: true });
-        }
-
         const checkEnd = () => {
-            if (!shadIsPlaying) return;
+            if (!shadIsPlaying || generation !== playbackGeneration) return;
+            if (shadAudio.paused || shadAudio.seeking || shadAudio.currentTime < seg.start - 0.08) {
+                shadAnimFrame = requestAnimationFrame(checkEnd);
+                return;
+            }
             updateTimelineUI();
             updateActiveWordHighlight(index, shadAudio.currentTime);
             if (shadAudio.currentTime >= seg.end) {
                 clearActiveWordHighlight();
                 shadAudio.pause();
-                const isAutoPause = (autoPauseToggle && autoPauseToggle.checked) || (drawerAutoPause && drawerAutoPause.checked);
+                const isAutoPause = isMicEnabled() || (autoPauseToggle && autoPauseToggle.checked) || (drawerAutoPause && drawerAutoPause.checked);
                 if (isAutoPause) {
-                    doPausePhase(seg, index);
+                    doPausePhase(seg, index, generation);
                 } else {
                     const isAutoNext = isAutoNextActive();
                     if (!isAutoNext) {
@@ -1690,10 +1977,35 @@ document.addEventListener('DOMContentLoaded', () => {
                 shadAnimFrame = requestAnimationFrame(checkEnd);
             }
         };
-        shadAnimFrame = requestAnimationFrame(checkEnd);
+        let started = false;
+        const doPlay = async () => {
+            if (!shadIsPlaying || generation !== playbackGeneration || started) return;
+            started = true;
+            try {
+                shadAudio.currentTime = seg.start;
+                const seekApplied = Math.abs(shadAudio.currentTime - seg.start) <= 0.08;
+                const playPromise = shadAudio.play();
+                if (seekApplied) shadAnimFrame = requestAnimationFrame(checkEnd);
+                await playPromise;
+                if (!shadIsPlaying || generation !== playbackGeneration) return;
+                // Retry only a failed seek, never rewind valid playback merely
+                // because the play promise resolved after the clock advanced.
+                if (shadAudio.currentTime < seg.start - 0.08 || (!seekApplied && shadAudio.currentTime > seg.end + 0.08)) {
+                    shadAudio.currentTime = seg.start;
+                }
+                if (!seekApplied) shadAnimFrame = requestAnimationFrame(checkEnd);
+            } catch (error) {
+                if (generation !== playbackGeneration) return;
+                stopShadowing();
+                shadStatusText.textContent = 'Lecture impossible. Réessayez.';
+            }
+        };
+        if (shadAudio.readyState >= 1) doPlay();
+        else shadAudio.addEventListener('loadedmetadata', doPlay, { once: true });
     }
 
-    function doPausePhase(seg, index) {
+    function doPausePhase(seg, index, generation) {
+        if (!shadIsPlaying || generation !== playbackGeneration) return;
         const prepTime = parseFloat(userSettings.prepTime) * 1000;
         if (prepTime > 0) {
             shadStatus.className = "status-bar state-prep";
@@ -1702,23 +2014,24 @@ document.addEventListener('DOMContentLoaded', () => {
             countdownTimer.classList.remove('hidden');
             const prepStart = performance.now();
             const animatePrep = () => {
-                if (!shadIsPlaying) return;
+                if (!shadIsPlaying || generation !== playbackGeneration) return;
                 const elapsed = performance.now() - prepStart;
                 countdownTimer.textContent = Math.max(0, (prepTime - elapsed) / 1000).toFixed(1) + 's';
-                if (elapsed >= prepTime) doSpeakingPhase(seg, index);
+                if (elapsed >= prepTime) doSpeakingPhase(seg, index, generation);
                 else shadAnimFrame = requestAnimationFrame(animatePrep);
             };
             shadAnimFrame = requestAnimationFrame(animatePrep);
         } else {
-            doSpeakingPhase(seg, index);
+            doSpeakingPhase(seg, index, generation);
         }
     }
 
-    function doSpeakingPhase(seg, index) {
+    function doSpeakingPhase(seg, index, generation) {
+        if (!shadIsPlaying || generation !== playbackGeneration) return;
         playBeep();
         const isRecording = isMicEnabled();
         if (isRecording) {
-            startRecording(index);
+            startRecording(index, generation);
             shadStatus.className = "status-bar state-recording";
             shadStatusText.textContent = "À vous ! (Enregistrement)";
             if (statusIcon) statusIcon.innerHTML = APP_ICONS.mic;
@@ -1734,7 +2047,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const pauseDurationMs = duration * 1000;
 
         const updateProgress = () => {
-            if (!shadIsPlaying) { stopRecording(); return; }
+            if (!shadIsPlaying || generation !== playbackGeneration) return;
             const elapsed = performance.now() - pauseStartTime;
             shadProgress.style.width = Math.min(100, (elapsed / pauseDurationMs) * 100) + '%';
             countdownTimer.textContent = Math.max(0, (pauseDurationMs - elapsed) / 1000).toFixed(1) + 's';
@@ -1744,6 +2057,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 stopRecording();
                 shadProgress.style.width = '0%';
                 countdownTimer.classList.add('hidden');
+                if (isRecording) {
+                    stopShadowing();
+                    return;
+                }
                 segmentLoopCounter++;
                 let shouldRepeat = false;
                 if (loopMode === -1) shouldRepeat = true;
@@ -1769,6 +2086,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // KEYBOARD SHORTCUTS
     // ========================================================
     document.addEventListener('keydown', (e) => {
+        if (e.defaultPrevented || lessonSwitcher?.contains(e.target) || e.target === lessonSwitcherTrigger ||
+            libraryPicker?.contains(e.target) || e.target === libraryPickerTrigger) return;
         if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName)) return;
 
         if (e.key === '?' || (e.shiftKey && e.code === 'Slash')) {
@@ -1858,4 +2177,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // ========================================================
     applySavedSettings();
     initLibrary();
+    window.addEventListener('pagehide', () => {
+        recordingGeneration++;
+        releaseMicrophone();
+        userAudio?.pause();
+        if (lastUserAudioBlobUrl) URL.revokeObjectURL(lastUserAudioBlobUrl);
+    });
 });

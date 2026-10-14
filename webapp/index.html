@@ -1,241 +1,420 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Diclo — L'outil ultime d'entraînement oral</title>
-    <meta name="description"
-        content="Entraînez votre prononciation avec Diclo. Alignement texte-audio parfait et outil de découpage intelligent en option.">
+    <script>
+        (() => {
+            const preference = new URLSearchParams(location.search).get('theme');
+            const theme = preference === 'dark' || preference === 'light' ? preference
+                : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.dataset.theme = theme;
+            document.documentElement.style.colorScheme = theme;
+        })();
+    </script>
+    <style>html{background:#f3f0e8}html[data-theme="dark"]{background:#20211f}</style>
+    <title>Diclo · Trouvez votre voix en anglais</title>
+    <meta name="description" content="Écoutez, répétez et comparez votre voix. Diclo vous aide à travailler votre prononciation anglaise avec les audios CC-INP ou vos propres supports.">
     <link rel="canonical" href="https://cermp.github.io/Diclo/">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Diclo — L'outil ultime d'entraînement oral">
-    <meta property="og:description"
-        content="Entraînez votre prononciation avec Diclo. Alignement texte-audio parfait et outil de découpage intelligent en option.">
+    <meta property="og:title" content="Diclo · Trouvez votre voix en anglais">
+    <meta property="og:description" content="Un espace pour écouter, répéter et travailler votre prononciation, à votre rythme.">
     <meta property="og:url" content="https://cermp.github.io/Diclo/">
     <meta property="og:type" content="website">
-
-    <!-- Favicon -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
-
-    <!-- Fonts: Preload critical display font for Hero LCP -->
-    <link rel="preload" href="fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
-
+    <link rel="preload" href="fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="design-system.css">
     <link rel="stylesheet" href="index.css">
-    <noscript>
-        <style>
-            .reveal { opacity: 1 !important; transform: none !important; }
-        </style>
-    </noscript>
+    <script src="design-system.js" defer></script>
 </head>
-
-<body>
-
-    <!-- Floating Nav -->
-    <nav class="nav" id="nav">
-        <a href="#hero" class="nav-logo">Diclo</a>
-        <div class="nav-links">
-            <a href="app.html" class="nav-cta">Lancer →</a>
-        </div>
-    </nav>
-
-    <main>
-        <!-- ========== HERO ========== -->
-        <section id="hero" class="hero-section">
-            <!-- Aurora bg -->
-            <div class="hero-aurora"></div>
-
-            <div class="hero-content">
-                <h1 class="hero-title">Diclo</h1>
-                <p class="hero-tagline">L'outil d'entraînement oral par excellence : maîtrisez la prononciation et le
-                    débit en anglais grâce à l'écoute et la répétition.</p>
-                <canvas id="hero-waveform" class="hero-waveform"></canvas>
-                <div class="hero-actions">
-                    <a href="app.html" class="btn btn-primary btn-lg">Démarrer →</a>
-                </div>
+<body class="landing">
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <header class="site-header container">
+        <a href="index.html" class="brand" aria-label="Diclo, accueil"><span class="logo-slot" data-asset-slot="logo" aria-hidden="true"></span><span>Diclo<span class="brand-dot">.</span></span></a>
+        <nav class="header-nav" aria-label="Navigation principale">
+            <a href="#methode">La méthode</a>
+            <a href="app.html#decoupage" class="nav-secondary">Découpage audio</a>
+            <button type="button" class="theme-toggle" aria-label="Changer de thème" title="Changer de thème"><span aria-hidden="true">◐</span></button>
+            <a href="app.html" class="button button-small">S’entraîner <span aria-hidden="true">↗</span></a>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="hero container" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow">L’ATELIER DE LA PRONONCIATION</p>
+                <h1 id="hero-title">L’anglais.<br>À voix haute.<br><span class="accent-text">À votre rythme.</span></h1>
+                <p class="hero-description">Écoutez une phrase. Prenez le temps de la répéter.<br class="desktop-break"> Et trouvez, peu à peu, votre propre voix.</p>
+                <a class="button" href="app.html">Commencer l’entraînement <span aria-hidden="true">↗</span></a>
+                <p class="hero-note">Gratuit · Sans compte · Dans votre navigateur</p>
+            </div>
+            <div class="hero-art asset-slot" data-asset-slot="hero-illustration" role="img" aria-label="Emplacement réservé à la future illustration de Diclo">
+                <span class="asset-index">FIG. 01</span>
+                <span class="asset-center">Illustration à venir</span>
+                <span class="asset-caption">LA VOIX PREND FORME</span>
+            </div>
+            <div class="hero-bottom"><span>ÉCOUTER / RÉPÉTER / PROGRESSER</span><a href="#methode">Découvrir la méthode <span aria-hidden="true">↓</span></a></div>
+        </section>
+        <section id="methode" class="method container" aria-labelledby="method-title">
+            <div class="section-intro"><p class="eyebrow">01 / LA MÉTHODE</p><h2 id="method-title">Une phrase à la fois.<br>Une voix plus assurée.</h2><p>Pas besoin d’aller plus vite. Juste d’écouter attentivement et de recommencer.</p></div>
+            <div class="method-list">
+                <article class="method-row"><span class="row-index">01</span><div><h3>Choisissez votre sujet.</h3><p>Explorez les 134 textes CC-INP, ou importez votre propre audio et sa synchronisation.</p></div><span class="row-tag">LE SUPPORT</span></article>
+                <article class="method-row"><span class="row-index">02</span><div><h3>Écoutez. Puis répétez.</h3><p>Suivez les mots synchronisés et profitez des pauses pour travailler le rythme et la prononciation.</p></div><span class="row-tag">LA RÉPÉTITION</span></article>
+                <article class="method-row"><span class="row-index">03</span><div><h3>Réécoutez votre voix.</h3><p>Comparez votre enregistrement à l’original. Gardez les phrases difficiles en favoris pour y revenir.</p></div><span class="row-tag">L’ÉCOUTE</span></article>
             </div>
         </section>
-
-        <!-- ========== FEATURES ========== -->
-        <section id="features" class="features-section">
-            <div class="section-header reveal">
-                <h2 class="section-title">L'entraînement ciblé.<br>Zéro distraction.</h2>
-                <p class="section-subtitle">Conçu spécifiquement pour les candidats s'entraînant aux oraux de concours
-                    (CC-INP) et
-                    les apprenants exigeants.</p>
-            </div>
-
-            <div class="cards-container">
-                <article class="feature-card reveal">
-                    <div class="icon-ring icon-ring--purple">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
-                            <path d="M8 10h.01M12 10h.01M16 10h.01" />
-                        </svg>
-                    </div>
-                    <h3>Entraînement à la prononciation</h3>
-                    <p>Répétez à voix haute immédiatement après l'audio. Les mots sont synchronisés avec l'audio. Les
-                        silences sont calculés automatiquement. Enregistrez-vous et comparez votre prononciation à celle
-                        de l'audio.</p>
-                    <div class="tags">
-                        <span>134 Textes CC-INP</span>
-                        <span>Boucle infinie ou ciblée</span>
-                    </div>
-                    <a href="app.html" class="btn btn-primary">Démarrer l'entraînement →</a>
-                </article>
-
-                <article class="feature-card reveal" style="transition-delay: 0.12s;">
-                    <div class="icon-ring">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="6" cy="6" r="3" />
-                            <circle cx="6" cy="18" r="3" />
-                            <line x1="20" y1="4" x2="8.12" y2="15.88" />
-                            <line x1="14.47" y1="14.48" x2="20" y2="20" />
-                            <line x1="8.12" y1="8.12" x2="12" y2="12" />
-                        </svg>
-                    </div>
-                    <h3>Découpage & Espacement Audio</h3>
-                    <p>Prépares tes propres supports de travail en quelques secondes. Détecte les pauses de
-                        n'importe quel fichier audio et insère des silences calculés pour la répétition
-                        orale.</p>
-                    <div class="tags">
-                        <span>100% dans le navigateur</span>
-                        <span>Export WAV & MP3</span>
-                        <span>Réglages selon ton niveau</span>
-                    </div>
-                    <a href="app.html#decoupage" class="btn btn-flat">Découper un fichier</a>
-                </article>
-            </div>
+        <section class="tools container" aria-labelledby="tools-title">
+            <div class="tool-art asset-slot" data-asset-slot="tool-illustration" role="img" aria-label="Emplacement réservé à une illustration du découpage audio"><span class="asset-index">FIG. 02</span><span class="asset-center">Illustration à venir</span><span class="asset-caption">FAIRE PLACE À LA RÉPÉTITION</span></div>
+            <div class="tool-copy"><p class="eyebrow">02 / VOS PROPRES SUPPORTS</p><h2 id="tools-title">Laissez de la place<br>à votre voix.</h2><p>Un enregistrement qui va trop vite ? Le découpage audio détecte les silences et ajoute des pauses pour vous laisser le temps de répéter.</p><p class="tool-detail">Importez votre fichier. Ajustez les pauses.<br>Exportez votre audio en WAV ou MP3.</p><a class="text-link" href="app.html#decoupage">Préparer un audio <span aria-hidden="true">↗</span></a></div>
         </section>
-
-        <!-- ========== HOW IT WORKS ========== -->
-        <section id="how-it-works" class="steps-section">
-            <div class="section-header reveal">
-                <h2 class="section-title">Trois étapes.<br>Une progression mesurable.</h2>
-            </div>
-
-            <div class="steps-container">
-                <div class="step reveal">
-                    <div class="step-number">01</div>
-                    <div class="step-icon-box">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
-                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
-                        </svg>
-                    </div>
-                    <h3>Choisi un sujet</h3>
-                    <p>Navigue parmi les 134 audio (+texte) CC-INP ou importe tes propres fichiers.</p>
-                </div>
-
-                <div class="step-line reveal" style="transition-delay: 0.05s;"></div>
-
-                <div class="step reveal" style="transition-delay: 0.1s;">
-                    <div class="step-number">02</div>
-                    <div class="step-icon-box">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-                            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" />
-                        </svg>
-                    </div>
-                    <h3>Écoute & Répète</h3>
-                    <p>Écoute la manière de prononcer et répète pendant la pause.</p>
-                </div>
-
-                <div class="step-line reveal" style="transition-delay: 0.15s;"></div>
-
-                <div class="step reveal" style="transition-delay: 0.2s;">
-                    <div class="step-number">03</div>
-                    <div class="step-icon-box">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
-                            <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
-                            <line x1="12" y1="19" x2="12" y2="22" />
-                        </svg>
-                    </div>
-                    <h3>Compare ta voix</h3>
-                    <p>Écoute ton enregistrement face à l'audio et met en favoris les phrases difficiles pour revenir
-                        dessus.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ========== DEMO ========== -->
-        <section id="demo" class="demo-section">
-            <div class="section-header reveal">
-                <h2 class="section-title">L'impact de l'espacement calibré.</h2>
-                <p class="section-subtitle">Détection des phrases et insertion de pauses proportionnelles pour la
-                    répétition.</p>
-            </div>
-
-            <div class="demo-container reveal">
-                <div class="demo-box">
-                    <div class="demo-label">Audio original continu (sans temps de pause)</div>
-                    <canvas id="demo-canvas-before" class="demo-canvas"></canvas>
-                </div>
-
-                <div class="demo-arrow-container">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M5 12h14M12 5l7 7-7 7" />
-                    </svg>
-                </div>
-
-                <div class="demo-box demo-box--after">
-                    <div class="demo-label">Traitement Diclo (pauses d'élocution calibrées)</div>
-                    <canvas id="demo-canvas-after" class="demo-canvas"></canvas>
-                </div>
-            </div>
-
-            <div class="demo-cta reveal" style="transition-delay: 0.1s;">
-                <a href="app.html" class="btn btn-primary btn-lg">Démarrer l'entraînement →</a>
-            </div>
-        </section>
-
-        <!-- ========== AUTHOR ========== -->
-        <section id="author" class="author-section">
-            <div class="author-container reveal">
-                <h2 class="author-title">Open Source & Gratuit</h2>
-                <p class="author-desc">Diclo est un projet développé par Merlin Claret. Retrouvez le code source sur
-                    GitHub.</p>
-                <div class="author-actions">
-                    <a href="https://github.com/CermP/Diclo" target="_blank" rel="noopener"
-                        class="btn btn-flat btn-sm">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 6px;">
-                            <path
-                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
-                            </path>
-                        </svg>
-                        Voir sur GitHub
-                    </a>
-                </div>
-            </div>
-        </section>
+        <section class="closing container"><p class="eyebrow">QUELQUES MINUTES. UNE PHRASE. ON COMMENCE ?</p><div><h2>À vous de parler.</h2><a class="button" href="app.html">Ouvrir l’atelier <span aria-hidden="true">↗</span></a></div></section>
     </main>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="footer-line"></div>
-        <div class="footer-content">
-            <div class="footer-brand">
-                <span class="footer-logo">Diclo</span>
-                <p class="footer-tagline">Entraînement oral — 2026</p>
-            </div>
-            <nav class="footer-nav">
-                <a href="app.html">Entraînement Oral</a>
-                <a href="app.html#decoupage">Découpage Audio</a>
-                <a href="https://github.com/CermP/Diclo" target="_blank" rel="noopener">Code source GitHub</a>
-            </nav>
-        </div>
+    <footer class="site-footer container">
+        <a class="brand" href="index.html"><span class="logo-slot" data-asset-slot="logo" aria-hidden="true"></span><span>Diclo<span class="brand-dot">.</span></span></a>
+        <p>Un projet de Merlin Claret.<br>Gratuit et open source.</p>
+        <a href="https://github.com/CermP/Diclo" target="_blank" rel="noopener noreferrer">Le code sur GitHub ↗</a>
+        <span class="footer-year">© 2026</span>
     </footer>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
 
-    <script src="index.js" defer></script>
-</body>
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  const DEFAULT_LINE_HEIGHT = 16;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
 
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_BY") {
+      const { deltaX, deltaY, deltaMode } = event.data;
+      if (!scrollForwarding || !Number.isFinite(deltaX) || !Number.isFinite(deltaY)) return;
+      if (deltaMode !== 0 && deltaMode !== 1 && deltaMode !== 2) return;
+      const lineHeight =
+        parseFloat(getComputedStyle(document.documentElement).lineHeight) || DEFAULT_LINE_HEIGHT;
+      const scaleX = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerWidth : 1;
+      const scaleY = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerHeight : 1;
+      // The selection overlay receives the wheel event instead of this iframe.
+      // Instant scrolling preserves trackpad deltas even on smooth-scroll sites.
+      window.scrollBy({ left: deltaX * scaleX, top: deltaY * scaleY, behavior: "instant" });
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
 </html>

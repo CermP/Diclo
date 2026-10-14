@@ -5,7 +5,7 @@
     "wordsCount": 459,
     "durationSec": 209.4,
     "duration": "3m 29s",
-    "audioUrl": "audio/cc-inp/1.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/1.mp3",
     "jsonUrl": "audio/cc-inp/1.json"
   },
   {
@@ -14,7 +14,7 @@
     "wordsCount": 464,
     "durationSec": 191.9,
     "duration": "3m 11s",
-    "audioUrl": "audio/cc-inp/2.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/2.mp3",
     "jsonUrl": "audio/cc-inp/2.json"
   },
   {
@@ -23,7 +23,7 @@
     "wordsCount": 447,
     "durationSec": 202.3,
     "duration": "3m 22s",
-    "audioUrl": "audio/cc-inp/3.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/3.mp3",
     "jsonUrl": "audio/cc-inp/3.json"
   },
   {
@@ -32,7 +32,7 @@
     "wordsCount": 455,
     "durationSec": 196.4,
     "duration": "3m 16s",
-    "audioUrl": "audio/cc-inp/4.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/4.mp3",
     "jsonUrl": "audio/cc-inp/4.json"
   },
   {
@@ -41,7 +41,7 @@
     "wordsCount": 460,
     "durationSec": 205.4,
     "duration": "3m 25s",
-    "audioUrl": "audio/cc-inp/5.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/5.mp3",
     "jsonUrl": "audio/cc-inp/5.json"
   },
   {
@@ -50,7 +50,7 @@
     "wordsCount": 458,
     "durationSec": 198.5,
     "duration": "3m 18s",
-    "audioUrl": "audio/cc-inp/6.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/6.mp3",
     "jsonUrl": "audio/cc-inp/6.json"
   },
   {
@@ -59,7 +59,7 @@
     "wordsCount": 453,
     "durationSec": 217.1,
     "duration": "3m 37s",
-    "audioUrl": "audio/cc-inp/7.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/7.mp3",
     "jsonUrl": "audio/cc-inp/7.json"
   },
   {
@@ -68,7 +68,7 @@
     "wordsCount": 467,
     "durationSec": 190.1,
     "duration": "3m 10s",
-    "audioUrl": "audio/cc-inp/8.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/8.mp3",
     "jsonUrl": "audio/cc-inp/8.json"
   },
   {
@@ -77,7 +77,7 @@
     "wordsCount": 454,
     "durationSec": 174.7,
     "duration": "2m 54s",
-    "audioUrl": "audio/cc-inp/9.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/9.mp3",
     "jsonUrl": "audio/cc-inp/9.json"
   },
   {
@@ -86,7 +86,7 @@
     "wordsCount": 462,
     "durationSec": 203.7,
     "duration": "3m 23s",
-    "audioUrl": "audio/cc-inp/10.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/10.mp3",
     "jsonUrl": "audio/cc-inp/10.json"
   },
   {
@@ -95,7 +95,7 @@
     "wordsCount": 464,
     "durationSec": 223.5,
     "duration": "3m 43s",
-    "audioUrl": "audio/cc-inp/11.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/11.mp3",
     "jsonUrl": "audio/cc-inp/11.json"
   },
   {
@@ -104,7 +104,7 @@
     "wordsCount": 454,
     "durationSec": 214.8,
     "duration": "3m 34s",
-    "audioUrl": "audio/cc-inp/12.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/12.mp3",
     "jsonUrl": "audio/cc-inp/12.json"
   },
   {
@@ -113,16 +113,16 @@
     "wordsCount": 433,
     "durationSec": 187.1,
     "duration": "3m 07s",
-    "audioUrl": "audio/cc-inp/13.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/13.mp3",
     "jsonUrl": "audio/cc-inp/13.json"
   },
   {
     "id": 14,
     "title": "BRISTOL PIONEERS SUSTAINABLE POWER FOR FESTIVALS",
     "wordsCount": 453,
-    "durationSec": 185.0,
+    "durationSec": 185,
     "duration": "3m 05s",
-    "audioUrl": "audio/cc-inp/14.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/14.mp3",
     "jsonUrl": "audio/cc-inp/14.json"
   },
   {
@@ -131,7 +131,7 @@
     "wordsCount": 453,
     "durationSec": 203.4,
     "duration": "3m 23s",
-    "audioUrl": "audio/cc-inp/15.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/15.mp3",
     "jsonUrl": "audio/cc-inp/15.json"
   },
   {
@@ -140,7 +140,7 @@
     "wordsCount": 458,
     "durationSec": 202.2,
     "duration": "3m 22s",
-    "audioUrl": "audio/cc-inp/16.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/16.mp3",
     "jsonUrl": "audio/cc-inp/16.json"
   },
   {
@@ -149,7 +149,7 @@
     "wordsCount": 445,
     "durationSec": 191.2,
     "duration": "3m 11s",
-    "audioUrl": "audio/cc-inp/17.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/17.mp3",
     "jsonUrl": "audio/cc-inp/17.json"
   },
   {
@@ -158,7 +158,7 @@
     "wordsCount": 456,
     "durationSec": 209.5,
     "duration": "3m 29s",
-    "audioUrl": "audio/cc-inp/18.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/18.mp3",
     "jsonUrl": "audio/cc-inp/18.json"
   },
   {
@@ -167,7 +167,7 @@
     "wordsCount": 456,
     "durationSec": 196.9,
     "duration": "3m 16s",
-    "audioUrl": "audio/cc-inp/19.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/19.mp3",
     "jsonUrl": "audio/cc-inp/19.json"
   },
   {
@@ -176,7 +176,7 @@
     "wordsCount": 466,
     "durationSec": 174.7,
     "duration": "2m 54s",
-    "audioUrl": "audio/cc-inp/20.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/20.mp3",
     "jsonUrl": "audio/cc-inp/20.json"
   },
   {
@@ -185,7 +185,7 @@
     "wordsCount": 441,
     "durationSec": 198.9,
     "duration": "3m 18s",
-    "audioUrl": "audio/cc-inp/21.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/21.mp3",
     "jsonUrl": "audio/cc-inp/21.json"
   },
   {
@@ -194,7 +194,7 @@
     "wordsCount": 464,
     "durationSec": 176.3,
     "duration": "2m 56s",
-    "audioUrl": "audio/cc-inp/22.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/22.mp3",
     "jsonUrl": "audio/cc-inp/22.json"
   },
   {
@@ -203,7 +203,7 @@
     "wordsCount": 463,
     "durationSec": 210.8,
     "duration": "3m 30s",
-    "audioUrl": "audio/cc-inp/23.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/23.mp3",
     "jsonUrl": "audio/cc-inp/23.json"
   },
   {
@@ -212,7 +212,7 @@
     "wordsCount": 474,
     "durationSec": 194.7,
     "duration": "3m 14s",
-    "audioUrl": "audio/cc-inp/24.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/24.mp3",
     "jsonUrl": "audio/cc-inp/24.json"
   },
   {
@@ -221,7 +221,7 @@
     "wordsCount": 464,
     "durationSec": 203.1,
     "duration": "3m 23s",
-    "audioUrl": "audio/cc-inp/25.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/25.mp3",
     "jsonUrl": "audio/cc-inp/25.json"
   },
   {
@@ -230,7 +230,7 @@
     "wordsCount": 443,
     "durationSec": 213.6,
     "duration": "3m 33s",
-    "audioUrl": "audio/cc-inp/26.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/26.mp3",
     "jsonUrl": "audio/cc-inp/26.json"
   },
   {
@@ -239,7 +239,7 @@
     "wordsCount": 445,
     "durationSec": 196.3,
     "duration": "3m 16s",
-    "audioUrl": "audio/cc-inp/27.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/27.mp3",
     "jsonUrl": "audio/cc-inp/27.json"
   },
   {
@@ -248,7 +248,7 @@
     "wordsCount": 444,
     "durationSec": 191.5,
     "duration": "3m 11s",
-    "audioUrl": "audio/cc-inp/28.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/28.mp3",
     "jsonUrl": "audio/cc-inp/28.json"
   },
   {
@@ -257,16 +257,16 @@
     "wordsCount": 468,
     "durationSec": 207.8,
     "duration": "3m 27s",
-    "audioUrl": "audio/cc-inp/29.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/29.mp3",
     "jsonUrl": "audio/cc-inp/29.json"
   },
   {
     "id": 30,
     "title": "FAST-FASHION RECYCLING IS MAKING INDIAN FACTORY WORKERS SICK",
     "wordsCount": 458,
-    "durationSec": 200.0,
+    "durationSec": 200,
     "duration": "3m 20s",
-    "audioUrl": "audio/cc-inp/30.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/30.mp3",
     "jsonUrl": "audio/cc-inp/30.json"
   },
   {
@@ -275,7 +275,7 @@
     "wordsCount": 455,
     "durationSec": 186.2,
     "duration": "3m 06s",
-    "audioUrl": "audio/cc-inp/31.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/31.mp3",
     "jsonUrl": "audio/cc-inp/31.json"
   },
   {
@@ -284,7 +284,7 @@
     "wordsCount": 448,
     "durationSec": 190.8,
     "duration": "3m 10s",
-    "audioUrl": "audio/cc-inp/32.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/32.mp3",
     "jsonUrl": "audio/cc-inp/32.json"
   },
   {
@@ -293,7 +293,7 @@
     "wordsCount": 436,
     "durationSec": 200.1,
     "duration": "3m 20s",
-    "audioUrl": "audio/cc-inp/33.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/33.mp3",
     "jsonUrl": "audio/cc-inp/33.json"
   },
   {
@@ -302,7 +302,7 @@
     "wordsCount": 448,
     "durationSec": 211.5,
     "duration": "3m 31s",
-    "audioUrl": "audio/cc-inp/34.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/34.mp3",
     "jsonUrl": "audio/cc-inp/34.json"
   },
   {
@@ -311,7 +311,7 @@
     "wordsCount": 451,
     "durationSec": 196.7,
     "duration": "3m 16s",
-    "audioUrl": "audio/cc-inp/35.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/35.mp3",
     "jsonUrl": "audio/cc-inp/35.json"
   },
   {
@@ -320,7 +320,7 @@
     "wordsCount": 445,
     "durationSec": 186.3,
     "duration": "3m 06s",
-    "audioUrl": "audio/cc-inp/36.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/36.mp3",
     "jsonUrl": "audio/cc-inp/36.json"
   },
   {
@@ -329,7 +329,7 @@
     "wordsCount": 466,
     "durationSec": 183.8,
     "duration": "3m 03s",
-    "audioUrl": "audio/cc-inp/37.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/37.mp3",
     "jsonUrl": "audio/cc-inp/37.json"
   },
   {
@@ -338,16 +338,16 @@
     "wordsCount": 447,
     "durationSec": 190.1,
     "duration": "3m 10s",
-    "audioUrl": "audio/cc-inp/38.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/38.mp3",
     "jsonUrl": "audio/cc-inp/38.json"
   },
   {
     "id": 39,
     "title": "GERMANY'S CONSERVATIVES EYE RETURN TO COMPULSORY MILITARY SERVICE",
     "wordsCount": 460,
-    "durationSec": 200.0,
+    "durationSec": 200,
     "duration": "3m 20s",
-    "audioUrl": "audio/cc-inp/39.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/39.mp3",
     "jsonUrl": "audio/cc-inp/39.json"
   },
   {
@@ -356,7 +356,7 @@
     "wordsCount": 465,
     "durationSec": 188.5,
     "duration": "3m 08s",
-    "audioUrl": "audio/cc-inp/40.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/40.mp3",
     "jsonUrl": "audio/cc-inp/40.json"
   },
   {
@@ -365,7 +365,7 @@
     "wordsCount": 439,
     "durationSec": 198.9,
     "duration": "3m 18s",
-    "audioUrl": "audio/cc-inp/41.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/41.mp3",
     "jsonUrl": "audio/cc-inp/41.json"
   },
   {
@@ -374,7 +374,7 @@
     "wordsCount": 467,
     "durationSec": 202.9,
     "duration": "3m 22s",
-    "audioUrl": "audio/cc-inp/42.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/42.mp3",
     "jsonUrl": "audio/cc-inp/42.json"
   },
   {
@@ -383,7 +383,7 @@
     "wordsCount": 456,
     "durationSec": 191.2,
     "duration": "3m 11s",
-    "audioUrl": "audio/cc-inp/43.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/43.mp3",
     "jsonUrl": "audio/cc-inp/43.json"
   },
   {
@@ -392,7 +392,7 @@
     "wordsCount": 443,
     "durationSec": 194.7,
     "duration": "3m 14s",
-    "audioUrl": "audio/cc-inp/44.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/44.mp3",
     "jsonUrl": "audio/cc-inp/44.json"
   },
   {
@@ -401,7 +401,7 @@
     "wordsCount": 469,
     "durationSec": 200.5,
     "duration": "3m 20s",
-    "audioUrl": "audio/cc-inp/45.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/45.mp3",
     "jsonUrl": "audio/cc-inp/45.json"
   },
   {
@@ -410,7 +410,7 @@
     "wordsCount": 451,
     "durationSec": 190.1,
     "duration": "3m 10s",
-    "audioUrl": "audio/cc-inp/46.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/46.mp3",
     "jsonUrl": "audio/cc-inp/46.json"
   },
   {
@@ -419,7 +419,7 @@
     "wordsCount": 457,
     "durationSec": 210.9,
     "duration": "3m 30s",
-    "audioUrl": "audio/cc-inp/47.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/47.mp3",
     "jsonUrl": "audio/cc-inp/47.json"
   },
   {
@@ -428,7 +428,7 @@
     "wordsCount": 474,
     "durationSec": 216.5,
     "duration": "3m 36s",
-    "audioUrl": "audio/cc-inp/48.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/48.mp3",
     "jsonUrl": "audio/cc-inp/48.json"
   },
   {
@@ -437,7 +437,7 @@
     "wordsCount": 464,
     "durationSec": 213.8,
     "duration": "3m 33s",
-    "audioUrl": "audio/cc-inp/49.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/49.mp3",
     "jsonUrl": "audio/cc-inp/49.json"
   },
   {
@@ -446,7 +446,7 @@
     "wordsCount": 482,
     "durationSec": 196.5,
     "duration": "3m 16s",
-    "audioUrl": "audio/cc-inp/50.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/50.mp3",
     "jsonUrl": "audio/cc-inp/50.json"
   },
   {
@@ -455,7 +455,7 @@
     "wordsCount": 475,
     "durationSec": 193.6,
     "duration": "3m 13s",
-    "audioUrl": "audio/cc-inp/51.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/51.mp3",
     "jsonUrl": "audio/cc-inp/51.json"
   },
   {
@@ -464,7 +464,7 @@
     "wordsCount": 440,
     "durationSec": 208.1,
     "duration": "3m 28s",
-    "audioUrl": "audio/cc-inp/52.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/52.mp3",
     "jsonUrl": "audio/cc-inp/52.json"
   },
   {
@@ -473,7 +473,7 @@
     "wordsCount": 459,
     "durationSec": 185.5,
     "duration": "3m 05s",
-    "audioUrl": "audio/cc-inp/53.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/53.mp3",
     "jsonUrl": "audio/cc-inp/53.json"
   },
   {
@@ -482,7 +482,7 @@
     "wordsCount": 451,
     "durationSec": 177.2,
     "duration": "2m 57s",
-    "audioUrl": "audio/cc-inp/54.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/54.mp3",
     "jsonUrl": "audio/cc-inp/54.json"
   },
   {
@@ -491,7 +491,7 @@
     "wordsCount": 451,
     "durationSec": 206.1,
     "duration": "3m 26s",
-    "audioUrl": "audio/cc-inp/55.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/55.mp3",
     "jsonUrl": "audio/cc-inp/55.json"
   },
   {
@@ -500,7 +500,7 @@
     "wordsCount": 457,
     "durationSec": 218.6,
     "duration": "3m 38s",
-    "audioUrl": "audio/cc-inp/56.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/56.mp3",
     "jsonUrl": "audio/cc-inp/56.json"
   },
   {
@@ -509,7 +509,7 @@
     "wordsCount": 452,
     "durationSec": 234.7,
     "duration": "3m 54s",
-    "audioUrl": "audio/cc-inp/57.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/57.mp3",
     "jsonUrl": "audio/cc-inp/57.json"
   },
   {
@@ -518,7 +518,7 @@
     "wordsCount": 449,
     "durationSec": 211.8,
     "duration": "3m 31s",
-    "audioUrl": "audio/cc-inp/58.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/58.mp3",
     "jsonUrl": "audio/cc-inp/58.json"
   },
   {
@@ -527,7 +527,7 @@
     "wordsCount": 466,
     "durationSec": 208.2,
     "duration": "3m 28s",
-    "audioUrl": "audio/cc-inp/59.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/59.mp3",
     "jsonUrl": "audio/cc-inp/59.json"
   },
   {
@@ -536,7 +536,7 @@
     "wordsCount": 455,
     "durationSec": 193.7,
     "duration": "3m 13s",
-    "audioUrl": "audio/cc-inp/60.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/60.mp3",
     "jsonUrl": "audio/cc-inp/60.json"
   },
   {
@@ -545,7 +545,7 @@
     "wordsCount": 458,
     "durationSec": 191.7,
     "duration": "3m 11s",
-    "audioUrl": "audio/cc-inp/61.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/61.mp3",
     "jsonUrl": "audio/cc-inp/61.json"
   },
   {
@@ -554,7 +554,7 @@
     "wordsCount": 458,
     "durationSec": 196.6,
     "duration": "3m 16s",
-    "audioUrl": "audio/cc-inp/62.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/62.mp3",
     "jsonUrl": "audio/cc-inp/62.json"
   },
   {
@@ -563,7 +563,7 @@
     "wordsCount": 444,
     "durationSec": 175.8,
     "duration": "2m 55s",
-    "audioUrl": "audio/cc-inp/63.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/63.mp3",
     "jsonUrl": "audio/cc-inp/63.json"
   },
   {
@@ -572,7 +572,7 @@
     "wordsCount": 444,
     "durationSec": 190.3,
     "duration": "3m 10s",
-    "audioUrl": "audio/cc-inp/64.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/64.mp3",
     "jsonUrl": "audio/cc-inp/64.json"
   },
   {
@@ -581,7 +581,7 @@
     "wordsCount": 462,
     "durationSec": 180.5,
     "duration": "3m 00s",
-    "audioUrl": "audio/cc-inp/65.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/65.mp3",
     "jsonUrl": "audio/cc-inp/65.json"
   },
   {
@@ -590,7 +590,7 @@
     "wordsCount": 466,
     "durationSec": 185.2,
     "duration": "3m 05s",
-    "audioUrl": "audio/cc-inp/66.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/66.mp3",
     "jsonUrl": "audio/cc-inp/66.json"
   },
   {
@@ -599,7 +599,7 @@
     "wordsCount": 472,
     "durationSec": 200.5,
     "duration": "3m 20s",
-    "audioUrl": "audio/cc-inp/67.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/67.mp3",
     "jsonUrl": "audio/cc-inp/67.json"
   },
   {
@@ -608,7 +608,7 @@
     "wordsCount": 460,
     "durationSec": 191.4,
     "duration": "3m 11s",
-    "audioUrl": "audio/cc-inp/68.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/68.mp3",
     "jsonUrl": "audio/cc-inp/68.json"
   },
   {
@@ -617,7 +617,7 @@
     "wordsCount": 454,
     "durationSec": 186.4,
     "duration": "3m 06s",
-    "audioUrl": "audio/cc-inp/69.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/69.mp3",
     "jsonUrl": "audio/cc-inp/69.json"
   },
   {
@@ -626,7 +626,7 @@
     "wordsCount": 460,
     "durationSec": 198.4,
     "duration": "3m 18s",
-    "audioUrl": "audio/cc-inp/70.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/70.mp3",
     "jsonUrl": "audio/cc-inp/70.json"
   },
   {
@@ -635,7 +635,7 @@
     "wordsCount": 446,
     "durationSec": 202.8,
     "duration": "3m 22s",
-    "audioUrl": "audio/cc-inp/71.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/71.mp3",
     "jsonUrl": "audio/cc-inp/71.json"
   },
   {
@@ -644,16 +644,16 @@
     "wordsCount": 446,
     "durationSec": 177.6,
     "duration": "2m 57s",
-    "audioUrl": "audio/cc-inp/72.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/72.mp3",
     "jsonUrl": "audio/cc-inp/72.json"
   },
   {
     "id": 73,
     "title": "MICROPLASTICS: THE INVISIBLE THREAT",
     "wordsCount": 461,
-    "durationSec": 226.0,
+    "durationSec": 226,
     "duration": "3m 46s",
-    "audioUrl": "audio/cc-inp/73.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/73.mp3",
     "jsonUrl": "audio/cc-inp/73.json"
   },
   {
@@ -662,7 +662,7 @@
     "wordsCount": 461,
     "durationSec": 173.1,
     "duration": "2m 53s",
-    "audioUrl": "audio/cc-inp/74.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/74.mp3",
     "jsonUrl": "audio/cc-inp/74.json"
   },
   {
@@ -671,25 +671,25 @@
     "wordsCount": 443,
     "durationSec": 187.8,
     "duration": "3m 07s",
-    "audioUrl": "audio/cc-inp/75.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/75.mp3",
     "jsonUrl": "audio/cc-inp/75.json"
   },
   {
     "id": 76,
     "title": "MOST OF GEN Z WATCH TV WITH THE SUBTITLES ON",
     "wordsCount": 450,
-    "durationSec": 186.0,
+    "durationSec": 186,
     "duration": "3m 06s",
-    "audioUrl": "audio/cc-inp/76.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/76.mp3",
     "jsonUrl": "audio/cc-inp/76.json"
   },
   {
     "id": 77,
     "title": "MUST WE CHOOSE BETWEEN CULTURAL HERITAGE AND ECOLOGICAL RECOVERY?",
     "wordsCount": 477,
-    "durationSec": 213.0,
+    "durationSec": 213,
     "duration": "3m 33s",
-    "audioUrl": "audio/cc-inp/77.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/77.mp3",
     "jsonUrl": "audio/cc-inp/77.json"
   },
   {
@@ -698,7 +698,7 @@
     "wordsCount": 455,
     "durationSec": 196.2,
     "duration": "3m 16s",
-    "audioUrl": "audio/cc-inp/78.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/78.mp3",
     "jsonUrl": "audio/cc-inp/78.json"
   },
   {
@@ -707,7 +707,7 @@
     "wordsCount": 438,
     "durationSec": 178.6,
     "duration": "2m 58s",
-    "audioUrl": "audio/cc-inp/79.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/79.mp3",
     "jsonUrl": "audio/cc-inp/79.json"
   },
   {
@@ -716,7 +716,7 @@
     "wordsCount": 456,
     "durationSec": 200.8,
     "duration": "3m 20s",
-    "audioUrl": "audio/cc-inp/80.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/80.mp3",
     "jsonUrl": "audio/cc-inp/80.json"
   },
   {
@@ -725,7 +725,7 @@
     "wordsCount": 452,
     "durationSec": 203.5,
     "duration": "3m 23s",
-    "audioUrl": "audio/cc-inp/81.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/81.mp3",
     "jsonUrl": "audio/cc-inp/81.json"
   },
   {
@@ -734,7 +734,7 @@
     "wordsCount": 458,
     "durationSec": 211.9,
     "duration": "3m 31s",
-    "audioUrl": "audio/cc-inp/82.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/82.mp3",
     "jsonUrl": "audio/cc-inp/82.json"
   },
   {
@@ -743,7 +743,7 @@
     "wordsCount": 453,
     "durationSec": 205.6,
     "duration": "3m 25s",
-    "audioUrl": "audio/cc-inp/83.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/83.mp3",
     "jsonUrl": "audio/cc-inp/83.json"
   },
   {
@@ -752,7 +752,7 @@
     "wordsCount": 458,
     "durationSec": 194.7,
     "duration": "3m 14s",
-    "audioUrl": "audio/cc-inp/84.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/84.mp3",
     "jsonUrl": "audio/cc-inp/84.json"
   },
   {
@@ -761,7 +761,7 @@
     "wordsCount": 455,
     "durationSec": 210.1,
     "duration": "3m 30s",
-    "audioUrl": "audio/cc-inp/85.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/85.mp3",
     "jsonUrl": "audio/cc-inp/85.json"
   },
   {
@@ -770,7 +770,7 @@
     "wordsCount": 469,
     "durationSec": 201.6,
     "duration": "3m 21s",
-    "audioUrl": "audio/cc-inp/86.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/86.mp3",
     "jsonUrl": "audio/cc-inp/86.json"
   },
   {
@@ -779,7 +779,7 @@
     "wordsCount": 449,
     "durationSec": 167.4,
     "duration": "2m 47s",
-    "audioUrl": "audio/cc-inp/87.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/87.mp3",
     "jsonUrl": "audio/cc-inp/87.json"
   },
   {
@@ -788,7 +788,7 @@
     "wordsCount": 468,
     "durationSec": 180.2,
     "duration": "3m 00s",
-    "audioUrl": "audio/cc-inp/88.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/88.mp3",
     "jsonUrl": "audio/cc-inp/88.json"
   },
   {
@@ -797,7 +797,7 @@
     "wordsCount": 449,
     "durationSec": 199.2,
     "duration": "3m 19s",
-    "audioUrl": "audio/cc-inp/89.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/89.mp3",
     "jsonUrl": "audio/cc-inp/89.json"
   },
   {
@@ -806,7 +806,7 @@
     "wordsCount": 459,
     "durationSec": 199.7,
     "duration": "3m 19s",
-    "audioUrl": "audio/cc-inp/90.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/90.mp3",
     "jsonUrl": "audio/cc-inp/90.json"
   },
   {
@@ -815,7 +815,7 @@
     "wordsCount": 457,
     "durationSec": 197.2,
     "duration": "3m 17s",
-    "audioUrl": "audio/cc-inp/91.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/91.mp3",
     "jsonUrl": "audio/cc-inp/91.json"
   },
   {
@@ -824,7 +824,7 @@
     "wordsCount": 461,
     "durationSec": 198.3,
     "duration": "3m 18s",
-    "audioUrl": "audio/cc-inp/92.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/92.mp3",
     "jsonUrl": "audio/cc-inp/92.json"
   },
   {
@@ -833,7 +833,7 @@
     "wordsCount": 462,
     "durationSec": 216.5,
     "duration": "3m 36s",
-    "audioUrl": "audio/cc-inp/93.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/93.mp3",
     "jsonUrl": "audio/cc-inp/93.json"
   },
   {
@@ -842,7 +842,7 @@
     "wordsCount": 446,
     "durationSec": 191.5,
     "duration": "3m 11s",
-    "audioUrl": "audio/cc-inp/94.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/94.mp3",
     "jsonUrl": "audio/cc-inp/94.json"
   },
   {
@@ -851,7 +851,7 @@
     "wordsCount": 444,
     "durationSec": 207.7,
     "duration": "3m 27s",
-    "audioUrl": "audio/cc-inp/95.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/95.mp3",
     "jsonUrl": "audio/cc-inp/95.json"
   },
   {
@@ -860,7 +860,7 @@
     "wordsCount": 459,
     "durationSec": 198.5,
     "duration": "3m 18s",
-    "audioUrl": "audio/cc-inp/96.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/96.mp3",
     "jsonUrl": "audio/cc-inp/96.json"
   },
   {
@@ -869,7 +869,7 @@
     "wordsCount": 446,
     "durationSec": 200.5,
     "duration": "3m 20s",
-    "audioUrl": "audio/cc-inp/97.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/97.mp3",
     "jsonUrl": "audio/cc-inp/97.json"
   },
   {
@@ -878,7 +878,7 @@
     "wordsCount": 450,
     "durationSec": 210.8,
     "duration": "3m 30s",
-    "audioUrl": "audio/cc-inp/98.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/98.mp3",
     "jsonUrl": "audio/cc-inp/98.json"
   },
   {
@@ -887,7 +887,7 @@
     "wordsCount": 457,
     "durationSec": 198.9,
     "duration": "3m 18s",
-    "audioUrl": "audio/cc-inp/99.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/99.mp3",
     "jsonUrl": "audio/cc-inp/99.json"
   },
   {
@@ -896,7 +896,7 @@
     "wordsCount": 452,
     "durationSec": 198.7,
     "duration": "3m 18s",
-    "audioUrl": "audio/cc-inp/100.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/100.mp3",
     "jsonUrl": "audio/cc-inp/100.json"
   },
   {
@@ -905,7 +905,7 @@
     "wordsCount": 447,
     "durationSec": 207.8,
     "duration": "3m 27s",
-    "audioUrl": "audio/cc-inp/101.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/101.mp3",
     "jsonUrl": "audio/cc-inp/101.json"
   },
   {
@@ -914,7 +914,7 @@
     "wordsCount": 448,
     "durationSec": 209.5,
     "duration": "3m 29s",
-    "audioUrl": "audio/cc-inp/102.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/102.mp3",
     "jsonUrl": "audio/cc-inp/102.json"
   },
   {
@@ -923,7 +923,7 @@
     "wordsCount": 467,
     "durationSec": 202.1,
     "duration": "3m 22s",
-    "audioUrl": "audio/cc-inp/103.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/103.mp3",
     "jsonUrl": "audio/cc-inp/103.json"
   },
   {
@@ -932,16 +932,16 @@
     "wordsCount": 456,
     "durationSec": 205.3,
     "duration": "3m 25s",
-    "audioUrl": "audio/cc-inp/104.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/104.mp3",
     "jsonUrl": "audio/cc-inp/104.json"
   },
   {
     "id": 105,
     "title": "THE GAME THEORY OF HOW ALGORITHMS CAN DRIVE UP PRICES",
     "wordsCount": 460,
-    "durationSec": 211.0,
+    "durationSec": 211,
     "duration": "3m 31s",
-    "audioUrl": "audio/cc-inp/105.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/105.mp3",
     "jsonUrl": "audio/cc-inp/105.json"
   },
   {
@@ -950,7 +950,7 @@
     "wordsCount": 444,
     "durationSec": 185.4,
     "duration": "3m 05s",
-    "audioUrl": "audio/cc-inp/106.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/106.mp3",
     "jsonUrl": "audio/cc-inp/106.json"
   },
   {
@@ -959,7 +959,7 @@
     "wordsCount": 454,
     "durationSec": 204.5,
     "duration": "3m 24s",
-    "audioUrl": "audio/cc-inp/107.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/107.mp3",
     "jsonUrl": "audio/cc-inp/107.json"
   },
   {
@@ -968,7 +968,7 @@
     "wordsCount": 458,
     "durationSec": 202.2,
     "duration": "3m 22s",
-    "audioUrl": "audio/cc-inp/108.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/108.mp3",
     "jsonUrl": "audio/cc-inp/108.json"
   },
   {
@@ -977,7 +977,7 @@
     "wordsCount": 447,
     "durationSec": 175.6,
     "duration": "2m 55s",
-    "audioUrl": "audio/cc-inp/109.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/109.mp3",
     "jsonUrl": "audio/cc-inp/109.json"
   },
   {
@@ -986,7 +986,7 @@
     "wordsCount": 452,
     "durationSec": 200.5,
     "duration": "3m 20s",
-    "audioUrl": "audio/cc-inp/110.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/110.mp3",
     "jsonUrl": "audio/cc-inp/110.json"
   },
   {
@@ -995,7 +995,7 @@
     "wordsCount": 455,
     "durationSec": 190.7,
     "duration": "3m 10s",
-    "audioUrl": "audio/cc-inp/111.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/111.mp3",
     "jsonUrl": "audio/cc-inp/111.json"
   },
   {
@@ -1004,7 +1004,7 @@
     "wordsCount": 467,
     "durationSec": 197.8,
     "duration": "3m 17s",
-    "audioUrl": "audio/cc-inp/112.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/112.mp3",
     "jsonUrl": "audio/cc-inp/112.json"
   },
   {
@@ -1013,7 +1013,7 @@
     "wordsCount": 459,
     "durationSec": 194.5,
     "duration": "3m 14s",
-    "audioUrl": "audio/cc-inp/113.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/113.mp3",
     "jsonUrl": "audio/cc-inp/113.json"
   },
   {
@@ -1022,7 +1022,7 @@
     "wordsCount": 437,
     "durationSec": 226.2,
     "duration": "3m 46s",
-    "audioUrl": "audio/cc-inp/114.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/114.mp3",
     "jsonUrl": "audio/cc-inp/114.json"
   },
   {
@@ -1031,7 +1031,7 @@
     "wordsCount": 459,
     "durationSec": 222.6,
     "duration": "3m 42s",
-    "audioUrl": "audio/cc-inp/115.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/115.mp3",
     "jsonUrl": "audio/cc-inp/115.json"
   },
   {
@@ -1040,25 +1040,25 @@
     "wordsCount": 468,
     "durationSec": 212.4,
     "duration": "3m 32s",
-    "audioUrl": "audio/cc-inp/116.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/116.mp3",
     "jsonUrl": "audio/cc-inp/116.json"
   },
   {
     "id": 117,
     "title": "UK CAN CREATE 5,400 JOBS IF IT STOPS PLASTIC WASTE EXPORTS",
     "wordsCount": 440,
-    "durationSec": 209.0,
+    "durationSec": 209,
     "duration": "3m 29s",
-    "audioUrl": "audio/cc-inp/117.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/117.mp3",
     "jsonUrl": "audio/cc-inp/117.json"
   },
   {
     "id": 118,
     "title": "UK PARTY LEADERS URGED TO END ‘PERNICIOUS CURRENTS' OF HATRED FUELLING ANTI-MIGRANT PROTESTS",
     "wordsCount": 462,
-    "durationSec": 211.0,
+    "durationSec": 211,
     "duration": "3m 31s",
-    "audioUrl": "audio/cc-inp/118.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/118.mp3",
     "jsonUrl": "audio/cc-inp/118.json"
   },
   {
@@ -1067,16 +1067,16 @@
     "wordsCount": 456,
     "durationSec": 203.8,
     "duration": "3m 23s",
-    "audioUrl": "audio/cc-inp/119.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/119.mp3",
     "jsonUrl": "audio/cc-inp/119.json"
   },
   {
     "id": 120,
     "title": "‘WASTE IS A RESOURCE, NOT A NUISANCE'",
     "wordsCount": 453,
-    "durationSec": 201.0,
+    "durationSec": 201,
     "duration": "3m 21s",
-    "audioUrl": "audio/cc-inp/120.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/120.mp3",
     "jsonUrl": "audio/cc-inp/120.json"
   },
   {
@@ -1085,7 +1085,7 @@
     "wordsCount": 451,
     "durationSec": 213.8,
     "duration": "3m 33s",
-    "audioUrl": "audio/cc-inp/121.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/121.mp3",
     "jsonUrl": "audio/cc-inp/121.json"
   },
   {
@@ -1094,7 +1094,7 @@
     "wordsCount": 459,
     "durationSec": 190.6,
     "duration": "3m 10s",
-    "audioUrl": "audio/cc-inp/122.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/122.mp3",
     "jsonUrl": "audio/cc-inp/122.json"
   },
   {
@@ -1103,7 +1103,7 @@
     "wordsCount": 466,
     "durationSec": 214.9,
     "duration": "3m 34s",
-    "audioUrl": "audio/cc-inp/123.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/123.mp3",
     "jsonUrl": "audio/cc-inp/123.json"
   },
   {
@@ -1112,7 +1112,7 @@
     "wordsCount": 467,
     "durationSec": 209.4,
     "duration": "3m 29s",
-    "audioUrl": "audio/cc-inp/124.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/124.mp3",
     "jsonUrl": "audio/cc-inp/124.json"
   },
   {
@@ -1121,7 +1121,7 @@
     "wordsCount": 456,
     "durationSec": 191.1,
     "duration": "3m 11s",
-    "audioUrl": "audio/cc-inp/125.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/125.mp3",
     "jsonUrl": "audio/cc-inp/125.json"
   },
   {
@@ -1130,7 +1130,7 @@
     "wordsCount": 430,
     "durationSec": 193.6,
     "duration": "3m 13s",
-    "audioUrl": "audio/cc-inp/126.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/126.mp3",
     "jsonUrl": "audio/cc-inp/126.json"
   },
   {
@@ -1139,7 +1139,7 @@
     "wordsCount": 450,
     "durationSec": 193.4,
     "duration": "3m 13s",
-    "audioUrl": "audio/cc-inp/127.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/127.mp3",
     "jsonUrl": "audio/cc-inp/127.json"
   },
   {
@@ -1148,7 +1148,7 @@
     "wordsCount": 458,
     "durationSec": 204.2,
     "duration": "3m 24s",
-    "audioUrl": "audio/cc-inp/128.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/128.mp3",
     "jsonUrl": "audio/cc-inp/128.json"
   },
   {
@@ -1157,7 +1157,7 @@
     "wordsCount": 465,
     "durationSec": 218.1,
     "duration": "3m 38s",
-    "audioUrl": "audio/cc-inp/129.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/129.mp3",
     "jsonUrl": "audio/cc-inp/129.json"
   },
   {
@@ -1166,7 +1166,7 @@
     "wordsCount": 465,
     "durationSec": 214.7,
     "duration": "3m 34s",
-    "audioUrl": "audio/cc-inp/130.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/130.mp3",
     "jsonUrl": "audio/cc-inp/130.json"
   },
   {
@@ -1175,7 +1175,7 @@
     "wordsCount": 463,
     "durationSec": 201.1,
     "duration": "3m 21s",
-    "audioUrl": "audio/cc-inp/131.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/131.mp3",
     "jsonUrl": "audio/cc-inp/131.json"
   },
   {
@@ -1184,7 +1184,7 @@
     "wordsCount": 459,
     "durationSec": 208.5,
     "duration": "3m 28s",
-    "audioUrl": "audio/cc-inp/132.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/132.mp3",
     "jsonUrl": "audio/cc-inp/132.json"
   },
   {
@@ -1193,7 +1193,7 @@
     "wordsCount": 455,
     "durationSec": 203.2,
     "duration": "3m 23s",
-    "audioUrl": "audio/cc-inp/133.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/133.mp3",
     "jsonUrl": "audio/cc-inp/133.json"
   },
   {
@@ -1202,7 +1202,7 @@
     "wordsCount": 471,
     "durationSec": 201.4,
     "duration": "3m 21s",
-    "audioUrl": "audio/cc-inp/134.mp3",
+    "audioUrl": "https://cermp.github.io/Diclo/audio/cc-inp/134.mp3",
     "jsonUrl": "audio/cc-inp/134.json"
   }
 ]
