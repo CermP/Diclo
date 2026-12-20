@@ -55,8 +55,7 @@ button:disabled { cursor: not-allowed; }
 .skip-link:focus { transform: translateY(0); }
 .brand { display: inline-flex; align-items: center; gap: var(--space-3); font-family: var(--font-ui); font-size: 1.75rem; font-weight: 600; letter-spacing: -.055em; min-height: 44px; }
 .brand-dot { color: var(--accent); }
-.logo-slot { display: inline-block; width: 28px; height: 28px; border: 1px dashed var(--border-strong); border-radius: 2px; flex: 0 0 auto; }
-.logo-slot img { width: 100%; height: 100%; object-fit: contain; }
+.logo-slot { display: inline-block; width: 28px; height: 28px; background: url("diclo.svg") center / contain no-repeat; flex: 0 0 auto; }
 .eyebrow { font-family: var(--font-mono); font-size: var(--text-xs); letter-spacing: .065em; line-height: 1.6; color: var(--text-secondary); }
 .button { display: inline-flex; align-items: center; justify-content: space-between; gap: var(--space-8); background: var(--accent); color: var(--button-text); min-height: 52px; padding: var(--space-3) var(--space-6); font-size: var(--text-sm); font-weight: 500; border: 1px solid transparent; border-radius: var(--radius); transition: opacity .18s, transform .18s; }
 .button:hover { opacity: .88; }
