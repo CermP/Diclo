@@ -161,7 +161,10 @@
                     </div>
                 </div>
                 <aside class="library-guide" aria-label="Comment s’entraîner">
-                    <div class="library-art" data-asset-slot="library-illustration" role="img" aria-label="Emplacement réservé à une illustration de l’entraînement"><span class="eyebrow">FIG. 03</span><span class="library-art-label">Illustration à venir</span></div>
+                    <picture class="library-art" data-asset-slot="library-illustration">
+                        <source media="(max-width: 768px)" srcset="illustrations/rituel-mobile.webp" width="900" height="900">
+                        <img src="illustrations/rituel-desktop.webp" width="1500" height="900" loading="lazy" alt="Une boucle de fil bleu évoque le geste de répéter.">
+                    </picture>
                     <p class="eyebrow">LE PETIT RITUEL</p>
                     <h2>Écouter.<br>Répéter.<br>Recommencer.</h2>
                     <p>Suivez le texte, répétez pendant la pause et comparez votre voix à l’original.</p>
