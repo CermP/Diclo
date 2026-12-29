@@ -6,8 +6,6 @@
 // ========================================================
 
 document.addEventListener('DOMContentLoaded', () => {
-    const previewMemory = new Map();
-
     // ========================================================
     // TOAST NOTIFICATIONS
     // ========================================================
@@ -64,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function loadSettings() {
         try {
-            const saved = previewMemory.get(SETTINGS_KEY);
+            const saved = localStorage.getItem(SETTINGS_KEY);
             if (!saved) return { ...defaultSettings };
             const parsed = JSON.parse(saved);
             if (parsed.pauseMult === 2.0 || parsed.pauseMult === '2.0' || parsed.pauseMult === 2) {
@@ -77,7 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } catch (e) { return { ...defaultSettings }; }
     }
     function saveSettings(settings) {
-        try { previewMemory.set(SETTINGS_KEY, JSON.stringify(settings)); }
+        try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings)); }
         catch (e) {}
     }
 
@@ -89,7 +87,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function getStarredKey(lessonId) { return `diclo_starred_lesson_${lessonId}`; }
     function getStarredSegments(lessonId) {
         try {
-            const data = previewMemory.get(getStarredKey(lessonId));
+            const data = localStorage.getItem(getStarredKey(lessonId));
             return data ? JSON.parse(data) : [];
         } catch (e) { return []; }
     }
@@ -102,7 +100,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } else {
             list.splice(idx, 1);
         }
-        try { previewMemory.set(getStarredKey(lessonId), JSON.stringify(list)); } catch (e) {}
+        try { localStorage.setItem(getStarredKey(lessonId), JSON.stringify(list)); } catch (e) {}
         return list;
     }
 
@@ -560,6 +558,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const drawerPrepTime = document.getElementById('drawer-prep-time');
     const drawerPrepVal = document.getElementById('drawer-prep-val');
     const drawerGranularity = document.querySelectorAll('#drawer-granularity .seg-btn');
+    const granularityCycleBtn = document.getElementById('granularity-cycle-btn');
+    const GRANULARITY_CYCLE = ['sentence', 'comma', 'word'];
+    const GRANULARITY_LABELS = { sentence: 'Phrases', comma: 'Virgules', word: 'Mots' };
     const drawerLoopPills = document.querySelectorAll('#drawer-loop-pills .loop-pill');
     const drawerAutoPause = document.getElementById('drawer-auto-pause');
     const drawerAutoNext = document.getElementById('drawer-auto-next');
@@ -909,9 +910,23 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function syncGranularityUI(gran) {
+        const activeGran = GRANULARITY_CYCLE.includes(gran) ? gran : 'sentence';
         [shadSegBtns, drawerGranularity].forEach(btns => {
-            btns.forEach(b => b.classList.toggle('active', b.dataset.granularity === gran));
+            btns.forEach(b => b.classList.toggle('active', b.dataset.granularity === activeGran));
         });
+        if (granularityCycleBtn) {
+            const currentLabel = GRANULARITY_LABELS[activeGran];
+            const nextGran = GRANULARITY_CYCLE[(GRANULARITY_CYCLE.indexOf(activeGran) + 1) % GRANULARITY_CYCLE.length];
+            const nextLabel = GRANULARITY_LABELS[nextGran];
+            granularityCycleBtn.dataset.granularity = activeGran;
+            const labelEl = granularityCycleBtn.querySelector('.granularity-cycle-label');
+            if (labelEl) labelEl.textContent = currentLabel;
+            granularityCycleBtn.querySelectorAll('.granularity-dot').forEach(dot => {
+                dot.classList.toggle('active', dot.dataset.step === activeGran);
+            });
+            granularityCycleBtn.title = `Découpage : ${currentLabel} (cliquer pour passer à ${nextLabel})`;
+            granularityCycleBtn.setAttribute('aria-label', `Découpage : ${currentLabel}. Cliquer pour passer au mode ${nextLabel}`);
+        }
     }
 
     // ========================================================
@@ -1158,6 +1173,14 @@ document.addEventListener('DOMContentLoaded', () => {
             btn.addEventListener('click', () => handleGranularityChange(btn.dataset.granularity));
         });
     });
+
+    if (granularityCycleBtn) {
+        granularityCycleBtn.addEventListener('click', () => {
+            const idx = GRANULARITY_CYCLE.indexOf(userSettings.granularity);
+            const next = GRANULARITY_CYCLE[(idx + 1) % GRANULARITY_CYCLE.length];
+            handleGranularityChange(next);
+        });
+    }
 
     // Typography pills in drawer
     document.querySelectorAll('#font-family-options .option-pill').forEach(pill => {
@@ -1645,7 +1668,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 span.appendChild(wSpan);
             });
             span.addEventListener('click', () => jumpToSegment(i));
-            span.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); jumpToSegment(i); } });
+            span.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); jumpToSegment(i); } });
             shadTextDisplay.appendChild(span);
         });
     }

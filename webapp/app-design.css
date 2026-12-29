@@ -87,6 +87,13 @@ button, input, select { font-family: var(--font-ui); }
 .favorite-mark .star-icon, .favorite-filter > span:first-child { display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .favorite-mark svg, .favorite-filter svg { display: block; width: 18px; height: 18px; vertical-align: initial; margin: 0; }
 .dc-btn.favorite-filter { width: auto; height: 44px; padding-inline: var(--space-3); }
+.dc-bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: var(--space-3); }
+.dc-bar .dc-transport { grid-column: 2; }
+.dc-btn.dc-granularity-cycle { grid-column: 3; justify-self: end; width: auto; height: 44px; padding-inline: var(--space-3); border-radius: var(--radius); gap: var(--space-2); font-size: var(--text-xs); font-weight: 500; white-space: nowrap; }
+.granularity-cycle-label { min-width: 7.5ch; text-align: left; }
+.granularity-dots { display: inline-flex; align-items: center; gap: 4px; }
+.granularity-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--border-strong); transition: background .15s, transform .15s; }
+.granularity-dot.active { background: var(--accent); transform: scale(1.2); }
 .favorite-filter [id$="count"] { font-family: var(--font-mono); font-size: var(--text-xs); min-width: 1ch; }
 .favorite-filter.active, .toolbar-btn.is-starred { color: var(--accent); border-color: var(--accent); background: var(--accent-dim); }
 .toolbar-favorites { display: none; }
