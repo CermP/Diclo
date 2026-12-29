@@ -70,6 +70,7 @@ button, input, select { font-family: var(--font-ui); }
 .segment-span:hover { background: var(--accent-dim); }
 .segment-span.active { color: var(--text-primary); background: var(--accent-dim); box-shadow: none; }
 .word-span.is-active-word { color: var(--button-text) !important; background: var(--accent); box-shadow: none; }
+.word-span.is-playing-snippet { color: var(--button-text) !important; background: var(--accent); border-radius: 3px; animation: none; }
 .option-pill, .speed-preset, .toolbar-btn, .dc-btn { min-height: 44px; }
 .toolbar-btn, .dc-btn { min-width: 44px; }
 .option-pill, .speed-preset, .toolbar-btn, .param label, .setting-label { font-size: max(.75rem, 1em); }

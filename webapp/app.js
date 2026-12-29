@@ -1663,8 +1663,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 wSpan.dataset.start = w.start;
                 wSpan.dataset.end = w.end;
                 wSpan.dataset.wordIndex = wIdx;
-                wSpan.title = `"${w.text}" (${w.start.toFixed(1)}s)`;
-                // wSpan.addEventListener('click', (e) => { e.stopPropagation(); playWordSnippet(w.start, w.end, wSpan); }); // Removed to allow clicking on the sentence to jump to it
+                wSpan.title = `Clic droit : écouter « ${w.text} »`;
+                wSpan.addEventListener('contextmenu', (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    playWordSnippet(w.start, w.end, wSpan);
+                });
                 span.appendChild(wSpan);
             });
             span.addEventListener('click', () => jumpToSegment(i));
@@ -1673,17 +1677,83 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    let wordSnippetTimeout = null;
+    const WORD_PRE_ROLL = 0.09;
+    const WORD_POST_ROLL = 0.07;
+    let wordSnippetRaf = null;
+    let wordSnippetToken = 0;
+    let activeSnippetEl = null;
+
+    function stopWordSnippet(pauseAudio = false) {
+        wordSnippetToken++;
+        if (wordSnippetRaf) {
+            cancelAnimationFrame(wordSnippetRaf);
+            wordSnippetRaf = null;
+        }
+        if (activeSnippetEl) {
+            activeSnippetEl.classList.remove('is-playing-snippet');
+            activeSnippetEl = null;
+        }
+        if (pauseAudio && shadAudio && !shadIsPlaying) {
+            shadAudio.pause();
+        }
+    }
+
     function playWordSnippet(start, end, wSpan) {
         if (!shadAudio) return;
-        if (wSpan) { wSpan.classList.add('is-playing-snippet'); setTimeout(() => wSpan.classList.remove('is-playing-snippet'), 350); }
-        const wasPlaying = shadIsPlaying;
-        if (wasPlaying) stopShadowing();
-        shadAudio.currentTime = Math.max(0, start - 0.04);
-        shadAudio.play().catch(() => {});
-        const durationMs = Math.max(220, (end - start + 0.12) * 1000);
-        if (wordSnippetTimeout) clearTimeout(wordSnippetTimeout);
-        wordSnippetTimeout = setTimeout(() => shadAudio.pause(), durationMs);
+        if (shadIsPlaying) stopShadowing();
+        stopWordSnippet(true);
+        const token = ++wordSnippetToken;
+        if (wSpan) {
+            activeSnippetEl = wSpan;
+            wSpan.classList.add('is-playing-snippet');
+        }
+        const playStart = Math.max(0, start - WORD_PRE_ROLL);
+        const rawEnd = Math.max(end, start + 0.12) + WORD_POST_ROLL;
+        const getPlayEnd = () => Number.isFinite(shadAudio.duration) ? Math.min(shadAudio.duration, rawEnd) : rawEnd;
+
+        const checkSnippetEnd = () => {
+            if (token !== wordSnippetToken) return;
+            if (shadAudio.paused || shadAudio.seeking) {
+                if (shadAudio.ended) {
+                    stopWordSnippet(false);
+                    return;
+                }
+                wordSnippetRaf = requestAnimationFrame(checkSnippetEnd);
+                return;
+            }
+            if (shadAudio.currentTime < playStart - 0.08) {
+                wordSnippetRaf = requestAnimationFrame(checkSnippetEnd);
+                return;
+            }
+            if (shadAudio.ended || shadAudio.currentTime >= getPlayEnd()) {
+                shadAudio.pause();
+                stopWordSnippet(false);
+                return;
+            }
+            wordSnippetRaf = requestAnimationFrame(checkSnippetEnd);
+        };
+
+        const runSnippet = async () => {
+            if (token !== wordSnippetToken) return;
+            try {
+                shadAudio.playbackRate = parseFloat(userSettings.speed) || 1.0;
+                shadAudio.currentTime = playStart;
+                const seekApplied = Math.abs(shadAudio.currentTime - playStart) <= 0.08;
+                const playPromise = shadAudio.play();
+                if (seekApplied) wordSnippetRaf = requestAnimationFrame(checkSnippetEnd);
+                await playPromise;
+                if (token !== wordSnippetToken) return;
+                if (shadAudio.currentTime < playStart - 0.08 || (!seekApplied && shadAudio.currentTime > getPlayEnd() + 0.08)) {
+                    shadAudio.currentTime = playStart;
+                }
+                if (!seekApplied) wordSnippetRaf = requestAnimationFrame(checkSnippetEnd);
+            } catch (e) {
+                if (token === wordSnippetToken) stopWordSnippet(false);
+            }
+        };
+
+        if (shadAudio.readyState >= 1) runSnippet();
+        else shadAudio.addEventListener('loadedmetadata', runSnippet, { once: true });
     }
 
     function updateActiveWordHighlight(segmentIndex, currentTime) {
@@ -1913,6 +1983,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function stopShadowing() {
+        stopWordSnippet(false);
         playbackGeneration++;
         comparisonPlaybackToken++;
         shadIsPlaying = false;
@@ -1932,6 +2003,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function startShadowing() {
+        stopWordSnippet(false);
         comparisonPlaybackToken++;
         userAudio?.pause();
         if (shadCurrentSegmentIndex >= shadSegments.length) shadCurrentSegmentIndex = 0;
@@ -1964,7 +2036,13 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
         const seg = shadSegments[index];
-        lastOriginalSegmentSlice = { start: seg.start, end: seg.end };
+        const isWordMode = userSettings.granularity === 'word';
+        const playStart = isWordMode ? Math.max(0, seg.start - WORD_PRE_ROLL) : seg.start;
+        const getPlayEnd = () => {
+            const rawEnd = isWordMode ? Math.max(seg.end, seg.start + 0.12) + WORD_POST_ROLL : seg.end;
+            return Number.isFinite(shadAudio.duration) ? Math.min(shadAudio.duration, rawEnd) : rawEnd;
+        };
+        lastOriginalSegmentSlice = { start: playStart, end: getPlayEnd() };
         highlightSegment(index);
 
         shadStatus.className = "status-bar state-listening";
@@ -1975,13 +2053,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const checkEnd = () => {
             if (!shadIsPlaying || generation !== playbackGeneration) return;
-            if (shadAudio.paused || shadAudio.seeking || shadAudio.currentTime < seg.start - 0.08) {
+            if (shadAudio.paused || shadAudio.seeking || shadAudio.currentTime < playStart - 0.08) {
                 shadAnimFrame = requestAnimationFrame(checkEnd);
                 return;
             }
             updateTimelineUI();
             updateActiveWordHighlight(index, shadAudio.currentTime);
-            if (shadAudio.currentTime >= seg.end) {
+            if (shadAudio.ended || shadAudio.currentTime >= getPlayEnd()) {
                 clearActiveWordHighlight();
                 shadAudio.pause();
                 const isAutoPause = isMicEnabled() || (autoPauseToggle && autoPauseToggle.checked) || (drawerAutoPause && drawerAutoPause.checked);
@@ -2005,16 +2083,17 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!shadIsPlaying || generation !== playbackGeneration || started) return;
             started = true;
             try {
-                shadAudio.currentTime = seg.start;
-                const seekApplied = Math.abs(shadAudio.currentTime - seg.start) <= 0.08;
+                lastOriginalSegmentSlice = { start: playStart, end: getPlayEnd() };
+                shadAudio.currentTime = playStart;
+                const seekApplied = Math.abs(shadAudio.currentTime - playStart) <= 0.08;
                 const playPromise = shadAudio.play();
                 if (seekApplied) shadAnimFrame = requestAnimationFrame(checkEnd);
                 await playPromise;
                 if (!shadIsPlaying || generation !== playbackGeneration) return;
                 // Retry only a failed seek, never rewind valid playback merely
                 // because the play promise resolved after the clock advanced.
-                if (shadAudio.currentTime < seg.start - 0.08 || (!seekApplied && shadAudio.currentTime > seg.end + 0.08)) {
-                    shadAudio.currentTime = seg.start;
+                if (shadAudio.currentTime < playStart - 0.08 || (!seekApplied && shadAudio.currentTime > getPlayEnd() + 0.08)) {
+                    shadAudio.currentTime = playStart;
                 }
                 if (!seekApplied) shadAnimFrame = requestAnimationFrame(checkEnd);
             } catch (error) {
