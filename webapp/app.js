@@ -1664,14 +1664,26 @@ document.addEventListener('DOMContentLoaded', () => {
                 wSpan.dataset.end = w.end;
                 wSpan.dataset.wordIndex = wIdx;
                 wSpan.title = `Clic droit : écouter « ${w.text} »`;
+                wSpan.addEventListener('mousedown', (e) => {
+                    if (e.button === 2) e.preventDefault();
+                });
                 wSpan.addEventListener('contextmenu', (e) => {
                     e.preventDefault();
                     e.stopPropagation();
+                    if (document.activeElement?.classList?.contains('segment-span')) {
+                        document.activeElement.blur();
+                    }
                     playWordSnippet(w.start, w.end, wSpan);
                 });
                 span.appendChild(wSpan);
             });
-            span.addEventListener('click', () => jumpToSegment(i));
+            span.addEventListener('mousedown', (e) => {
+                if (e.button === 2) e.preventDefault();
+            });
+            span.addEventListener('click', (e) => {
+                jumpToSegment(i);
+                if (e.detail > 0) span.blur();
+            });
             span.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); jumpToSegment(i); } });
             shadTextDisplay.appendChild(span);
         });
