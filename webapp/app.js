@@ -1456,6 +1456,7 @@ document.addEventListener('DOMContentLoaded', () => {
             shadAudio.src = lesson.audioUrl;
             shadAudio.load(); // Reinitialize the audio element properly
             shadAudio.playbackRate = userSettings.speed;
+            preloadLessonAudioBuffer(lesson.audioUrl, request);
             buildSegments(); renderText();
 
             if (activeLessonNum) activeLessonNum.textContent = `Texte ${lesson.id}`;
@@ -1581,9 +1582,11 @@ document.addEventListener('DOMContentLoaded', () => {
             resetComparison();
             shadAudio.pause();
             shadAudio.currentTime = 0;
-            shadAudio.src = URL.createObjectURL(shadAudioInput.files[0]);
+            const customUrl = URL.createObjectURL(shadAudioInput.files[0]);
+            shadAudio.src = customUrl;
             shadAudio.load();
             shadAudio.playbackRate = userSettings.speed;
+            preloadLessonAudioBuffer(customUrl, lessonLoadGeneration);
             try {
                 shadWords = JSON.parse(await shadJsonInput.files[0].text());
                 currentLessonIndex = -1;
@@ -1615,23 +1618,89 @@ document.addEventListener('DOMContentLoaded', () => {
     // ========================================================
     // SEGMENTATION & RENDERING
     // ========================================================
+    function isSpokenWord(w) {
+        if (!w || !w.text) return false;
+        if (typeof w.start !== 'number' || typeof w.end !== 'number' || w.end <= w.start) return false;
+        return /[a-zA-Z0-9\u00C0-\u024F]/.test(w.text);
+    }
+
+    function getWordPlaybackBounds(globalIdx) {
+        const w = shadWords[globalIdx];
+        if (!w) return { start: 0, end: 0 };
+        let prevEnd = 0;
+        for (let j = globalIdx - 1; j >= 0; j--) {
+            if (isSpokenWord(shadWords[j])) { prevEnd = shadWords[j].end; break; }
+        }
+        let nextStart = null;
+        for (let j = globalIdx + 1; j < shadWords.length; j++) {
+            if (isSpokenWord(shadWords[j])) { nextStart = shadWords[j].start; break; }
+        }
+        const gapBefore = Math.max(0, w.start - prevEnd);
+        const gapAfter = nextStart !== null ? Math.max(0, nextStart - w.end) : 0.05;
+        const preRoll = Math.min(0.03, gapBefore * 0.8);
+        const postRoll = Math.min(0.025, gapAfter * 0.7);
+        const maxDur = lessonAudioBuffer?.duration || (Number.isFinite(shadAudio?.duration) ? shadAudio.duration : null);
+        const start = Math.max(0, w.start - preRoll);
+        let end = w.end + postRoll;
+        if (nextStart !== null) end = Math.min(end, nextStart);
+        if (maxDur !== null) end = Math.min(end, maxDur);
+        if (end < start + 0.03) end = Math.min(maxDur ?? (start + 0.03), start + 0.03);
+        return { start, end };
+    }
+
+    function getSegmentWordBounds(seg) {
+        if (!seg || !seg.words || !seg.words.length) return { start: seg?.start || 0, end: seg?.end || 0 };
+        const spokenIndices = seg.words
+            .filter(w => isSpokenWord(w) && typeof w._globalIndex === 'number')
+            .map(w => w._globalIndex);
+        if (!spokenIndices.length) return { start: seg.start, end: seg.end };
+        const firstBounds = getWordPlaybackBounds(spokenIndices[0]);
+        const lastBounds = getWordPlaybackBounds(spokenIndices[spokenIndices.length - 1]);
+        return { start: firstBounds.start, end: Math.max(firstBounds.end, lastBounds.end) };
+    }
+
     function buildSegments() {
         shadSegments = [];
+        const gran = userSettings.granularity;
         let currentSeg = { text: "", start: -1, end: -1, words: [] };
         for (let i = 0; i < shadWords.length; i++) {
             const w = shadWords[i];
-            if (currentSeg.start === -1) currentSeg.start = w.start;
-            currentSeg.end = w.end;
+            w._globalIndex = i;
+            const spoken = isSpokenWord(w);
+            if (spoken) {
+                if (currentSeg.start === -1) currentSeg.start = w.start;
+                currentSeg.end = w.end;
+            }
             currentSeg.words.push(w);
             currentSeg.text += (currentSeg.text ? " " : "") + w.text;
+
             let cut = false;
-            const gran = userSettings.granularity;
-            if (gran === 'word') cut = true;
-            else if (gran === 'comma') { if (/[.,;!?]/.test(w.text)) cut = true; }
-            else { if (/[.!?]/.test(w.text)) cut = true; }
-            if (cut || i === shadWords.length - 1) {
+            if (gran === 'word') {
+                // Ne jamais isoler un tiret '–' ou '[…]' en segment autonome de 0s
+                if (spoken) cut = true;
+            } else if (gran === 'comma') {
+                if (/[.,;!?]/.test(w.text) && currentSeg.start !== -1) cut = true;
+            } else {
+                if (/[.!?]/.test(w.text) && currentSeg.start !== -1) cut = true;
+            }
+
+            if (cut) {
                 shadSegments.push({ ...currentSeg, originalIndex: shadSegments.length });
                 currentSeg = { text: "", start: -1, end: -1, words: [] };
+            }
+        }
+        if (currentSeg.words.length > 0) {
+            if (currentSeg.start === -1 && shadSegments.length > 0) {
+                // Rattacher les tokens non prononcés de fin (ex: '[…]' ou '–') au dernier segment
+                const last = shadSegments[shadSegments.length - 1];
+                last.words.push(...currentSeg.words);
+                last.text += " " + currentSeg.text;
+            } else {
+                if (currentSeg.start === -1) {
+                    currentSeg.start = currentSeg.words[0].start || 0;
+                    currentSeg.end = currentSeg.words[currentSeg.words.length - 1].end || currentSeg.start;
+                }
+                shadSegments.push({ ...currentSeg, originalIndex: shadSegments.length });
             }
         }
     }
@@ -1663,18 +1732,20 @@ document.addEventListener('DOMContentLoaded', () => {
                 wSpan.dataset.start = w.start;
                 wSpan.dataset.end = w.end;
                 wSpan.dataset.wordIndex = wIdx;
-                wSpan.title = `Clic droit : écouter « ${w.text} »`;
-                wSpan.addEventListener('mousedown', (e) => {
-                    if (e.button === 2) e.preventDefault();
-                });
-                wSpan.addEventListener('contextmenu', (e) => {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    if (document.activeElement?.classList?.contains('segment-span')) {
-                        document.activeElement.blur();
-                    }
-                    playWordSnippet(w.start, w.end, wSpan);
-                });
+                if (isSpokenWord(w)) {
+                    wSpan.title = `Clic droit : écouter « ${w.text} »`;
+                    wSpan.addEventListener('mousedown', (e) => {
+                        if (e.button === 2) e.preventDefault();
+                    });
+                    wSpan.addEventListener('contextmenu', (e) => {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        if (document.activeElement?.classList?.contains('segment-span')) {
+                            document.activeElement.blur();
+                        }
+                        playWordSnippet(w._globalIndex, wSpan);
+                    });
+                }
                 span.appendChild(wSpan);
             });
             span.addEventListener('mousedown', (e) => {
@@ -1689,8 +1760,93 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    const WORD_PRE_ROLL = 0.03;
-    const WORD_POST_ROLL = 0.04;
+    // ========================================================
+    // WEB AUDIO SAMPLE-ACCURATE ENGINE (mots isolés & mode Mots)
+    // ========================================================
+    let playbackAudioCtx = null;
+    let lessonAudioBuffer = null;
+    let lessonAudioBufferPromise = null;
+    let lessonAudioBufferGen = 0;
+    let activeSnippetSource = null;
+    let activeSegmentSource = null;
+
+    function getPlaybackAudioCtx() {
+        if (!playbackAudioCtx) {
+            const Ctx = window.AudioContext || window.webkitAudioContext;
+            if (Ctx) playbackAudioCtx = new Ctx();
+        }
+        return playbackAudioCtx;
+    }
+
+    function stopBufferSource(src) {
+        if (!src) return;
+        try { src.onended = null; src.stop(); } catch (e) {}
+        try { src.disconnect(); } catch (e) {}
+    }
+
+    function preloadLessonAudioBuffer(url, gen) {
+        lessonAudioBufferGen = gen;
+        lessonAudioBuffer = null;
+        lessonAudioBufferPromise = null;
+        const ctx = getPlaybackAudioCtx();
+        if (!ctx || !url) return;
+        const promise = fetch(url)
+            .then(res => { if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.arrayBuffer(); })
+            .then(arr => ctx.decodeAudioData(arr))
+            .then(buf => {
+                if (gen === lessonAudioBufferGen) {
+                    lessonAudioBuffer = buf;
+                    return buf;
+                }
+                return null;
+            })
+            .catch(() => null);
+        lessonAudioBufferPromise = promise;
+    }
+
+    async function getReadyAudioBuffer() {
+        if (lessonAudioBuffer) return lessonAudioBuffer;
+        if (lessonAudioBufferPromise) {
+            try { return await lessonAudioBufferPromise; } catch (e) { return null; }
+        }
+        return null;
+    }
+
+    async function playBufferSlice(buffer, startSec, endSec, speed, onEnded) {
+        const ctx = getPlaybackAudioCtx();
+        if (!ctx || !buffer) return null;
+        if (ctx.state === 'suspended') {
+            try { await ctx.resume(); } catch (e) {}
+        }
+        const rate = Math.max(0.5, Math.min(2.0, parseFloat(speed) || 1.0));
+        const safeStart = Math.max(0, Math.min(startSec, Math.max(0, buffer.duration - 0.01)));
+        const bufDuration = Math.max(0.03, Math.min(endSec, buffer.duration) - safeStart);
+        const wallDuration = bufDuration / rate;
+
+        const source = ctx.createBufferSource();
+        source.buffer = buffer;
+        source.playbackRate.value = rate;
+
+        const gain = ctx.createGain();
+        const now = ctx.currentTime;
+        const fadeIn = Math.min(0.008, wallDuration * 0.2);
+        const fadeOut = Math.min(0.014, wallDuration * 0.25);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(1.0, now + fadeIn);
+        gain.gain.setValueAtTime(1.0, Math.max(now + fadeIn, now + wallDuration - fadeOut));
+        gain.gain.linearRampToValueAtTime(0.0001, now + wallDuration);
+
+        source.connect(gain);
+        gain.connect(ctx.destination);
+        source.onended = () => {
+            try { gain.disconnect(); } catch (e) {}
+            if (onEnded) onEnded();
+        };
+        source.start(now, safeStart, bufDuration);
+        return { source, startedAt: now, safeStart, bufDuration, rate };
+    }
+
     let wordSnippetRaf = null;
     let wordSnippetToken = 0;
     let activeSnippetEl = null;
@@ -1701,6 +1857,10 @@ document.addEventListener('DOMContentLoaded', () => {
             cancelAnimationFrame(wordSnippetRaf);
             wordSnippetRaf = null;
         }
+        if (activeSnippetSource) {
+            stopBufferSource(activeSnippetSource);
+            activeSnippetSource = null;
+        }
         if (activeSnippetEl) {
             activeSnippetEl.classList.remove('is-playing-snippet');
             activeSnippetEl = null;
@@ -1710,8 +1870,10 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    function playWordSnippet(start, end, wSpan) {
+    async function playWordSnippet(globalIdx, wSpan) {
         if (!shadAudio) return;
+        const bounds = getWordPlaybackBounds(globalIdx);
+        if (bounds.end <= bounds.start) return;
         if (shadIsPlaying) stopShadowing();
         stopWordSnippet(true);
         const token = ++wordSnippetToken;
@@ -1719,17 +1881,36 @@ document.addEventListener('DOMContentLoaded', () => {
             activeSnippetEl = wSpan;
             wSpan.classList.add('is-playing-snippet');
         }
-        const playStart = Math.max(0, start - WORD_PRE_ROLL);
-        const rawEnd = Math.max(end, start + 0.12) + WORD_POST_ROLL;
-        const getPlayEnd = () => Number.isFinite(shadAudio.duration) ? Math.min(shadAudio.duration, rawEnd) : rawEnd;
+        const speed = parseFloat(userSettings.speed) || 1.0;
+
+        // Voie prioritaire : Web Audio API (précision à l'échantillon près, zéro débordement sur le mot suivant)
+        const buffer = await getReadyAudioBuffer();
+        if (token !== wordSnippetToken) return;
+        if (buffer) {
+            const handle = await playBufferSlice(buffer, bounds.start, bounds.end, speed, () => {
+                if (token === wordSnippetToken) {
+                    activeSnippetSource = null;
+                    stopWordSnippet(false);
+                }
+            });
+            if (token !== wordSnippetToken) {
+                if (handle) stopBufferSource(handle.source);
+                return;
+            }
+            if (handle) {
+                activeSnippetSource = handle.source;
+                return;
+            }
+        }
+
+        // Repli HTMLAudioElement uniquement si le buffer Web Audio n'est pas disponible
+        const playStart = bounds.start;
+        const playEnd = bounds.end;
 
         const checkSnippetEnd = () => {
             if (token !== wordSnippetToken) return;
             if (shadAudio.paused || shadAudio.seeking) {
-                if (shadAudio.ended) {
-                    stopWordSnippet(false);
-                    return;
-                }
+                if (shadAudio.ended) { stopWordSnippet(false); return; }
                 wordSnippetRaf = requestAnimationFrame(checkSnippetEnd);
                 return;
             }
@@ -1737,7 +1918,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 wordSnippetRaf = requestAnimationFrame(checkSnippetEnd);
                 return;
             }
-            if (shadAudio.ended || shadAudio.currentTime >= getPlayEnd()) {
+            if (shadAudio.ended || shadAudio.currentTime >= playEnd) {
                 shadAudio.pause();
                 stopWordSnippet(false);
                 return;
@@ -1748,14 +1929,14 @@ document.addEventListener('DOMContentLoaded', () => {
         const runSnippet = async () => {
             if (token !== wordSnippetToken) return;
             try {
-                shadAudio.playbackRate = parseFloat(userSettings.speed) || 1.0;
+                shadAudio.playbackRate = speed;
                 shadAudio.currentTime = playStart;
                 const seekApplied = Math.abs(shadAudio.currentTime - playStart) <= 0.08;
                 const playPromise = shadAudio.play();
                 if (seekApplied) wordSnippetRaf = requestAnimationFrame(checkSnippetEnd);
                 await playPromise;
                 if (token !== wordSnippetToken) return;
-                if (shadAudio.currentTime < playStart - 0.08 || (!seekApplied && shadAudio.currentTime > getPlayEnd() + 0.08)) {
+                if (shadAudio.currentTime < playStart - 0.08 || (!seekApplied && shadAudio.currentTime > playEnd + 0.08)) {
                     shadAudio.currentTime = playStart;
                 }
                 if (!seekApplied) wordSnippetRaf = requestAnimationFrame(checkSnippetEnd);
@@ -1996,6 +2177,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function stopShadowing() {
         stopWordSnippet(false);
+        if (activeSegmentSource) {
+            stopBufferSource(activeSegmentSource);
+            activeSegmentSource = null;
+        }
         playbackGeneration++;
         comparisonPlaybackToken++;
         shadIsPlaying = false;
@@ -2037,6 +2222,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function playSegment(index) {
         if (!shadIsPlaying) return;
+        if (activeSegmentSource) {
+            stopBufferSource(activeSegmentSource);
+            activeSegmentSource = null;
+        }
         const generation = ++playbackGeneration;
         cancelAnimationFrame(shadAnimFrame);
         if (index >= shadSegments.length) {
@@ -2049,9 +2238,10 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         const seg = shadSegments[index];
         const isWordMode = userSettings.granularity === 'word';
-        const playStart = isWordMode ? Math.max(0, seg.start - WORD_PRE_ROLL) : seg.start;
+        const wordBounds = isWordMode ? getSegmentWordBounds(seg) : null;
+        const playStart = isWordMode ? wordBounds.start : seg.start;
         const getPlayEnd = () => {
-            const rawEnd = isWordMode ? Math.max(seg.end, seg.start + 0.12) + WORD_POST_ROLL : seg.end;
+            const rawEnd = isWordMode ? wordBounds.end : seg.end;
             return Number.isFinite(shadAudio.duration) ? Math.min(shadAudio.duration, rawEnd) : rawEnd;
         };
         lastOriginalSegmentSlice = { start: playStart, end: getPlayEnd() };
@@ -2063,59 +2253,103 @@ document.addEventListener('DOMContentLoaded', () => {
         shadProgress.style.width = '0%';
         countdownTimer.classList.add('hidden');
 
-        const checkEnd = () => {
+        const finishListening = () => {
             if (!shadIsPlaying || generation !== playbackGeneration) return;
-            if (shadAudio.paused || shadAudio.seeking || shadAudio.currentTime < playStart - 0.08) {
-                shadAnimFrame = requestAnimationFrame(checkEnd);
-                return;
+            clearActiveWordHighlight();
+            shadAudio.pause();
+            if (activeSegmentSource) {
+                stopBufferSource(activeSegmentSource);
+                activeSegmentSource = null;
             }
-            updateTimelineUI();
-            updateActiveWordHighlight(index, shadAudio.currentTime);
-            if (shadAudio.ended || shadAudio.currentTime >= getPlayEnd()) {
-                clearActiveWordHighlight();
-                shadAudio.pause();
-                const isAutoPause = isMicEnabled() || (autoPauseToggle && autoPauseToggle.checked) || (drawerAutoPause && drawerAutoPause.checked);
-                if (isAutoPause) {
-                    doPausePhase(seg, index, generation);
+            const isAutoPause = isMicEnabled() || (autoPauseToggle && autoPauseToggle.checked) || (drawerAutoPause && drawerAutoPause.checked);
+            if (isAutoPause) {
+                doPausePhase(seg, index, generation);
+            } else {
+                const isAutoNext = isAutoNextActive();
+                if (!isAutoNext) {
+                    stopShadowing();
                 } else {
-                    const isAutoNext = isAutoNextActive();
-                    if (!isAutoNext) {
-                        stopShadowing();
-                    } else {
-                        shadCurrentSegmentIndex = getNextSegmentIndex(index);
-                        playSegment(shadCurrentSegmentIndex);
+                    shadCurrentSegmentIndex = getNextSegmentIndex(index);
+                    playSegment(shadCurrentSegmentIndex);
+                }
+            }
+        };
+
+        // En mode Mots, utiliser Web Audio API pour un découpage exact à l'échantillon près
+        if (isWordMode) {
+            (async () => {
+                const buffer = await getReadyAudioBuffer();
+                if (!shadIsPlaying || generation !== playbackGeneration) return;
+                if (buffer) {
+                    const speed = parseFloat(userSettings.speed) || 1.0;
+                    const endSec = Math.min(buffer.duration, wordBounds.end);
+                    lastOriginalSegmentSlice = { start: playStart, end: endSec };
+                    if (shadAudio.readyState >= 1) shadAudio.currentTime = playStart;
+                    updateTimelineUI();
+                    updateActiveWordHighlight(index, seg.start);
+                    const handle = await playBufferSlice(buffer, playStart, endSec, speed, () => {
+                        if (generation === playbackGeneration) {
+                            activeSegmentSource = null;
+                            finishListening();
+                        }
+                    });
+                    if (!shadIsPlaying || generation !== playbackGeneration) {
+                        if (handle) stopBufferSource(handle.source);
+                        return;
+                    }
+                    if (handle) {
+                        activeSegmentSource = handle.source;
+                        return;
                     }
                 }
-            } else {
-                shadAnimFrame = requestAnimationFrame(checkEnd);
-            }
-        };
-        let started = false;
-        const doPlay = async () => {
-            if (!shadIsPlaying || generation !== playbackGeneration || started) return;
-            started = true;
-            try {
-                lastOriginalSegmentSlice = { start: playStart, end: getPlayEnd() };
-                shadAudio.currentTime = playStart;
-                const seekApplied = Math.abs(shadAudio.currentTime - playStart) <= 0.08;
-                const playPromise = shadAudio.play();
-                if (seekApplied) shadAnimFrame = requestAnimationFrame(checkEnd);
-                await playPromise;
+                // Repli HTMLAudioElement si le buffer Web Audio n'est pas disponible
+                runHtmlAudioPlayback();
+            })();
+            return;
+        }
+
+        function runHtmlAudioPlayback() {
+            const checkEnd = () => {
                 if (!shadIsPlaying || generation !== playbackGeneration) return;
-                // Retry only a failed seek, never rewind valid playback merely
-                // because the play promise resolved after the clock advanced.
-                if (shadAudio.currentTime < playStart - 0.08 || (!seekApplied && shadAudio.currentTime > getPlayEnd() + 0.08)) {
-                    shadAudio.currentTime = playStart;
+                if (shadAudio.paused || shadAudio.seeking || shadAudio.currentTime < playStart - 0.08) {
+                    shadAnimFrame = requestAnimationFrame(checkEnd);
+                    return;
                 }
-                if (!seekApplied) shadAnimFrame = requestAnimationFrame(checkEnd);
-            } catch (error) {
-                if (generation !== playbackGeneration) return;
-                stopShadowing();
-                shadStatusText.textContent = 'Lecture impossible. Réessayez.';
-            }
-        };
-        if (shadAudio.readyState >= 1) doPlay();
-        else shadAudio.addEventListener('loadedmetadata', doPlay, { once: true });
+                updateTimelineUI();
+                updateActiveWordHighlight(index, shadAudio.currentTime);
+                if (shadAudio.ended || shadAudio.currentTime >= getPlayEnd()) {
+                    finishListening();
+                } else {
+                    shadAnimFrame = requestAnimationFrame(checkEnd);
+                }
+            };
+            let started = false;
+            const doPlay = async () => {
+                if (!shadIsPlaying || generation !== playbackGeneration || started) return;
+                started = true;
+                try {
+                    lastOriginalSegmentSlice = { start: playStart, end: getPlayEnd() };
+                    shadAudio.currentTime = playStart;
+                    const seekApplied = Math.abs(shadAudio.currentTime - playStart) <= 0.08;
+                    const playPromise = shadAudio.play();
+                    if (seekApplied) shadAnimFrame = requestAnimationFrame(checkEnd);
+                    await playPromise;
+                    if (!shadIsPlaying || generation !== playbackGeneration) return;
+                    if (shadAudio.currentTime < playStart - 0.08 || (!seekApplied && shadAudio.currentTime > getPlayEnd() + 0.08)) {
+                        shadAudio.currentTime = playStart;
+                    }
+                    if (!seekApplied) shadAnimFrame = requestAnimationFrame(checkEnd);
+                } catch (error) {
+                    if (generation !== playbackGeneration) return;
+                    stopShadowing();
+                    shadStatusText.textContent = 'Lecture impossible. Réessayez.';
+                }
+            };
+            if (shadAudio.readyState >= 1) doPlay();
+            else shadAudio.addEventListener('loadedmetadata', doPlay, { once: true });
+        }
+
+        runHtmlAudioPlayback();
     }
 
     function doPausePhase(seg, index, generation) {
