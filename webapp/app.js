@@ -1689,8 +1689,8 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    const WORD_PRE_ROLL = 0.09;
-    const WORD_POST_ROLL = 0.07;
+    const WORD_PRE_ROLL = 0.03;
+    const WORD_POST_ROLL = 0.04;
     let wordSnippetRaf = null;
     let wordSnippetToken = 0;
     let activeSnippetEl = null;

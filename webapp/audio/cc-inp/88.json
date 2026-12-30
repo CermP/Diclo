@@ -1,22 +1,22 @@
 [
   {
-    "start": 2.56,
-    "end": 3.08,
+    "start": 2.94,
+    "end": 3.18,
     "text": "RIDE"
   },
   {
-    "start": 3.08,
-    "end": 3.3,
+    "start": 3.2,
+    "end": 3.28,
     "text": "IN"
   },
   {
-    "start": 3.3,
-    "end": 3.36,
+    "start": 3.32,
+    "end": 3.38,
     "text": "A"
   },
   {
-    "start": 3.36,
-    "end": 3.98,
+    "start": 3.4,
+    "end": 4.28,
     "text": "ROBOTAXI?"
   },
   {
@@ -25,2318 +25,2313 @@
     "text": "WHO"
   },
   {
-    "start": 4.98,
-    "end": 5.08,
+    "start": 5.0,
+    "end": 5.1,
     "text": "DO"
   },
   {
-    "start": 5.08,
-    "end": 5.18,
+    "start": 5.1,
+    "end": 5.22,
     "text": "YOU"
   },
   {
-    "start": 5.18,
-    "end": 5.38,
+    "start": 5.22,
+    "end": 5.5,
     "text": "BLAME"
   },
   {
-    "start": 5.38,
+    "start": 5.52,
     "end": 5.6,
     "text": "IF"
   },
   {
-    "start": 5.6,
+    "start": 5.62,
     "end": 5.72,
     "text": "IT"
   },
   {
     "start": 5.72,
-    "end": 5.86,
+    "end": 5.94,
     "text": "GOES"
   },
   {
-    "start": 5.86,
-    "end": 6.14,
+    "start": 5.98,
+    "end": 6.261,
     "text": "WRONG?"
   },
   {
-    "start": 7.64,
-    "end": 7.88,
+    "start": 7.741,
+    "end": 7.901,
     "text": "Why"
   },
   {
-    "start": 7.88,
-    "end": 8.08,
+    "start": 7.921,
+    "end": 8.101,
     "text": "would"
   },
   {
-    "start": 8.08,
-    "end": 8.36,
+    "start": 8.201,
+    "end": 8.621,
     "text": "anyone"
   },
   {
-    "start": 8.36,
-    "end": 8.86,
+    "start": 8.741,
+    "end": 8.941,
     "text": "ever"
   },
   {
-    "start": 8.86,
-    "end": 9.1,
+    "start": 8.961,
+    "end": 9.201,
     "text": "get"
   },
   {
-    "start": 9.1,
-    "end": 9.44,
+    "start": 9.281,
+    "end": 9.481,
     "text": "into"
   },
   {
-    "start": 9.44,
-    "end": 9.58,
+    "start": 9.541,
+    "end": 9.601,
     "text": "a"
   },
   {
-    "start": 9.58,
-    "end": 10.34,
+    "start": 9.621,
+    "end": 10.541,
     "text": "“robotaxi”?"
   },
   {
-    "start": 11.06,
-    "end": 11.22,
+    "start": 11.141,
+    "end": 11.221,
     "text": "In"
   },
   {
-    "start": 11.22,
-    "end": 11.52,
+    "start": 11.261,
+    "end": 11.661,
     "text": "London,"
   },
   {
-    "start": 12.12,
-    "end": 12.3,
+    "start": 12.121,
+    "end": 12.261,
     "text": "it’s"
   },
   {
-    "start": 12.3,
-    "end": 12.44,
+    "start": 12.261,
+    "end": 12.461,
     "text": "soon"
   },
   {
-    "start": 12.44,
-    "end": 12.6,
+    "start": 12.481,
+    "end": 12.681,
     "text": "going"
   },
   {
-    "start": 12.6,
-    "end": 12.78,
+    "start": 12.701,
+    "end": 12.781,
     "text": "to"
   },
   {
-    "start": 12.78,
-    "end": 12.9,
+    "start": 12.781,
+    "end": 12.921,
     "text": "be"
   },
   {
-    "start": 12.9,
-    "end": 13.08,
+    "start": 13.061,
+    "end": 13.121,
     "text": "a"
   },
   {
-    "start": 13.08,
-    "end": 13.34,
+    "start": 13.161,
+    "end": 13.441,
     "text": "live"
   },
   {
-    "start": 13.34,
-    "end": 13.88,
+    "start": 13.481,
+    "end": 13.921,
     "text": "question,"
   },
   {
-    "start": 14.22,
-    "end": 14.42,
+    "start": 14.221,
+    "end": 14.501,
     "text": "because"
   },
   {
-    "start": 14.42,
-    "end": 14.88,
+    "start": 14.521,
+    "end": 14.901,
     "text": "Waymo,"
   },
   {
-    "start": 15.32,
-    "end": 15.48,
+    "start": 15.321,
+    "end": 15.521,
     "text": "owned"
   },
   {
-    "start": 15.48,
-    "end": 15.66,
+    "start": 15.541,
+    "end": 15.701,
     "text": "by"
   },
   {
-    "start": 15.66,
-    "end": 16.22,
+    "start": 15.821,
+    "end": 16.361,
     "text": "Alphabet,"
   },
   {
-    "start": 16.56,
-    "end": 16.7,
+    "start": 16.461,
+    "end": 16.801,
     "text": "parent"
   },
   {
-    "start": 16.7,
-    "end": 16.86,
+    "start": 16.821,
+    "end": 16.901,
     "text": "of"
   },
   {
-    "start": 16.86,
-    "end": 17.18,
+    "start": 16.901,
+    "end": 17.281,
     "text": "Google,"
   },
   {
-    "start": 17.72,
-    "end": 17.94,
+    "start": 17.821,
+    "end": 17.961,
     "text": "has"
   },
   {
-    "start": 17.94,
-    "end": 18.1,
+    "start": 17.981,
+    "end": 18.162,
     "text": "been"
   },
   {
-    "start": 18.1,
-    "end": 18.36,
+    "start": 18.162,
+    "end": 18.502,
     "text": "allowed"
   },
   {
-    "start": 18.36,
-    "end": 18.62,
+    "start": 18.522,
+    "end": 18.642,
     "text": "to"
   },
   {
-    "start": 18.62,
-    "end": 18.98,
+    "start": 18.702,
+    "end": 19.042,
     "text": "trial"
   },
   {
-    "start": 18.98,
-    "end": 19.62,
+    "start": 19.162,
+    "end": 19.662,
     "text": "driverless"
   },
   {
-    "start": 19.62,
-    "end": 20.12,
+    "start": 19.662,
+    "end": 20.182,
     "text": "taxis"
   },
   {
-    "start": 20.12,
-    "end": 20.36,
+    "start": 20.282,
+    "end": 20.382,
     "text": "in"
   },
   {
-    "start": 20.36,
-    "end": 20.48,
+    "start": 20.402,
+    "end": 20.502,
     "text": "the"
   },
   {
-    "start": 20.48,
-    "end": 20.94,
+    "start": 20.522,
+    "end": 21.002,
     "text": "capital."
   },
   {
-    "start": 21.92,
-    "end": 22.18,
+    "start": 22.082,
+    "end": 22.182,
     "text": "If"
   },
   {
-    "start": 22.18,
-    "end": 22.44,
+    "start": 22.222,
+    "end": 22.522,
     "text": "things"
   },
   {
-    "start": 22.44,
-    "end": 22.68,
+    "start": 22.562,
+    "end": 22.702,
     "text": "go"
   },
   {
-    "start": 22.68,
-    "end": 23.16,
+    "start": 22.782,
+    "end": 23.322,
     "text": "smoothly,"
   },
   {
-    "start": 23.7,
-    "end": 23.78,
+    "start": 23.682,
+    "end": 23.802,
     "text": "the"
   },
   {
-    "start": 23.78,
-    "end": 24.32,
+    "start": 23.822,
+    "end": 24.442,
     "text": "experiment"
   },
   {
-    "start": 24.32,
-    "end": 24.56,
+    "start": 24.462,
+    "end": 24.642,
     "text": "will"
   },
   {
-    "start": 24.56,
-    "end": 24.84,
+    "start": 24.642,
+    "end": 24.962,
     "text": "spread"
   },
   {
-    "start": 24.84,
-    "end": 25.58,
+    "start": 25.022,
+    "end": 25.782,
     "text": "nationwide"
   },
   {
-    "start": 26.14,
-    "end": 26.26,
+    "start": 26.182,
+    "end": 26.292,
     "text": "and"
   },
   {
-    "start": 26.26,
-    "end": 26.36,
+    "start": 26.292,
+    "end": 26.382,
     "text": "the"
   },
   {
-    "start": 26.36,
-    "end": 26.74,
+    "start": 26.402,
+    "end": 26.842,
     "text": "profession"
   },
   {
-    "start": 26.74,
-    "end": 26.94,
+    "start": 26.862,
+    "end": 26.942,
     "text": "of"
   },
   {
-    "start": 26.94,
-    "end": 27.2,
+    "start": 26.982,
+    "end": 27.322,
     "text": "taxi"
   },
   {
-    "start": 27.2,
-    "end": 27.64,
+    "start": 27.342,
+    "end": 27.782,
     "text": "driving"
   },
   {
-    "start": 27.64,
-    "end": 28.1,
+    "start": 27.982,
+    "end": 28.142,
     "text": "may"
   },
   {
-    "start": 28.1,
-    "end": 28.34,
+    "start": 28.162,
+    "end": 28.422,
     "text": "become"
   },
   {
-    "start": 28.34,
-    "end": 28.48,
+    "start": 28.422,
+    "end": 28.472,
     "text": "a"
   },
   {
-    "start": 28.48,
-    "end": 28.58,
+    "start": 28.472,
+    "end": 28.642,
     "text": "thing"
   },
   {
-    "start": 28.58,
-    "end": 28.74,
+    "start": 28.662,
+    "end": 28.742,
     "text": "of"
   },
   {
-    "start": 28.74,
-    "end": 28.82,
+    "start": 28.742,
+    "end": 28.862,
     "text": "the"
   },
   {
-    "start": 28.82,
-    "end": 29.32,
+    "start": 28.862,
+    "end": 29.322,
     "text": "past."
   },
   {
-    "start": 30.0,
-    "end": 30.22,
+    "start": 30.143,
+    "end": 30.263,
     "text": "The"
   },
   {
-    "start": 30.22,
-    "end": 30.52,
+    "start": 30.283,
+    "end": 30.643,
     "text": "change"
   },
   {
-    "start": 30.52,
-    "end": 30.8,
+    "start": 30.683,
+    "end": 30.883,
     "text": "might"
   },
   {
-    "start": 30.8,
-    "end": 31.12,
+    "start": 30.903,
+    "end": 31.123,
     "text": "seem"
   },
   {
-    "start": 31.12,
-    "end": 31.5,
+    "start": 31.183,
+    "end": 31.603,
     "text": "gradual"
   },
   {
-    "start": 31.5,
-    "end": 31.72,
+    "start": 31.663,
+    "end": 31.763,
     "text": "at"
   },
   {
-    "start": 31.72,
-    "end": 31.98,
+    "start": 31.763,
+    "end": 32.183,
     "text": "first,"
   },
   {
-    "start": 32.5,
-    "end": 32.62,
+    "start": 32.503,
+    "end": 32.663,
     "text": "but"
   },
   {
-    "start": 32.62,
-    "end": 32.78,
+    "start": 32.723,
+    "end": 32.903,
     "text": "once"
   },
   {
-    "start": 32.78,
-    "end": 33.04,
+    "start": 32.943,
+    "end": 33.043,
     "text": "it"
   },
   {
-    "start": 33.04,
-    "end": 33.36,
+    "start": 33.063,
+    "end": 33.543,
     "text": "starts,"
   },
   {
-    "start": 33.76,
-    "end": 33.92,
+    "start": 33.863,
+    "end": 33.933,
     "text": "it"
   },
   {
-    "start": 33.92,
-    "end": 34.04,
+    "start": 33.933,
+    "end": 34.103,
     "text": "will"
   },
   {
-    "start": 34.04,
-    "end": 34.16,
+    "start": 34.103,
+    "end": 34.183,
     "text": "be"
   },
   {
-    "start": 34.16,
-    "end": 34.66,
+    "start": 34.203,
+    "end": 34.783,
     "text": "impossible"
   },
   {
-    "start": 34.66,
-    "end": 34.88,
+    "start": 34.803,
+    "end": 34.923,
     "text": "to"
   },
   {
-    "start": 34.88,
-    "end": 35.2,
+    "start": 34.943,
+    "end": 35.443,
     "text": "reverse."
   },
   {
-    "start": 36.36,
-    "end": 36.68,
+    "start": 36.623,
+    "end": 36.683,
     "text": "I"
   },
   {
-    "start": 36.68,
-    "end": 36.96,
+    "start": 36.763,
+    "end": 36.963,
     "text": "have"
   },
   {
-    "start": 36.96,
-    "end": 37.52,
+    "start": 37.043,
+    "end": 37.523,
     "text": "qualms"
   },
   {
-    "start": 37.52,
-    "end": 37.8,
+    "start": 37.643,
+    "end": 37.923,
     "text": "about"
   },
   {
-    "start": 37.8,
-    "end": 38.14,
+    "start": 37.963,
+    "end": 38.223,
     "text": "being"
   },
   {
-    "start": 38.14,
-    "end": 38.76,
+    "start": 38.263,
+    "end": 38.803,
     "text": "propelled"
   },
   {
-    "start": 38.76,
-    "end": 38.94,
+    "start": 38.863,
+    "end": 38.943,
     "text": "in"
   },
   {
-    "start": 38.94,
-    "end": 39.02,
+    "start": 38.963,
+    "end": 39.023,
     "text": "a"
   },
   {
-    "start": 39.02,
-    "end": 39.24,
+    "start": 39.043,
+    "end": 39.303,
     "text": "metal"
   },
   {
-    "start": 39.24,
-    "end": 39.5,
+    "start": 39.343,
+    "end": 39.603,
     "text": "box"
   },
   {
-    "start": 39.5,
-    "end": 39.84,
+    "start": 39.743,
+    "end": 39.883,
     "text": "with"
   },
   {
-    "start": 39.84,
-    "end": 40.02,
+    "start": 39.903,
+    "end": 40.043,
     "text": "no"
   },
   {
-    "start": 40.02,
-    "end": 40.4,
+    "start": 40.103,
+    "end": 40.483,
     "text": "human"
   },
   {
-    "start": 40.4,
-    "end": 40.68,
+    "start": 40.603,
+    "end": 40.683,
     "text": "in"
   },
   {
-    "start": 40.68,
-    "end": 41.06,
+    "start": 40.763,
+    "end": 41.203,
     "text": "charge."
   },
   {
-    "start": 41.06,
-    "end": 41.74,
+    "start": 41.803,
+    "end": 41.803,
     "text": "[…]"
   },
   {
-    "start": 41.74,
-    "end": 41.92,
+    "start": 41.803,
+    "end": 41.943,
     "text": "Who"
   },
   {
-    "start": 41.92,
-    "end": 42.04,
+    "start": 41.943,
+    "end": 42.043,
     "text": "do"
   },
   {
-    "start": 42.04,
-    "end": 42.12,
+    "start": 42.043,
+    "end": 42.164,
     "text": "you"
   },
   {
-    "start": 42.12,
-    "end": 42.36,
+    "start": 42.184,
+    "end": 42.484,
     "text": "blame"
   },
   {
-    "start": 42.36,
-    "end": 42.6,
+    "start": 42.504,
+    "end": 42.584,
     "text": "if"
   },
   {
-    "start": 42.6,
-    "end": 42.7,
+    "start": 42.624,
+    "end": 42.704,
     "text": "it"
   },
   {
-    "start": 42.7,
-    "end": 42.84,
+    "start": 42.704,
+    "end": 42.964,
     "text": "goes"
   },
   {
-    "start": 42.84,
-    "end": 43.22,
+    "start": 43.004,
+    "end": 43.264,
     "text": "wrong,"
   },
   {
-    "start": 43.66,
-    "end": 44.02,
+    "start": 43.684,
+    "end": 44.144,
     "text": "assuming"
   },
   {
-    "start": 44.02,
-    "end": 44.3,
+    "start": 44.164,
+    "end": 44.334,
     "text": "you’re"
   },
   {
-    "start": 44.3,
-    "end": 44.44,
+    "start": 44.334,
+    "end": 44.524,
     "text": "still"
   },
   {
-    "start": 44.44,
-    "end": 44.74,
+    "start": 44.524,
+    "end": 44.824,
     "text": "around"
   },
   {
-    "start": 44.74,
-    "end": 44.96,
+    "start": 44.844,
+    "end": 44.944,
     "text": "to"
   },
   {
-    "start": 44.96,
-    "end": 45.08,
+    "start": 45.004,
+    "end": 45.144,
     "text": "ask"
   },
   {
-    "start": 45.08,
-    "end": 45.56,
+    "start": 45.184,
+    "end": 45.744,
     "text": "questions?"
   },
   {
-    "start": 46.64,
-    "end": 46.96,
+    "start": 46.824,
+    "end": 47.024,
     "text": "Even"
   },
   {
-    "start": 46.96,
-    "end": 47.1,
+    "start": 47.064,
+    "end": 47.144,
     "text": "if"
   },
   {
-    "start": 47.1,
-    "end": 47.54,
+    "start": 47.164,
+    "end": 47.804,
     "text": "statistics"
   },
   {
-    "start": 47.54,
-    "end": 48.04,
+    "start": 47.824,
+    "end": 48.064,
     "text": "show"
   },
   {
-    "start": 48.04,
-    "end": 48.24,
+    "start": 48.164,
+    "end": 48.284,
     "text": "the"
   },
   {
-    "start": 48.24,
-    "end": 48.86,
+    "start": 48.284,
+    "end": 49.164,
     "text": "robotaxi"
   },
   {
-    "start": 48.86,
-    "end": 49.36,
+    "start": 49.224,
+    "end": 49.384,
     "text": "has"
   },
   {
-    "start": 49.36,
-    "end": 49.66,
+    "start": 49.444,
+    "end": 49.704,
     "text": "fewer"
   },
   {
-    "start": 49.66,
-    "end": 50.08,
+    "start": 49.784,
+    "end": 50.264,
     "text": "accidents"
   },
   {
-    "start": 50.08,
-    "end": 50.38,
+    "start": 50.264,
+    "end": 50.404,
     "text": "than"
   },
   {
-    "start": 50.38,
-    "end": 50.78,
+    "start": 50.464,
+    "end": 51.004,
     "text": "humans,"
   },
   {
-    "start": 51.4,
-    "end": 51.64,
+    "start": 51.484,
+    "end": 51.624,
     "text": "it’s"
   },
   {
-    "start": 51.64,
-    "end": 51.88,
+    "start": 51.624,
+    "end": 51.944,
     "text": "still"
   },
   {
-    "start": 51.88,
-    "end": 52.1,
+    "start": 52.044,
+    "end": 52.104,
     "text": "a"
   },
   {
-    "start": 52.1,
-    "end": 52.64,
+    "start": 52.124,
+    "end": 52.764,
     "text": "considerable"
   },
   {
-    "start": 52.64,
-    "end": 52.98,
+    "start": 52.884,
+    "end": 53.084,
     "text": "act"
   },
   {
-    "start": 52.98,
-    "end": 53.2,
+    "start": 53.124,
+    "end": 53.224,
     "text": "of"
   },
   {
-    "start": 53.2,
-    "end": 53.54,
+    "start": 53.304,
+    "end": 53.644,
     "text": "faith"
   },
   {
-    "start": 53.54,
-    "end": 54.12,
+    "start": 54.585,
+    "end": 54.585,
     "text": "[…]"
   },
   {
-    "start": 54.12,
-    "end": 54.68,
+    "start": 54.585,
+    "end": 54.745,
     "text": "Have"
   },
   {
-    "start": 54.68,
-    "end": 54.84,
+    "start": 54.745,
+    "end": 54.865,
     "text": "you"
   },
   {
-    "start": 54.84,
-    "end": 55.02,
+    "start": 54.905,
+    "end": 55.065,
     "text": "ever"
   },
   {
-    "start": 55.02,
-    "end": 55.2,
+    "start": 55.085,
+    "end": 55.265,
     "text": "been"
   },
   {
-    "start": 55.2,
-    "end": 55.34,
+    "start": 55.285,
+    "end": 55.365,
     "text": "in"
   },
   {
-    "start": 55.34,
-    "end": 55.46,
+    "start": 55.405,
+    "end": 55.465,
     "text": "a"
   },
   {
-    "start": 55.46,
-    "end": 55.66,
+    "start": 55.465,
+    "end": 55.765,
     "text": "car"
   },
   {
-    "start": 55.66,
-    "end": 55.94,
+    "start": 55.825,
+    "end": 55.985,
     "text": "that"
   },
   {
-    "start": 55.94,
-    "end": 56.26,
+    "start": 56.005,
+    "end": 56.285,
     "text": "thinks"
   },
   {
-    "start": 56.26,
-    "end": 56.42,
+    "start": 56.305,
+    "end": 56.445,
     "text": "for"
   },
   {
-    "start": 56.42,
-    "end": 56.82,
+    "start": 56.465,
+    "end": 56.885,
     "text": "itself?"
   },
   {
-    "start": 57.48,
-    "end": 57.72,
+    "start": 57.565,
+    "end": 57.705,
     "text": "I’m"
   },
   {
-    "start": 57.72,
-    "end": 57.94,
+    "start": 57.765,
+    "end": 58.005,
     "text": "still"
   },
   {
-    "start": 57.94,
-    "end": 58.42,
+    "start": 58.025,
+    "end": 58.525,
     "text": "recovering"
   },
   {
-    "start": 58.42,
-    "end": 58.9,
+    "start": 58.805,
+    "end": 58.965,
     "text": "from"
   },
   {
-    "start": 58.9,
-    "end": 59.26,
+    "start": 58.985,
+    "end": 59.345,
     "text": "driving"
   },
   {
-    "start": 59.26,
-    "end": 59.4,
+    "start": 59.365,
+    "end": 59.425,
     "text": "a"
   },
   {
-    "start": 59.4,
-    "end": 59.68,
+    "start": 59.445,
+    "end": 59.785,
     "text": "“smart”"
   },
   {
-    "start": 59.68,
-    "end": 60.26,
+    "start": 59.905,
+    "end": 60.445,
     "text": "Chinese"
   },
   {
-    "start": 60.26,
-    "end": 60.88,
+    "start": 60.625,
+    "end": 60.965,
     "text": "SUV"
   },
   {
-    "start": 60.88,
-    "end": 61.7,
+    "start": 61.585,
+    "end": 61.745,
     "text": "that"
   },
   {
-    "start": 61.7,
-    "end": 61.98,
+    "start": 61.785,
+    "end": 62.145,
     "text": "slammed"
   },
   {
-    "start": 61.98,
-    "end": 62.22,
+    "start": 62.145,
+    "end": 62.245,
     "text": "on"
   },
   {
-    "start": 62.22,
-    "end": 62.34,
+    "start": 62.285,
+    "end": 62.385,
     "text": "the"
   },
   {
-    "start": 62.34,
-    "end": 62.68,
+    "start": 62.385,
+    "end": 62.765,
     "text": "brakes"
   },
   {
-    "start": 62.68,
-    "end": 62.9,
+    "start": 62.785,
+    "end": 63.105,
     "text": "whenever"
   },
   {
-    "start": 62.9,
-    "end": 63.18,
+    "start": 63.125,
+    "end": 63.185,
     "text": "I"
   },
   {
-    "start": 63.18,
-    "end": 63.48,
+    "start": 63.225,
+    "end": 63.545,
     "text": "passed"
   },
   {
-    "start": 63.48,
-    "end": 63.64,
+    "start": 63.565,
+    "end": 63.665,
     "text": "an"
   },
   {
-    "start": 63.64,
-    "end": 64.28,
+    "start": 63.685,
+    "end": 64.405,
     "text": "articulated"
   },
   {
-    "start": 64.28,
-    "end": 64.68,
+    "start": 64.425,
+    "end": 64.725,
     "text": "lorry"
   },
   {
-    "start": 64.68,
-    "end": 65.2,
+    "start": 65.025,
+    "end": 65.285,
     "text": "because"
   },
   {
-    "start": 65.2,
-    "end": 65.36,
+    "start": 65.285,
+    "end": 65.385,
     "text": "it"
   },
   {
-    "start": 65.36,
-    "end": 65.54,
+    "start": 65.385,
+    "end": 65.625,
     "text": "thought"
   },
   {
-    "start": 65.54,
-    "end": 65.7,
+    "start": 65.645,
+    "end": 65.705,
     "text": "I"
   },
   {
-    "start": 65.7,
-    "end": 65.82,
+    "start": 65.725,
+    "end": 65.845,
     "text": "was"
   },
   {
-    "start": 65.82,
-    "end": 66.02,
+    "start": 65.865,
+    "end": 66.145,
     "text": "about"
   },
   {
-    "start": 66.02,
-    "end": 66.26,
+    "start": 66.145,
+    "end": 66.266,
     "text": "to"
   },
   {
-    "start": 66.26,
-    "end": 66.44,
+    "start": 66.286,
+    "end": 66.486,
     "text": "hit"
   },
   {
-    "start": 66.44,
-    "end": 66.8,
+    "start": 66.586,
+    "end": 66.706,
     "text": "it."
   },
   {
-    "start": 66.8,
-    "end": 67.28,
+    "start": 67.506,
+    "end": 67.506,
     "text": "[…]"
   },
   {
-    "start": 67.28,
-    "end": 67.54,
+    "start": 67.506,
+    "end": 67.566,
     "text": "I"
   },
   {
-    "start": 67.54,
-    "end": 67.78,
+    "start": 67.626,
+    "end": 67.846,
     "text": "might"
   },
   {
-    "start": 67.78,
-    "end": 68.0,
+    "start": 67.866,
+    "end": 68.026,
     "text": "well"
   },
   {
-    "start": 68.0,
-    "end": 68.12,
+    "start": 68.026,
+    "end": 68.146,
     "text": "have"
   },
   {
-    "start": 68.12,
-    "end": 68.32,
+    "start": 68.166,
+    "end": 68.386,
     "text": "ended"
   },
   {
-    "start": 68.32,
-    "end": 68.58,
+    "start": 68.466,
+    "end": 68.566,
     "text": "up"
   },
   {
-    "start": 68.58,
-    "end": 68.78,
+    "start": 68.626,
+    "end": 68.826,
     "text": "under"
   },
   {
-    "start": 68.78,
-    "end": 68.92,
+    "start": 68.826,
+    "end": 68.926,
     "text": "the"
   },
   {
-    "start": 68.92,
-    "end": 69.12,
+    "start": 68.926,
+    "end": 69.286,
     "text": "wheels"
   },
   {
-    "start": 69.12,
-    "end": 69.4,
+    "start": 69.326,
+    "end": 69.406,
     "text": "of"
   },
   {
-    "start": 69.4,
-    "end": 69.48,
+    "start": 69.446,
+    "end": 69.506,
     "text": "a"
   },
   {
-    "start": 69.48,
-    "end": 69.72,
+    "start": 69.506,
+    "end": 69.766,
     "text": "Royal"
   },
   {
-    "start": 69.72,
-    "end": 69.92,
+    "start": 69.786,
+    "end": 70.006,
     "text": "Mail"
   },
   {
-    "start": 69.92,
-    "end": 70.26,
+    "start": 70.046,
+    "end": 70.346,
     "text": "truck."
   },
   {
-    "start": 71.28,
-    "end": 71.84,
+    "start": 71.306,
+    "end": 71.886,
     "text": "Positively"
   },
   {
-    "start": 71.84,
-    "end": 72.28,
+    "start": 71.886,
+    "end": 72.446,
     "text": "dangerous,"
   },
   {
-    "start": 72.28,
-    "end": 72.62,
+    "start": 72.566,
+    "end": 72.686,
     "text": "and"
   },
   {
-    "start": 72.62,
-    "end": 73.06,
+    "start": 72.726,
+    "end": 73.146,
     "text": "deeply"
   },
   {
-    "start": 73.06,
-    "end": 73.76,
+    "start": 73.266,
+    "end": 73.846,
     "text": "unsettling"
   },
   {
-    "start": 73.76,
-    "end": 73.96,
+    "start": 73.866,
+    "end": 73.986,
     "text": "for"
   },
   {
-    "start": 73.96,
-    "end": 74.06,
+    "start": 73.986,
+    "end": 74.086,
     "text": "the"
   },
   {
-    "start": 74.06,
-    "end": 74.36,
+    "start": 74.086,
+    "end": 74.446,
     "text": "person"
   },
   {
-    "start": 74.36,
-    "end": 74.7,
+    "start": 74.466,
+    "end": 74.786,
     "text": "behind"
   },
   {
-    "start": 74.7,
-    "end": 74.9,
+    "start": 74.806,
+    "end": 74.906,
     "text": "the"
   },
   {
-    "start": 74.9,
-    "end": 75.1,
+    "start": 74.906,
+    "end": 75.146,
     "text": "wheel."
   },
   {
-    "start": 76.0,
-    "end": 76.32,
+    "start": 76.206,
+    "end": 76.366,
     "text": "They"
   },
   {
-    "start": 76.32,
-    "end": 76.8,
+    "start": 76.486,
+    "end": 76.826,
     "text": "also"
   },
   {
-    "start": 76.8,
-    "end": 77.42,
+    "start": 77.006,
+    "end": 77.566,
     "text": "misread"
   },
   {
-    "start": 77.42,
-    "end": 77.84,
+    "start": 77.666,
+    "end": 77.966,
     "text": "speed"
   },
   {
-    "start": 77.84,
-    "end": 78.3,
+    "start": 77.986,
+    "end": 78.407,
     "text": "limits,"
   },
   {
-    "start": 78.7,
-    "end": 78.94,
+    "start": 78.707,
+    "end": 79.067,
     "text": "thinking"
   },
   {
-    "start": 78.94,
-    "end": 79.14,
+    "start": 79.107,
+    "end": 79.167,
     "text": "a"
   },
   {
-    "start": 79.14,
-    "end": 79.44,
+    "start": 79.187,
+    "end": 79.527,
     "text": "fast"
   },
   {
-    "start": 79.44,
-    "end": 79.72,
+    "start": 79.567,
+    "end": 79.847,
     "text": "road"
   },
   {
-    "start": 79.72,
-    "end": 80.16,
+    "start": 79.947,
+    "end": 80.287,
     "text": "beside"
   },
   {
-    "start": 80.16,
-    "end": 80.38,
+    "start": 80.307,
+    "end": 80.387,
     "text": "a"
   },
   {
-    "start": 80.38,
-    "end": 80.7,
+    "start": 80.387,
+    "end": 80.847,
     "text": "suburban"
   },
   {
-    "start": 80.7,
-    "end": 81.2,
+    "start": 80.907,
+    "end": 81.267,
     "text": "street"
   },
   {
-    "start": 81.2,
-    "end": 81.84,
+    "start": 81.687,
+    "end": 81.897,
     "text": "should"
   },
   {
-    "start": 81.84,
-    "end": 81.96,
+    "start": 81.897,
+    "end": 81.987,
     "text": "be"
   },
   {
-    "start": 81.96,
-    "end": 82.24,
+    "start": 82.007,
+    "end": 82.307,
     "text": "twenty"
   },
   {
-    "start": 82.24,
-    "end": 82.48,
+    "start": 82.327,
+    "end": 82.587,
     "text": "miles"
   },
   {
-    "start": 82.48,
-    "end": 82.7,
+    "start": 82.607,
+    "end": 82.757,
     "text": "per"
   },
   {
-    "start": 82.7,
-    "end": 82.94,
+    "start": 82.757,
+    "end": 82.987,
     "text": "hour"
   },
   {
-    "start": 82.94,
-    "end": 83.28,
+    "start": 83.067,
+    "end": 83.387,
     "text": "instead"
   },
   {
-    "start": 83.28,
-    "end": 83.48,
+    "start": 83.407,
+    "end": 83.487,
     "text": "of"
   },
   {
-    "start": 83.48,
-    "end": 83.69,
+    "start": 83.507,
+    "end": 83.987,
     "text": "seventy."
   },
   {
-    "start": 83.69,
-    "end": 83.9,
+    "start": 84.667,
+    "end": 84.667,
     "text": "[…]"
   },
   {
-    "start": 84.6,
-    "end": 84.78,
+    "start": 84.667,
+    "end": 84.807,
     "text": "The"
   },
   {
-    "start": 84.78,
-    "end": 85.22,
+    "start": 84.807,
+    "end": 85.367,
     "text": "technology"
   },
   {
-    "start": 85.22,
-    "end": 85.46,
+    "start": 85.387,
+    "end": 85.487,
     "text": "is"
   },
   {
-    "start": 85.46,
-    "end": 85.94,
+    "start": 85.507,
+    "end": 86.047,
     "text": "impressive"
   },
   {
-    "start": 85.94,
-    "end": 86.16,
+    "start": 86.047,
+    "end": 86.207,
     "text": "but"
   },
   {
-    "start": 86.16,
-    "end": 86.48,
+    "start": 86.267,
+    "end": 86.527,
     "text": "far"
   },
   {
-    "start": 86.48,
-    "end": 86.74,
+    "start": 86.587,
+    "end": 86.767,
     "text": "from"
   },
   {
-    "start": 86.74,
-    "end": 87.2,
+    "start": 86.847,
+    "end": 87.387,
     "text": "flawless,"
   },
   {
-    "start": 87.72,
-    "end": 87.98,
+    "start": 87.887,
+    "end": 88.007,
     "text": "and"
   },
   {
-    "start": 87.98,
-    "end": 88.1,
+    "start": 88.027,
+    "end": 88.127,
     "text": "the"
   },
   {
-    "start": 88.1,
-    "end": 88.44,
+    "start": 88.147,
+    "end": 88.587,
     "text": "smallest"
   },
   {
-    "start": 88.44,
-    "end": 88.86,
+    "start": 88.687,
+    "end": 88.967,
     "text": "error"
   },
   {
-    "start": 88.86,
-    "end": 89.32,
+    "start": 89.207,
+    "end": 89.427,
     "text": "could"
   },
   {
-    "start": 89.32,
-    "end": 89.56,
+    "start": 89.447,
+    "end": 89.587,
     "text": "have"
   },
   {
-    "start": 89.56,
-    "end": 89.92,
+    "start": 89.627,
+    "end": 90.047,
     "text": "serious"
   },
   {
-    "start": 89.92,
-    "end": 90.68,
+    "start": 90.067,
+    "end": 90.868,
     "text": "consequences"
   },
   {
-    "start": 90.68,
-    "end": 91.58,
+    "start": 92.168,
+    "end": 92.168,
     "text": "[…]"
   },
   {
-    "start": 91.58,
-    "end": 92.26,
+    "start": 92.168,
+    "end": 92.288,
     "text": "You"
   },
   {
-    "start": 92.26,
-    "end": 92.62,
+    "start": 92.328,
+    "end": 92.748,
     "text": "probably"
   },
   {
-    "start": 92.62,
-    "end": 93.12,
+    "start": 92.868,
+    "end": 93.248,
     "text": "already"
   },
   {
-    "start": 93.12,
-    "end": 93.56,
+    "start": 93.408,
+    "end": 93.628,
     "text": "use"
   },
   {
-    "start": 93.56,
-    "end": 93.9,
+    "start": 93.688,
+    "end": 93.948,
     "text": "bits"
   },
   {
-    "start": 93.9,
-    "end": 94.04,
+    "start": 93.988,
+    "end": 94.068,
     "text": "of"
   },
   {
-    "start": 94.04,
-    "end": 94.32,
+    "start": 94.168,
+    "end": 94.268,
     "text": "it:"
   },
   {
-    "start": 94.7,
-    "end": 95.08,
+    "start": 94.748,
+    "end": 95.188,
     "text": "advanced"
   },
   {
-    "start": 95.08,
-    "end": 95.44,
+    "start": 95.228,
+    "end": 95.548,
     "text": "driver"
   },
   {
-    "start": 95.44,
-    "end": 95.9,
+    "start": 95.588,
+    "end": 96.108,
     "text": "assistance"
   },
   {
-    "start": 95.9,
-    "end": 96.5,
+    "start": 96.128,
+    "end": 96.668,
     "text": "systems"
   },
   {
-    "start": 96.5,
-    "end": 96.86,
+    "start": 96.768,
+    "end": 96.888,
     "text": "and"
   },
   {
-    "start": 96.86,
-    "end": 97.2,
+    "start": 96.908,
+    "end": 97.148,
     "text": "sat"
   },
   {
-    "start": 97.2,
-    "end": 97.54,
+    "start": 97.208,
+    "end": 97.528,
     "text": "navs."
   },
   {
-    "start": 98.12,
-    "end": 98.34,
+    "start": 98.188,
+    "end": 98.368,
     "text": "Link"
   },
   {
-    "start": 98.34,
-    "end": 98.52,
+    "start": 98.408,
+    "end": 98.548,
     "text": "them"
   },
   {
-    "start": 98.52,
-    "end": 98.66,
+    "start": 98.588,
+    "end": 98.748,
     "text": "all"
   },
   {
-    "start": 98.66,
-    "end": 99.0,
+    "start": 98.848,
+    "end": 98.948,
     "text": "up"
   },
   {
-    "start": 99.34,
-    "end": 99.42,
+    "start": 99.348,
+    "end": 99.468,
     "text": "and"
   },
   {
-    "start": 99.42,
-    "end": 99.6,
+    "start": 99.468,
+    "end": 99.648,
     "text": "your"
   },
   {
-    "start": 99.6,
-    "end": 99.98,
+    "start": 99.668,
+    "end": 100.108,
     "text": "vehicle"
   },
   {
-    "start": 99.98,
-    "end": 100.36,
+    "start": 100.248,
+    "end": 100.388,
     "text": "can"
   },
   {
-    "start": 100.36,
-    "end": 100.54,
+    "start": 100.408,
+    "end": 100.608,
     "text": "take"
   },
   {
-    "start": 100.54,
-    "end": 100.72,
+    "start": 100.608,
+    "end": 100.748,
     "text": "you"
   },
   {
-    "start": 100.72,
-    "end": 100.88,
+    "start": 100.748,
+    "end": 100.948,
     "text": "where"
   },
   {
-    "start": 100.88,
-    "end": 101.04,
+    "start": 100.948,
+    "end": 101.068,
     "text": "you"
   },
   {
-    "start": 101.04,
-    "end": 101.2,
+    "start": 101.088,
+    "end": 101.288,
     "text": "need"
   },
   {
-    "start": 101.2,
-    "end": 101.4,
+    "start": 101.308,
+    "end": 101.408,
     "text": "to"
   },
   {
-    "start": 101.4,
-    "end": 101.62,
+    "start": 101.428,
+    "end": 101.628,
     "text": "go,"
   },
   {
-    "start": 101.98,
-    "end": 102.18,
+    "start": 101.948,
+    "end": 102.289,
     "text": "fairly"
   },
   {
-    "start": 102.18,
-    "end": 102.62,
+    "start": 102.309,
+    "end": 102.749,
     "text": "safely"
   },
   {
-    "start": 102.96,
-    "end": 103.02,
+    "start": 102.969,
+    "end": 103.049,
     "text": "on"
   },
   {
-    "start": 103.02,
-    "end": 103.34,
+    "start": 103.109,
+    "end": 103.449,
     "text": "current"
   },
   {
-    "start": 103.34,
-    "end": 103.8,
+    "start": 103.489,
+    "end": 103.929,
     "text": "evidence."
   },
   {
-    "start": 104.56,
-    "end": 104.94,
+    "start": 104.689,
+    "end": 105.109,
     "text": "(Probably"
   },
   {
-    "start": 104.94,
-    "end": 105.34,
+    "start": 105.249,
+    "end": 105.369,
     "text": "the"
   },
   {
-    "start": 105.34,
-    "end": 105.54,
+    "start": 105.389,
+    "end": 105.589,
     "text": "only"
   },
   {
-    "start": 105.54,
-    "end": 105.78,
+    "start": 105.609,
+    "end": 105.829,
     "text": "thing"
   },
   {
-    "start": 105.78,
-    "end": 106.08,
+    "start": 105.989,
+    "end": 106.169,
     "text": "not"
   },
   {
-    "start": 106.08,
-    "end": 106.28,
+    "start": 106.169,
+    "end": 106.349,
     "text": "yet"
   },
   {
-    "start": 106.28,
-    "end": 106.7,
+    "start": 106.389,
+    "end": 106.769,
     "text": "solved"
   },
   {
-    "start": 106.7,
-    "end": 106.92,
+    "start": 106.889,
+    "end": 106.989,
     "text": "is"
   },
   {
-    "start": 106.92,
-    "end": 107.62,
+    "start": 107.009,
+    "end": 107.649,
     "text": "refuelling"
   },
   {
-    "start": 107.62,
-    "end": 107.84,
+    "start": 107.789,
+    "end": 107.869,
     "text": "or"
   },
   {
-    "start": 107.84,
-    "end": 108.58,
+    "start": 107.929,
+    "end": 108.709,
     "text": "recharging.)"
   },
   {
-    "start": 109.42,
-    "end": 110.08,
+    "start": 109.969,
+    "end": 110.169,
     "text": "Even"
   },
   {
-    "start": 110.08,
-    "end": 110.46,
+    "start": 110.229,
+    "end": 110.469,
     "text": "now,"
   },
   {
-    "start": 110.78,
-    "end": 110.92,
+    "start": 110.829,
+    "end": 110.909,
     "text": "if"
   },
   {
-    "start": 110.92,
-    "end": 111.0,
+    "start": 110.909,
+    "end": 111.029,
     "text": "you"
   },
   {
-    "start": 111.0,
-    "end": 111.22,
+    "start": 111.109,
+    "end": 111.269,
     "text": "own"
   },
   {
-    "start": 111.22,
-    "end": 111.4,
+    "start": 111.289,
+    "end": 111.349,
     "text": "a"
   },
   {
-    "start": 111.4,
-    "end": 111.54,
+    "start": 111.369,
+    "end": 111.649,
     "text": "smart"
   },
   {
-    "start": 111.54,
-    "end": 111.94,
+    "start": 111.709,
+    "end": 112.009,
     "text": "model,"
   },
   {
-    "start": 112.44,
-    "end": 112.5,
+    "start": 112.409,
+    "end": 112.529,
     "text": "the"
   },
   {
-    "start": 112.5,
-    "end": 112.66,
+    "start": 112.529,
+    "end": 112.729,
     "text": "car"
   },
   {
-    "start": 112.66,
-    "end": 112.84,
+    "start": 112.729,
+    "end": 112.889,
     "text": "can"
   },
   {
-    "start": 112.84,
-    "end": 113.34,
+    "start": 112.909,
+    "end": 113.529,
     "text": "accelerate,"
   },
   {
-    "start": 113.7,
-    "end": 113.88,
+    "start": 113.689,
+    "end": 114.029,
     "text": "brake,"
   },
   {
-    "start": 114.24,
-    "end": 114.34,
+    "start": 114.129,
+    "end": 114.39,
     "text": "stay"
   },
   {
-    "start": 114.34,
-    "end": 114.5,
+    "start": 114.43,
+    "end": 114.51,
     "text": "in"
   },
   {
-    "start": 114.5,
-    "end": 114.7,
+    "start": 114.57,
+    "end": 114.85,
     "text": "lane,"
   },
   {
-    "start": 114.7,
-    "end": 115.18,
+    "start": 115.13,
+    "end": 115.25,
     "text": "and"
   },
   {
-    "start": 115.18,
-    "end": 115.4,
+    "start": 115.27,
+    "end": 115.49,
     "text": "obey"
   },
   {
-    "start": 115.4,
-    "end": 115.8,
+    "start": 115.57,
+    "end": 115.95,
     "text": "limits"
   },
   {
-    "start": 115.8,
-    "end": 116.72,
+    "start": 116.09,
+    "end": 116.83,
     "text": "automatically."
   },
   {
-    "start": 117.46,
-    "end": 117.9,
+    "start": 117.85,
+    "end": 117.91,
     "text": "A"
   },
   {
-    "start": 117.9,
-    "end": 118.26,
+    "start": 117.95,
+    "end": 118.41,
     "text": "Chinese"
   },
   {
-    "start": 118.26,
-    "end": 118.78,
+    "start": 118.43,
+    "end": 118.91,
     "text": "vehicle"
   },
   {
-    "start": 118.78,
-    "end": 119.2,
+    "start": 119.07,
+    "end": 119.23,
     "text": "with"
   },
   {
-    "start": 119.2,
-    "end": 119.68,
+    "start": 119.27,
+    "end": 119.73,
     "text": "LiDAR"
   },
   {
-    "start": 119.68,
-    "end": 120.02,
+    "start": 120.01,
+    "end": 120.01,
     "text": "–"
   },
   {
-    "start": 120.02,
-    "end": 120.14,
+    "start": 120.01,
+    "end": 120.23,
     "text": "“light"
   },
   {
-    "start": 120.14,
-    "end": 120.66,
+    "start": 120.29,
+    "end": 120.79,
     "text": "detection"
   },
   {
-    "start": 120.66,
-    "end": 120.98,
+    "start": 120.89,
+    "end": 121.03,
     "text": "and"
   },
   {
-    "start": 120.98,
-    "end": 121.44,
+    "start": 121.05,
+    "end": 121.55,
     "text": "ranging”"
   },
   {
-    "start": 121.44,
-    "end": 122.14,
+    "start": 122.09,
+    "end": 122.09,
     "text": "–"
   },
   {
-    "start": 122.14,
-    "end": 122.26,
+    "start": 122.09,
+    "end": 122.39,
     "text": "learns"
   },
   {
-    "start": 122.26,
-    "end": 122.48,
+    "start": 122.41,
+    "end": 122.51,
     "text": "to"
   },
   {
-    "start": 122.48,
-    "end": 122.74,
+    "start": 122.53,
+    "end": 122.85,
     "text": "drive"
   },
   {
-    "start": 122.74,
-    "end": 122.96,
+    "start": 122.89,
+    "end": 123.19,
     "text": "rather"
   },
   {
-    "start": 122.96,
-    "end": 123.32,
+    "start": 123.21,
+    "end": 123.39,
     "text": "like"
   },
   {
-    "start": 123.32,
-    "end": 123.5,
+    "start": 123.43,
+    "end": 123.49,
     "text": "a"
   },
   {
-    "start": 123.5,
-    "end": 123.72,
+    "start": 123.51,
+    "end": 123.93,
     "text": "toddler"
   },
   {
-    "start": 123.72,
-    "end": 124.08,
+    "start": 123.95,
+    "end": 124.23,
     "text": "learns"
   },
   {
-    "start": 124.08,
-    "end": 124.34,
+    "start": 124.25,
+    "end": 124.37,
     "text": "to"
   },
   {
-    "start": 124.34,
-    "end": 124.52,
+    "start": 124.39,
+    "end": 124.61,
     "text": "move"
   },
   {
-    "start": 124.52,
-    "end": 124.8,
+    "start": 124.63,
+    "end": 124.91,
     "text": "around"
   },
   {
-    "start": 124.8,
-    "end": 124.98,
+    "start": 124.95,
+    "end": 125.01,
     "text": "a"
   },
   {
-    "start": 124.98,
-    "end": 125.28,
+    "start": 125.03,
+    "end": 125.29,
     "text": "room."
   },
   {
-    "start": 125.98,
-    "end": 126.18,
+    "start": 126.13,
+    "end": 126.21,
     "text": "On"
   },
   {
-    "start": 126.18,
-    "end": 126.34,
+    "start": 126.25,
+    "end": 126.351,
     "text": "the"
   },
   {
-    "start": 126.34,
-    "end": 126.74,
+    "start": 126.371,
+    "end": 126.951,
     "text": "dashboard"
   },
   {
-    "start": 126.74,
-    "end": 127.4,
+    "start": 127.291,
+    "end": 127.431,
     "text": "you"
   },
   {
-    "start": 127.4,
-    "end": 127.56,
+    "start": 127.451,
+    "end": 127.591,
     "text": "can"
   },
   {
-    "start": 127.56,
-    "end": 127.82,
+    "start": 127.651,
+    "end": 127.871,
     "text": "see"
   },
   {
-    "start": 127.82,
-    "end": 128.08,
+    "start": 127.951,
+    "end": 128.111,
     "text": "how"
   },
   {
-    "start": 128.08,
-    "end": 128.32,
+    "start": 128.271,
+    "end": 128.371,
     "text": "it"
   },
   {
-    "start": 128.32,
-    "end": 128.62,
+    "start": 128.451,
+    "end": 128.751,
     "text": "“sees”"
   },
   {
-    "start": 128.62,
-    "end": 128.9,
+    "start": 128.811,
+    "end": 128.931,
     "text": "the"
   },
   {
-    "start": 128.9,
-    "end": 129.34,
+    "start": 128.931,
+    "end": 129.311,
     "text": "world,"
   },
   {
-    "start": 129.76,
-    "end": 129.96,
+    "start": 129.751,
+    "end": 130.051,
     "text": "trying"
   },
   {
-    "start": 129.96,
-    "end": 130.12,
+    "start": 130.051,
+    "end": 130.151,
     "text": "to"
   },
   {
-    "start": 130.12,
-    "end": 130.34,
+    "start": 130.171,
+    "end": 130.371,
     "text": "tell"
   },
   {
-    "start": 130.34,
-    "end": 130.74,
+    "start": 130.451,
+    "end": 130.811,
     "text": "parked"
   },
   {
-    "start": 130.74,
-    "end": 131.1,
+    "start": 130.851,
+    "end": 131.231,
     "text": "cars"
   },
   {
-    "start": 131.1,
-    "end": 131.36,
+    "start": 131.251,
+    "end": 131.411,
     "text": "from"
   },
   {
-    "start": 131.36,
-    "end": 131.76,
+    "start": 131.471,
+    "end": 131.871,
     "text": "moving"
   },
   {
-    "start": 131.76,
-    "end": 132.1,
+    "start": 132.031,
+    "end": 132.271,
     "text": "ones"
   },
   {
-    "start": 132.1,
-    "end": 132.72,
+    "start": 132.671,
+    "end": 132.751,
     "text": "or"
   },
   {
-    "start": 132.72,
-    "end": 133.14,
+    "start": 132.791,
+    "end": 133.531,
     "text": "pedestrians"
   },
   {
-    "start": 133.14,
-    "end": 133.72,
+    "start": 133.591,
+    "end": 133.751,
     "text": "from"
   },
   {
-    "start": 133.72,
-    "end": 134.06,
+    "start": 133.811,
+    "end": 134.211,
     "text": "trees."
   },
   {
-    "start": 134.7,
-    "end": 134.98,
+    "start": 134.651,
+    "end": 135.271,
     "text": "Fascinating"
   },
   {
-    "start": 134.98,
-    "end": 135.52,
+    "start": 135.311,
+    "end": 135.631,
     "text": "stuff,"
   },
   {
-    "start": 135.96,
-    "end": 136.02,
+    "start": 135.971,
+    "end": 136.091,
     "text": "and"
   },
   {
-    "start": 136.02,
-    "end": 136.44,
+    "start": 136.111,
+    "end": 136.531,
     "text": "slightly"
   },
   {
-    "start": 136.44,
-    "end": 136.88,
+    "start": 136.671,
+    "end": 136.991,
     "text": "eerie"
   },
   {
-    "start": 136.88,
-    "end": 137.3,
+    "start": 137.211,
+    "end": 137.351,
     "text": "when"
   },
   {
-    "start": 137.3,
-    "end": 137.44,
+    "start": 137.351,
+    "end": 137.471,
     "text": "you"
   },
   {
-    "start": 137.44,
-    "end": 137.8,
+    "start": 137.511,
+    "end": 137.991,
     "text": "realise"
   },
   {
-    "start": 137.8,
-    "end": 138.16,
+    "start": 138.051,
+    "end": 138.211,
     "text": "how"
   },
   {
-    "start": 138.16,
-    "end": 138.38,
+    "start": 138.251,
+    "end": 138.472,
     "text": "much"
   },
   {
-    "start": 138.38,
-    "end": 138.56,
+    "start": 138.492,
+    "end": 138.592,
     "text": "the"
   },
   {
-    "start": 138.56,
-    "end": 138.88,
+    "start": 138.592,
+    "end": 138.972,
     "text": "machine"
   },
   {
-    "start": 138.88,
-    "end": 139.4,
+    "start": 139.112,
+    "end": 139.532,
     "text": "already"
   },
   {
-    "start": 139.4,
-    "end": 140.28,
+    "start": 139.652,
+    "end": 140.392,
     "text": "understands."
   },
   {
-    "start": 141.18,
-    "end": 141.44,
+    "start": 141.352,
+    "end": 141.492,
     "text": "But"
   },
   {
-    "start": 141.44,
-    "end": 141.68,
+    "start": 141.532,
+    "end": 141.812,
     "text": "trust"
   },
   {
-    "start": 141.68,
-    "end": 141.94,
+    "start": 141.892,
+    "end": 142.012,
     "text": "one"
   },
   {
-    "start": 141.94,
-    "end": 142.12,
+    "start": 142.032,
+    "end": 142.132,
     "text": "to"
   },
   {
-    "start": 142.12,
-    "end": 142.32,
+    "start": 142.152,
+    "end": 142.412,
     "text": "drive"
   },
   {
-    "start": 142.32,
-    "end": 142.52,
+    "start": 142.432,
+    "end": 142.532,
     "text": "me"
   },
   {
-    "start": 142.52,
-    "end": 142.86,
+    "start": 142.592,
+    "end": 142.952,
     "text": "around?"
   },
   {
-    "start": 143.24,
-    "end": 143.44,
+    "start": 143.332,
+    "end": 143.512,
     "text": "Not"
   },
   {
-    "start": 143.44,
-    "end": 143.86,
+    "start": 143.552,
+    "end": 144.012,
     "text": "likely."
   },
   {
-    "start": 144.52,
-    "end": 144.78,
+    "start": 144.672,
+    "end": 144.812,
     "text": "Then"
   },
   {
-    "start": 144.78,
-    "end": 145.06,
+    "start": 144.852,
+    "end": 145.092,
     "text": "again,"
   },
   {
-    "start": 145.5,
-    "end": 145.72,
+    "start": 145.472,
+    "end": 145.872,
     "text": "humans"
   },
   {
-    "start": 145.72,
-    "end": 146.08,
+    "start": 145.892,
+    "end": 146.092,
     "text": "aren’t"
   },
   {
-    "start": 146.08,
-    "end": 146.4,
+    "start": 146.112,
+    "end": 146.592,
     "text": "flawless"
   },
   {
-    "start": 146.4,
-    "end": 146.94,
+    "start": 146.692,
+    "end": 147.012,
     "text": "either,"
   },
   {
-    "start": 147.36,
-    "end": 147.46,
+    "start": 147.372,
+    "end": 147.492,
     "text": "and"
   },
   {
-    "start": 147.46,
-    "end": 147.68,
+    "start": 147.512,
+    "end": 147.682,
     "text": "I’ve"
   },
   {
-    "start": 147.68,
-    "end": 147.74,
+    "start": 147.682,
+    "end": 147.792,
     "text": "had"
   },
   {
-    "start": 147.74,
-    "end": 147.94,
+    "start": 147.812,
+    "end": 148.032,
     "text": "enough"
   },
   {
-    "start": 147.94,
-    "end": 148.16,
+    "start": 148.032,
+    "end": 148.292,
     "text": "points"
   },
   {
-    "start": 148.16,
-    "end": 148.36,
+    "start": 148.332,
+    "end": 148.412,
     "text": "on"
   },
   {
-    "start": 148.36,
-    "end": 148.5,
+    "start": 148.412,
+    "end": 148.512,
     "text": "my"
   },
   {
-    "start": 148.5,
-    "end": 148.82,
+    "start": 148.552,
+    "end": 149.032,
     "text": "licence"
   },
   {
-    "start": 148.82,
-    "end": 149.18,
+    "start": 149.092,
+    "end": 149.192,
     "text": "to"
   },
   {
-    "start": 149.18,
-    "end": 149.34,
+    "start": 149.212,
+    "end": 149.392,
     "text": "know"
   },
   {
-    "start": 149.34,
-    "end": 149.84,
+    "start": 149.432,
+    "end": 149.992,
     "text": "humility."
   },
   {
-    "start": 150.62,
-    "end": 150.84,
+    "start": 150.773,
+    "end": 150.893,
     "text": "The"
   },
   {
-    "start": 150.84,
-    "end": 151.58,
+    "start": 150.893,
+    "end": 151.673,
     "text": "robotaxi"
   },
   {
-    "start": 151.58,
-    "end": 151.92,
+    "start": 151.733,
+    "end": 152.053,
     "text": "feels"
   },
   {
-    "start": 151.92,
-    "end": 152.54,
+    "start": 152.153,
+    "end": 152.673,
     "text": "inevitable,"
   },
   {
-    "start": 153.04,
-    "end": 153.18,
+    "start": 153.093,
+    "end": 153.213,
     "text": "and"
   },
   {
-    "start": 153.18,
-    "end": 153.3,
+    "start": 153.213,
+    "end": 153.333,
     "text": "the"
   },
   {
-    "start": 153.3,
-    "end": 153.64,
+    "start": 153.353,
+    "end": 153.813,
     "text": "autonomous"
   },
   {
-    "start": 153.64,
-    "end": 154.18,
+    "start": 153.813,
+    "end": 154.253,
     "text": "vehicle"
   },
   {
-    "start": 154.18,
-    "end": 154.66,
+    "start": 154.573,
+    "end": 154.753,
     "text": "will"
   },
   {
-    "start": 154.66,
-    "end": 155.06,
+    "start": 154.773,
+    "end": 155.173,
     "text": "likely"
   },
   {
-    "start": 155.06,
-    "end": 155.38,
+    "start": 155.253,
+    "end": 155.453,
     "text": "make"
   },
   {
-    "start": 155.38,
-    "end": 155.92,
+    "start": 155.513,
+    "end": 156.053,
     "text": "professional"
   },
   {
-    "start": 155.92,
-    "end": 156.46,
+    "start": 156.093,
+    "end": 156.593,
     "text": "driving"
   },
   {
-    "start": 156.46,
-    "end": 156.78,
+    "start": 156.933,
+    "end": 156.933,
     "text": "–"
   },
   {
-    "start": 156.78,
-    "end": 157.02,
+    "start": 156.933,
+    "end": 157.053,
     "text": "and"
   },
   {
-    "start": 157.02,
-    "end": 157.26,
+    "start": 157.073,
+    "end": 157.413,
     "text": "perhaps"
   },
   {
-    "start": 157.26,
-    "end": 157.9,
+    "start": 157.473,
+    "end": 157.993,
     "text": "personal"
   },
   {
-    "start": 157.9,
-    "end": 158.44,
+    "start": 158.053,
+    "end": 158.573,
     "text": "motoring"
   },
   {
-    "start": 158.44,
-    "end": 158.44,
+    "start": 158.893,
+    "end": 158.893,
     "text": "–"
   },
   {
-    "start": 158.44,
-    "end": 158.92,
+    "start": 158.893,
+    "end": 158.953,
     "text": "a"
   },
   {
-    "start": 158.92,
-    "end": 159.08,
+    "start": 158.953,
+    "end": 159.173,
     "text": "thing"
   },
   {
-    "start": 159.08,
-    "end": 159.26,
+    "start": 159.193,
+    "end": 159.273,
     "text": "of"
   },
   {
-    "start": 159.26,
-    "end": 159.36,
+    "start": 159.293,
+    "end": 159.393,
     "text": "the"
   },
   {
-    "start": 159.36,
-    "end": 159.9,
+    "start": 159.413,
+    "end": 159.913,
     "text": "past."
   },
   {
-    "start": 160.6,
-    "end": 160.96,
+    "start": 160.853,
+    "end": 160.993,
     "text": "For"
   },
   {
-    "start": 160.96,
-    "end": 161.16,
+    "start": 161.013,
+    "end": 161.153,
     "text": "me,"
   },
   {
-    "start": 161.6,
-    "end": 161.82,
+    "start": 161.613,
+    "end": 161.893,
     "text": "someone"
   },
   {
-    "start": 161.82,
-    "end": 161.98,
+    "start": 161.893,
+    "end": 161.993,
     "text": "who"
   },
   {
-    "start": 161.98,
-    "end": 162.08,
+    "start": 161.993,
+    "end": 162.133,
     "text": "has"
   },
   {
-    "start": 162.08,
-    "end": 162.22,
+    "start": 162.133,
+    "end": 162.323,
     "text": "just"
   },
   {
-    "start": 162.22,
-    "end": 162.46,
+    "start": 162.323,
+    "end": 162.574,
     "text": "spent"
   },
   {
-    "start": 162.46,
-    "end": 162.64,
+    "start": 162.614,
+    "end": 162.674,
     "text": "a"
   },
   {
-    "start": 162.64,
-    "end": 162.86,
+    "start": 162.674,
+    "end": 162.874,
     "text": "day"
   },
   {
-    "start": 162.86,
-    "end": 163.26,
+    "start": 162.974,
+    "end": 163.374,
     "text": "driving"
   },
   {
-    "start": 163.26,
-    "end": 163.58,
+    "start": 163.454,
+    "end": 163.634,
     "text": "new"
   },
   {
-    "start": 163.58,
-    "end": 163.82,
+    "start": 163.754,
+    "end": 163.874,
     "text": "and"
   },
   {
-    "start": 163.82,
-    "end": 164.18,
+    "start": 163.894,
+    "end": 164.274,
     "text": "classic"
   },
   {
-    "start": 164.18,
-    "end": 164.96,
+    "start": 164.334,
+    "end": 164.914,
     "text": "Bentleys"
   },
   {
-    "start": 164.96,
-    "end": 165.26,
+    "start": 165.074,
+    "end": 165.374,
     "text": "around"
   },
   {
-    "start": 165.26,
-    "end": 165.84,
+    "start": 165.414,
+    "end": 165.874,
     "text": "Cheshire,"
   },
   {
-    "start": 166.15,
-    "end": 166.44,
+    "start": 166.354,
+    "end": 166.534,
     "text": "that"
   },
   {
-    "start": 166.44,
-    "end": 166.66,
+    "start": 166.554,
+    "end": 166.724,
     "text": "would"
   },
   {
-    "start": 166.66,
-    "end": 166.78,
+    "start": 166.724,
+    "end": 166.814,
     "text": "be"
   },
   {
-    "start": 166.78,
-    "end": 166.9,
+    "start": 166.834,
+    "end": 166.934,
     "text": "the"
   },
   {
-    "start": 166.9,
-    "end": 167.16,
+    "start": 166.954,
+    "end": 167.214,
     "text": "real"
   },
   {
-    "start": 167.16,
-    "end": 167.48,
+    "start": 167.274,
+    "end": 167.614,
     "text": "loss."
   },
   {
-    "start": 167.98,
-    "end": 168.44,
+    "start": 168.294,
+    "end": 168.494,
     "text": "Even"
   },
   {
-    "start": 168.44,
-    "end": 168.6,
+    "start": 168.514,
+    "end": 168.594,
     "text": "if"
   },
   {
-    "start": 168.6,
-    "end": 168.7,
+    "start": 168.614,
+    "end": 168.734,
     "text": "the"
   },
   {
-    "start": 168.7,
-    "end": 168.98,
+    "start": 168.734,
+    "end": 169.114,
     "text": "latest"
   },
   {
-    "start": 168.98,
-    "end": 169.4,
+    "start": 169.154,
+    "end": 169.574,
     "text": "models"
   },
   {
-    "start": 169.4,
-    "end": 169.92,
+    "start": 169.734,
+    "end": 170.074,
     "text": "almost"
   },
   {
-    "start": 169.92,
-    "end": 170.24,
+    "start": 170.094,
+    "end": 170.354,
     "text": "drive"
   },
   {
-    "start": 170.24,
-    "end": 170.82,
+    "start": 170.354,
+    "end": 171.014,
     "text": "themselves,"
   },
   {
-    "start": 171.38,
-    "end": 171.52,
+    "start": 171.394,
+    "end": 171.554,
     "text": "who"
   },
   {
-    "start": 171.52,
-    "end": 172.0,
+    "start": 171.694,
+    "end": 172.074,
     "text": "truly"
   },
   {
-    "start": 172.0,
-    "end": 172.26,
+    "start": 172.094,
+    "end": 172.394,
     "text": "wants"
   },
   {
-    "start": 172.26,
-    "end": 172.52,
+    "start": 172.434,
+    "end": 172.554,
     "text": "to"
   },
   {
-    "start": 172.52,
-    "end": 172.64,
+    "start": 172.554,
+    "end": 172.714,
     "text": "give"
   },
   {
-    "start": 172.64,
-    "end": 172.8,
+    "start": 172.754,
+    "end": 172.854,
     "text": "up"
   },
   {
-    "start": 172.8,
-    "end": 173.24,
+    "start": 172.894,
+    "end": 173.374,
     "text": "control,"
   },
   {
-    "start": 173.82,
-    "end": 173.9,
+    "start": 173.834,
+    "end": 173.914,
     "text": "or"
   },
   {
-    "start": 173.9,
-    "end": 174.0,
+    "start": 173.954,
+    "end": 174.074,
     "text": "the"
   },
   {
-    "start": 174.0,
-    "end": 174.3,
+    "start": 174.094,
+    "end": 174.394,
     "text": "pure"
   },
   {
-    "start": 174.3,
-    "end": 174.72,
+    "start": 174.454,
+    "end": 174.755,
     "text": "joy"
   },
   {
-    "start": 174.72,
-    "end": 174.98,
+    "start": 174.915,
+    "end": 174.995,
     "text": "of"
   },
   {
-    "start": 174.98,
-    "end": 175.2,
+    "start": 175.055,
+    "end": 175.315,
     "text": "being"
   },
   {
-    "start": 175.2,
-    "end": 175.38,
+    "start": 175.335,
+    "end": 175.415,
     "text": "at"
   },
   {
-    "start": 175.38,
-    "end": 175.5,
+    "start": 175.415,
+    "end": 175.535,
     "text": "the"
   },
   {
-    "start": 175.5,
-    "end": 175.76,
+    "start": 175.535,
+    "end": 175.795,
     "text": "wheel?"
   },
   {
-    "start": 178.76,
-    "end": 179.16,
+    "start": 177.095,
+    "end": 177.515,
     "text": "October"
   },
   {
-    "start": 179.16,
-    "end": 180.2,
+    "start": 177.535,
+    "end": 178.155,
     "text": "2025"
-  },
-  {
-    "start": 180.2,
-    "end": 180.2,
-    "text": "95/140"
   }
 ]

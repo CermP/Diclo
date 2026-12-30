@@ -1,2287 +1,2282 @@
 [
   {
-    "start": 3.08,
-    "end": 3.26,
+    "start": 3.04,
+    "end": 3.36,
     "text": "SCHOOL"
   },
   {
-    "start": 3.26,
-    "end": 3.84,
+    "start": 3.46,
+    "end": 4.06,
     "text": "UNIFORMS"
   },
   {
-    "start": 3.84,
-    "end": 4.22,
+    "start": 4.12,
+    "end": 4.28,
     "text": "WERE"
   },
   {
-    "start": 4.22,
-    "end": 4.4,
+    "start": 4.28,
+    "end": 4.48,
     "text": "MEANT"
   },
   {
-    "start": 4.4,
-    "end": 4.6,
+    "start": 4.5,
+    "end": 4.62,
     "text": "TO"
   },
   {
-    "start": 4.6,
-    "end": 4.74,
+    "start": 4.62,
+    "end": 4.76,
     "text": "BE"
   },
   {
-    "start": 4.74,
-    "end": 4.88,
+    "start": 4.8,
+    "end": 4.92,
     "text": "THE"
   },
   {
-    "start": 4.88,
+    "start": 4.92,
     "end": 5.16,
     "text": "GREAT"
   },
   {
-    "start": 5.16,
-    "end": 5.4,
+    "start": 5.24,
+    "end": 5.66,
     "text": "LEVELLER"
   },
   {
-    "start": 5.4,
-    "end": 5.64,
+    "start": 6.28,
+    "end": 6.28,
     "text": "–"
   },
   {
-    "start": 6.18,
+    "start": 6.28,
     "end": 6.46,
     "text": "HOW"
   },
   {
-    "start": 6.46,
-    "end": 6.76,
+    "start": 6.52,
+    "end": 6.78,
     "text": "DOES"
   },
   {
-    "start": 6.76,
-    "end": 6.92,
+    "start": 6.88,
+    "end": 6.94,
     "text": "A"
   },
   {
-    "start": 6.92,
-    "end": 7.46,
+    "start": 6.96,
+    "end": 8.0,
     "text": "£400"
   },
   {
-    "start": 7.8,
-    "end": 8.24,
+    "start": 8.04,
+    "end": 8.32,
     "text": "BILL"
   },
   {
-    "start": 8.24,
-    "end": 8.68,
+    "start": 8.541,
+    "end": 8.701,
     "text": "DO"
   },
   {
-    "start": 8.68,
-    "end": 8.94,
+    "start": 8.761,
+    "end": 9.061,
     "text": "THAT?"
   },
   {
-    "start": 8.94,
-    "end": 10.06,
+    "start": 10.321,
+    "end": 10.321,
     "text": "[…]"
   },
   {
-    "start": 10.06,
-    "end": 10.4,
+    "start": 10.321,
+    "end": 10.441,
     "text": "The"
   },
   {
-    "start": 10.4,
-    "end": 10.7,
+    "start": 10.441,
+    "end": 10.781,
     "text": "British"
   },
   {
-    "start": 10.7,
-    "end": 11.24,
+    "start": 10.841,
+    "end": 11.341,
     "text": "obsession"
   },
   {
-    "start": 11.24,
-    "end": 11.64,
+    "start": 11.481,
+    "end": 11.641,
     "text": "with"
   },
   {
-    "start": 11.64,
-    "end": 12.04,
+    "start": 11.721,
+    "end": 12.161,
     "text": "forcing"
   },
   {
-    "start": 12.04,
-    "end": 12.6,
+    "start": 12.221,
+    "end": 12.701,
     "text": "children"
   },
   {
-    "start": 12.6,
-    "end": 12.96,
+    "start": 12.821,
+    "end": 13.021,
     "text": "into"
   },
   {
-    "start": 12.96,
-    "end": 13.32,
+    "start": 13.061,
+    "end": 13.441,
     "text": "business"
   },
   {
-    "start": 13.32,
-    "end": 13.88,
+    "start": 13.441,
+    "end": 13.881,
     "text": "attire"
   },
   {
-    "start": 13.88,
-    "end": 14.34,
+    "start": 14.241,
+    "end": 14.401,
     "text": "from"
   },
   {
-    "start": 14.34,
-    "end": 14.5,
+    "start": 14.421,
+    "end": 14.501,
     "text": "an"
   },
   {
-    "start": 14.5,
-    "end": 14.74,
+    "start": 14.621,
+    "end": 14.821,
     "text": "age"
   },
   {
-    "start": 14.74,
-    "end": 14.96,
+    "start": 14.841,
+    "end": 14.981,
     "text": "when"
   },
   {
-    "start": 14.96,
-    "end": 15.08,
+    "start": 14.981,
+    "end": 15.121,
     "text": "they"
   },
   {
-    "start": 15.08,
-    "end": 15.44,
+    "start": 15.121,
+    "end": 15.421,
     "text": "can’t"
   },
   {
-    "start": 15.44,
-    "end": 15.58,
+    "start": 15.421,
+    "end": 15.641,
     "text": "yet"
   },
   {
-    "start": 15.58,
-    "end": 15.84,
+    "start": 15.701,
+    "end": 15.921,
     "text": "read"
   },
   {
-    "start": 15.84,
-    "end": 16.14,
+    "start": 16.081,
+    "end": 16.181,
     "text": "or"
   },
   {
-    "start": 16.14,
-    "end": 16.46,
+    "start": 16.221,
+    "end": 16.561,
     "text": "write"
   },
   {
-    "start": 16.46,
-    "end": 17.14,
+    "start": 17.101,
+    "end": 17.181,
     "text": "is"
   },
   {
-    "start": 17.14,
-    "end": 17.54,
+    "start": 17.261,
+    "end": 17.601,
     "text": "surely"
   },
   {
-    "start": 17.54,
-    "end": 17.74,
+    "start": 17.701,
+    "end": 17.761,
     "text": "a"
   },
   {
-    "start": 17.74,
-    "end": 18.12,
+    "start": 17.801,
+    "end": 18.141,
     "text": "form"
   },
   {
-    "start": 18.12,
-    "end": 18.34,
+    "start": 18.261,
+    "end": 18.341,
     "text": "of"
   },
   {
-    "start": 18.34,
-    "end": 18.72,
+    "start": 18.401,
+    "end": 18.801,
     "text": "national"
   },
   {
-    "start": 18.72,
-    "end": 19.38,
+    "start": 18.841,
+    "end": 19.401,
     "text": "delirium."
   },
   {
-    "start": 20.14,
-    "end": 20.52,
+    "start": 20.321,
+    "end": 20.621,
     "text": "School"
   },
   {
-    "start": 20.52,
-    "end": 21.04,
+    "start": 20.681,
+    "end": 21.121,
     "text": "uniform"
   },
   {
-    "start": 21.04,
-    "end": 21.86,
+    "start": 21.461,
+    "end": 22.081,
     "text": "undoubtedly"
   },
   {
-    "start": 21.86,
-    "end": 22.28,
+    "start": 22.141,
+    "end": 22.301,
     "text": "has"
   },
   {
-    "start": 22.28,
-    "end": 22.64,
+    "start": 22.361,
+    "end": 22.701,
     "text": "worthy"
   },
   {
-    "start": 22.64,
-    "end": 22.96,
+    "start": 22.741,
+    "end": 23.161,
     "text": "roots."
   },
   {
-    "start": 23.74,
-    "end": 23.9,
+    "start": 23.841,
+    "end": 23.921,
     "text": "It"
   },
   {
-    "start": 23.9,
-    "end": 24.04,
+    "start": 23.941,
+    "end": 24.081,
     "text": "has"
   },
   {
-    "start": 24.04,
-    "end": 24.54,
+    "start": 24.101,
+    "end": 24.621,
     "text": "prevailed"
   },
   {
-    "start": 24.54,
-    "end": 24.78,
+    "start": 24.701,
+    "end": 24.781,
     "text": "in"
   },
   {
-    "start": 24.78,
-    "end": 25.04,
+    "start": 24.841,
+    "end": 25.101,
     "text": "most"
   },
   {
-    "start": 25.04,
-    "end": 25.54,
+    "start": 25.202,
+    "end": 25.662,
     "text": "schools"
   },
   {
-    "start": 25.54,
-    "end": 26.12,
+    "start": 26.002,
+    "end": 26.242,
     "text": "since"
   },
   {
-    "start": 26.12,
-    "end": 26.34,
+    "start": 26.242,
+    "end": 26.362,
     "text": "the"
   },
   {
-    "start": 26.34,
-    "end": 26.88,
+    "start": 26.362,
+    "end": 26.862,
     "text": "19th"
   },
   {
-    "start": 26.88,
-    "end": 27.36,
+    "start": 26.882,
+    "end": 27.422,
     "text": "century,"
   },
   {
-    "start": 27.36,
-    "end": 28.0,
+    "start": 27.882,
+    "end": 28.042,
     "text": "when"
   },
   {
-    "start": 28.0,
-    "end": 28.1,
+    "start": 28.042,
+    "end": 28.122,
     "text": "it"
   },
   {
-    "start": 28.1,
-    "end": 28.2,
+    "start": 28.122,
+    "end": 28.242,
     "text": "was"
   },
   {
-    "start": 28.2,
-    "end": 28.68,
+    "start": 28.262,
+    "end": 28.882,
     "text": "introduced"
   },
   {
-    "start": 28.68,
-    "end": 29.02,
+    "start": 28.962,
+    "end": 29.062,
     "text": "as"
   },
   {
-    "start": 29.02,
-    "end": 29.12,
+    "start": 29.082,
+    "end": 29.142,
     "text": "a"
   },
   {
-    "start": 29.12,
-    "end": 29.36,
+    "start": 29.162,
+    "end": 29.442,
     "text": "means"
   },
   {
-    "start": 29.36,
-    "end": 29.6,
+    "start": 29.482,
+    "end": 29.602,
     "text": "to"
   },
   {
-    "start": 29.6,
-    "end": 30.08,
+    "start": 29.642,
+    "end": 30.122,
     "text": "reduce"
   },
   {
-    "start": 30.08,
-    "end": 30.26,
+    "start": 30.142,
+    "end": 30.282,
     "text": "the"
   },
   {
-    "start": 30.26,
-    "end": 30.68,
+    "start": 30.282,
+    "end": 30.822,
     "text": "appearance"
   },
   {
-    "start": 30.68,
-    "end": 30.98,
+    "start": 30.882,
+    "end": 30.962,
     "text": "of"
   },
   {
-    "start": 30.98,
-    "end": 32.06,
+    "start": 31.022,
+    "end": 32.202,
     "text": "socioeconomic"
   },
   {
-    "start": 32.06,
-    "end": 32.9,
+    "start": 32.262,
+    "end": 33.062,
     "text": "disparities"
   },
   {
-    "start": 32.9,
-    "end": 33.74,
+    "start": 33.662,
+    "end": 33.782,
     "text": "and"
   },
   {
-    "start": 33.74,
-    "end": 34.14,
+    "start": 33.822,
+    "end": 34.242,
     "text": "create"
   },
   {
-    "start": 34.14,
-    "end": 34.36,
+    "start": 34.302,
+    "end": 34.362,
     "text": "a"
   },
   {
-    "start": 34.36,
-    "end": 34.5,
+    "start": 34.382,
+    "end": 34.602,
     "text": "sense"
   },
   {
-    "start": 34.5,
-    "end": 34.7,
+    "start": 34.622,
+    "end": 34.702,
     "text": "of"
   },
   {
-    "start": 34.7,
-    "end": 35.18,
+    "start": 34.722,
+    "end": 35.302,
     "text": "community"
   },
   {
-    "start": 35.18,
-    "end": 35.68,
+    "start": 35.562,
+    "end": 35.662,
     "text": "and"
   },
   {
-    "start": 35.68,
-    "end": 36.22,
+    "start": 35.722,
+    "end": 36.322,
     "text": "cohesion."
   },
   {
-    "start": 36.22,
-    "end": 37.36,
+    "start": 37.562,
+    "end": 37.562,
     "text": "[…]"
   },
   {
-    "start": 37.36,
-    "end": 37.6,
+    "start": 37.562,
+    "end": 37.642,
     "text": "At"
   },
   {
-    "start": 37.6,
-    "end": 37.74,
+    "start": 37.662,
+    "end": 37.782,
     "text": "the"
   },
   {
-    "start": 37.74,
-    "end": 38.06,
+    "start": 37.802,
+    "end": 38.162,
     "text": "small,"
   },
   {
-    "start": 38.06,
-    "end": 38.56,
+    "start": 38.282,
+    "end": 38.582,
     "text": "south"
   },
   {
-    "start": 38.56,
-    "end": 38.84,
+    "start": 38.622,
+    "end": 38.982,
     "text": "London"
   },
   {
-    "start": 38.84,
-    "end": 39.24,
+    "start": 39.042,
+    "end": 39.342,
     "text": "state"
   },
   {
-    "start": 39.24,
-    "end": 39.78,
+    "start": 39.382,
+    "end": 39.862,
     "text": "primary"
   },
   {
-    "start": 39.78,
-    "end": 40.0,
+    "start": 39.902,
+    "end": 40.022,
     "text": "my"
   },
   {
-    "start": 40.0,
-    "end": 40.3,
+    "start": 40.062,
+    "end": 40.422,
     "text": "daughter"
   },
   {
-    "start": 40.3,
-    "end": 40.8,
+    "start": 40.462,
+    "end": 40.962,
     "text": "attends,"
   },
   {
-    "start": 41.48,
-    "end": 41.56,
+    "start": 41.462,
+    "end": 41.592,
     "text": "the"
   },
   {
-    "start": 41.56,
-    "end": 41.92,
+    "start": 41.592,
+    "end": 41.983,
     "text": "blazer"
   },
   {
-    "start": 41.92,
-    "end": 42.3,
+    "start": 42.043,
+    "end": 42.403,
     "text": "alone"
   },
   {
-    "start": 42.3,
-    "end": 42.68,
+    "start": 42.563,
+    "end": 42.843,
     "text": "costs"
   },
   {
-    "start": 42.68,
-    "end": 43.28,
+    "start": 42.843,
+    "end": 43.863,
     "text": "£38."
   },
   {
-    "start": 44.52,
-    "end": 44.72,
+    "start": 44.643,
+    "end": 44.763,
     "text": "The"
   },
   {
-    "start": 44.72,
-    "end": 45.04,
+    "start": 44.763,
+    "end": 45.123,
     "text": "branded"
   },
   {
-    "start": 45.04,
-    "end": 45.66,
+    "start": 45.163,
+    "end": 45.703,
     "text": "cardigan,"
   },
   {
-    "start": 45.66,
-    "end": 46.12,
+    "start": 46.003,
+    "end": 46.223,
     "text": "made"
   },
   {
-    "start": 46.12,
-    "end": 46.28,
+    "start": 46.243,
+    "end": 46.323,
     "text": "of"
   },
   {
-    "start": 46.28,
-    "end": 46.6,
+    "start": 46.343,
+    "end": 46.983,
     "text": "50%"
   },
   {
-    "start": 46.84,
-    "end": 47.3,
+    "start": 47.023,
+    "end": 47.423,
     "text": "acrylic,"
   },
   {
-    "start": 47.3,
-    "end": 47.84,
+    "start": 47.803,
+    "end": 47.903,
     "text": "is"
   },
   {
-    "start": 47.84,
-    "end": 48.4,
+    "start": 47.903,
+    "end": 49.023,
     "text": "£23."
   },
   {
-    "start": 49.58,
-    "end": 49.8,
+    "start": 49.603,
+    "end": 49.923,
     "text": "These,"
   },
   {
-    "start": 50.22,
-    "end": 50.64,
+    "start": 50.343,
+    "end": 50.843,
     "text": "alongside"
   },
   {
-    "start": 50.64,
-    "end": 50.98,
+    "start": 50.883,
+    "end": 51.003,
     "text": "the"
   },
   {
-    "start": 50.98,
-    "end": 51.2,
+    "start": 51.063,
+    "end": 51.263,
     "text": "other"
   },
   {
-    "start": 51.2,
-    "end": 51.82,
+    "start": 51.283,
+    "end": 51.883,
     "text": "compulsory"
   },
   {
-    "start": 51.82,
-    "end": 52.2,
+    "start": 52.003,
+    "end": 52.423,
     "text": "items"
   },
   {
-    "start": 52.2,
-    "end": 52.56,
+    "start": 52.503,
+    "end": 52.583,
     "text": "on"
   },
   {
-    "start": 52.56,
-    "end": 52.66,
+    "start": 52.583,
+    "end": 52.683,
     "text": "the"
   },
   {
-    "start": 52.66,
-    "end": 53.12,
+    "start": 52.703,
+    "end": 53.063,
     "text": "school’s"
   },
   {
-    "start": 53.12,
-    "end": 53.46,
+    "start": 53.103,
+    "end": 53.403,
     "text": "list,"
   },
   {
-    "start": 53.82,
-    "end": 54.06,
+    "start": 53.903,
+    "end": 54.123,
     "text": "must"
   },
   {
-    "start": 54.06,
-    "end": 54.24,
+    "start": 54.143,
+    "end": 54.263,
     "text": "be"
   },
   {
-    "start": 54.24,
-    "end": 54.44,
+    "start": 54.263,
+    "end": 54.543,
     "text": "bought"
   },
   {
-    "start": 54.44,
-    "end": 54.68,
+    "start": 54.563,
+    "end": 54.703,
     "text": "from"
   },
   {
-    "start": 54.68,
-    "end": 54.9,
+    "start": 54.843,
+    "end": 54.983,
     "text": "one"
   },
   {
-    "start": 54.9,
-    "end": 55.42,
+    "start": 55.023,
+    "end": 55.563,
     "text": "specialist"
   },
   {
-    "start": 55.42,
-    "end": 55.98,
+    "start": 55.663,
+    "end": 56.083,
     "text": "uniform"
   },
   {
-    "start": 55.98,
-    "end": 56.6,
+    "start": 56.163,
+    "end": 56.663,
     "text": "supplier."
   },
   {
-    "start": 57.08,
-    "end": 57.54,
+    "start": 57.163,
+    "end": 57.643,
     "text": "Delivery"
   },
   {
-    "start": 57.54,
-    "end": 57.9,
+    "start": 57.803,
+    "end": 57.903,
     "text": "is"
   },
   {
-    "start": 57.9,
-    "end": 58.16,
+    "start": 57.943,
+    "end": 58.283,
     "text": "another"
   },
   {
-    "start": 58.16,
-    "end": 58.55,
+    "start": 58.383,
+    "end": 59.064,
     "text": "£8."
   },
   {
-    "start": 58.55,
-    "end": 58.94,
+    "start": 60.064,
+    "end": 60.064,
     "text": "[…]"
   },
   {
-    "start": 59.96,
-    "end": 60.28,
+    "start": 60.064,
+    "end": 60.484,
     "text": "Government"
   },
   {
-    "start": 60.28,
-    "end": 60.94,
+    "start": 60.524,
+    "end": 61.084,
     "text": "messaging"
   },
   {
-    "start": 60.94,
-    "end": 61.64,
+    "start": 61.484,
+    "end": 61.764,
     "text": "says"
   },
   {
-    "start": 61.64,
-    "end": 62.16,
+    "start": 61.824,
+    "end": 62.284,
     "text": "schools"
   },
   {
-    "start": 62.16,
-    "end": 62.48,
+    "start": 62.344,
+    "end": 62.544,
     "text": "should"
   },
   {
-    "start": 62.48,
-    "end": 62.68,
+    "start": 62.564,
+    "end": 62.764,
     "text": "make"
   },
   {
-    "start": 62.68,
-    "end": 63.22,
+    "start": 62.864,
+    "end": 63.424,
     "text": "uniforms"
   },
   {
-    "start": 63.22,
-    "end": 63.94,
+    "start": 63.524,
+    "end": 64.204,
     "text": "affordable"
   },
   {
-    "start": 63.94,
-    "end": 64.7,
+    "start": 64.624,
+    "end": 64.744,
     "text": "and"
   },
   {
-    "start": 64.7,
-    "end": 64.98,
+    "start": 64.784,
+    "end": 65.024,
     "text": "work"
   },
   {
-    "start": 64.98,
-    "end": 65.2,
+    "start": 65.064,
+    "end": 65.224,
     "text": "with"
   },
   {
-    "start": 65.2,
-    "end": 65.58,
+    "start": 65.244,
+    "end": 65.704,
     "text": "families"
   },
   {
-    "start": 65.58,
-    "end": 65.86,
+    "start": 65.744,
+    "end": 65.884,
     "text": "who"
   },
   {
-    "start": 65.86,
-    "end": 66.2,
+    "start": 65.924,
+    "end": 66.344,
     "text": "struggle"
   },
   {
-    "start": 66.2,
-    "end": 66.46,
+    "start": 66.384,
+    "end": 66.504,
     "text": "to"
   },
   {
-    "start": 66.46,
-    "end": 66.78,
+    "start": 66.524,
+    "end": 66.884,
     "text": "afford"
   },
   {
-    "start": 66.78,
-    "end": 67.1,
+    "start": 66.924,
+    "end": 67.104,
     "text": "them."
   },
   {
-    "start": 67.68,
-    "end": 67.9,
+    "start": 67.784,
+    "end": 67.944,
     "text": "But"
   },
   {
-    "start": 67.9,
-    "end": 68.06,
+    "start": 67.944,
+    "end": 68.124,
     "text": "there"
   },
   {
-    "start": 68.06,
-    "end": 68.22,
+    "start": 68.164,
+    "end": 68.244,
     "text": "is"
   },
   {
-    "start": 68.22,
-    "end": 68.38,
+    "start": 68.264,
+    "end": 68.404,
     "text": "no"
   },
   {
-    "start": 68.38,
-    "end": 68.82,
+    "start": 68.484,
+    "end": 69.124,
     "text": "benchmark"
   },
   {
-    "start": 68.82,
-    "end": 69.36,
+    "start": 69.284,
+    "end": 69.404,
     "text": "to"
   },
   {
-    "start": 69.36,
-    "end": 69.58,
+    "start": 69.424,
+    "end": 69.624,
     "text": "say"
   },
   {
-    "start": 69.58,
-    "end": 69.86,
+    "start": 69.724,
+    "end": 69.884,
     "text": "how"
   },
   {
-    "start": 69.86,
-    "end": 70.04,
+    "start": 69.924,
+    "end": 70.064,
     "text": "they"
   },
   {
-    "start": 70.04,
-    "end": 70.22,
+    "start": 70.064,
+    "end": 70.264,
     "text": "should"
   },
   {
-    "start": 70.22,
-    "end": 70.36,
+    "start": 70.264,
+    "end": 70.384,
     "text": "be"
   },
   {
-    "start": 70.36,
-    "end": 70.84,
+    "start": 70.404,
+    "end": 70.824,
     "text": "priced,"
   },
   {
-    "start": 71.26,
-    "end": 71.5,
+    "start": 71.404,
+    "end": 71.564,
     "text": "nor"
   },
   {
-    "start": 71.5,
-    "end": 71.8,
+    "start": 71.644,
+    "end": 71.824,
     "text": "any"
   },
   {
-    "start": 71.8,
-    "end": 72.08,
+    "start": 71.924,
+    "end": 72.164,
     "text": "set"
   },
   {
-    "start": 72.08,
-    "end": 72.44,
+    "start": 72.244,
+    "end": 72.624,
     "text": "rules"
   },
   {
-    "start": 72.44,
-    "end": 72.76,
+    "start": 72.664,
+    "end": 72.804,
     "text": "that"
   },
   {
-    "start": 72.76,
-    "end": 73.0,
+    "start": 72.804,
+    "end": 73.144,
     "text": "schools"
   },
   {
-    "start": 73.0,
-    "end": 73.28,
+    "start": 73.164,
+    "end": 73.344,
     "text": "have"
   },
   {
-    "start": 73.28,
-    "end": 73.44,
+    "start": 73.344,
+    "end": 73.464,
     "text": "to"
   },
   {
-    "start": 73.44,
-    "end": 73.68,
+    "start": 73.504,
+    "end": 73.844,
     "text": "abide"
   },
   {
-    "start": 73.68,
-    "end": 74.1,
+    "start": 73.884,
+    "end": 74.124,
     "text": "by."
   },
   {
-    "start": 74.72,
-    "end": 75.28,
+    "start": 75.004,
+    "end": 75.385,
     "text": "Indeed,"
   },
   {
-    "start": 75.76,
-    "end": 75.92,
+    "start": 75.765,
+    "end": 76.005,
     "text": "some"
   },
   {
-    "start": 75.92,
-    "end": 76.44,
+    "start": 76.005,
+    "end": 76.425,
     "text": "schools"
   },
   {
-    "start": 76.44,
-    "end": 76.92,
+    "start": 76.745,
+    "end": 76.885,
     "text": "ask"
   },
   {
-    "start": 76.92,
-    "end": 77.08,
+    "start": 76.965,
+    "end": 77.105,
     "text": "for"
   },
   {
-    "start": 77.08,
-    "end": 77.2,
+    "start": 77.125,
+    "end": 77.225,
     "text": "as"
   },
   {
-    "start": 77.2,
-    "end": 77.44,
+    "start": 77.245,
+    "end": 77.465,
     "text": "many"
   },
   {
-    "start": 77.44,
-    "end": 77.64,
+    "start": 77.545,
+    "end": 77.645,
     "text": "as"
   },
   {
-    "start": 77.64,
-    "end": 77.88,
+    "start": 77.705,
+    "end": 77.945,
     "text": "10"
   },
   {
-    "start": 77.88,
-    "end": 78.36,
+    "start": 78.045,
+    "end": 78.445,
     "text": "branded"
   },
   {
-    "start": 78.36,
-    "end": 79.12,
+    "start": 78.625,
+    "end": 79.125,
     "text": "items,"
   },
   {
-    "start": 79.6,
-    "end": 79.92,
+    "start": 79.645,
+    "end": 80.005,
     "text": "pushing"
   },
   {
-    "start": 79.92,
-    "end": 80.1,
+    "start": 80.025,
+    "end": 80.145,
     "text": "the"
   },
   {
-    "start": 80.1,
-    "end": 80.48,
+    "start": 80.145,
+    "end": 80.505,
     "text": "cost"
   },
   {
-    "start": 80.48,
-    "end": 80.72,
+    "start": 80.645,
+    "end": 80.725,
     "text": "of"
   },
   {
-    "start": 80.72,
-    "end": 80.8,
+    "start": 80.765,
+    "end": 80.825,
     "text": "a"
   },
   {
-    "start": 80.8,
-    "end": 81.26,
+    "start": 80.845,
+    "end": 81.245,
     "text": "child’s"
   },
   {
-    "start": 81.26,
-    "end": 81.7,
+    "start": 81.305,
+    "end": 81.825,
     "text": "uniform"
   },
   {
-    "start": 81.7,
-    "end": 82.16,
+    "start": 81.985,
+    "end": 82.165,
     "text": "with"
   },
   {
-    "start": 82.16,
-    "end": 82.42,
+    "start": 82.225,
+    "end": 82.525,
     "text": "PE"
   },
   {
-    "start": 82.42,
-    "end": 82.94,
+    "start": 82.605,
+    "end": 82.905,
     "text": "kit"
   },
   {
-    "start": 82.94,
-    "end": 83.38,
+    "start": 83.345,
+    "end": 83.445,
     "text": "up"
   },
   {
-    "start": 83.38,
-    "end": 83.58,
+    "start": 83.485,
+    "end": 83.625,
     "text": "to"
   },
   {
-    "start": 83.58,
-    "end": 84.16,
+    "start": 83.645,
+    "end": 84.745,
     "text": "£400."
   },
   {
-    "start": 85.56,
-    "end": 85.8,
+    "start": 85.705,
+    "end": 85.825,
     "text": "The"
   },
   {
-    "start": 85.8,
-    "end": 86.12,
+    "start": 85.845,
+    "end": 86.245,
     "text": "government"
   },
   {
-    "start": 86.12,
-    "end": 86.68,
+    "start": 86.285,
+    "end": 86.885,
     "text": "recognises"
   },
   {
-    "start": 86.68,
-    "end": 86.98,
+    "start": 86.905,
+    "end": 87.025,
     "text": "the"
   },
   {
-    "start": 86.98,
-    "end": 87.36,
+    "start": 87.025,
+    "end": 87.445,
     "text": "problem"
   },
   {
-    "start": 87.36,
-    "end": 87.84,
+    "start": 87.885,
+    "end": 87.885,
     "text": "–"
   },
   {
-    "start": 87.84,
-    "end": 87.92,
+    "start": 87.885,
+    "end": 87.965,
     "text": "it"
   },
   {
-    "start": 87.92,
-    "end": 88.08,
+    "start": 87.985,
+    "end": 88.125,
     "text": "has"
   },
   {
-    "start": 88.08,
-    "end": 88.36,
+    "start": 88.165,
+    "end": 88.545,
     "text": "plans"
   },
   {
-    "start": 88.36,
-    "end": 88.7,
+    "start": 88.605,
+    "end": 88.745,
     "text": "to"
   },
   {
-    "start": 88.7,
-    "end": 88.94,
+    "start": 88.765,
+    "end": 89.045,
     "text": "limit"
   },
   {
-    "start": 88.94,
-    "end": 89.4,
+    "start": 89.125,
+    "end": 89.545,
     "text": "branded"
   },
   {
-    "start": 89.4,
-    "end": 89.9,
+    "start": 89.565,
+    "end": 89.985,
     "text": "student"
   },
   {
-    "start": 89.9,
-    "end": 90.2,
+    "start": 90.025,
+    "end": 90.325,
     "text": "kit"
   },
   {
-    "start": 90.2,
-    "end": 90.58,
+    "start": 90.465,
+    "end": 90.605,
     "text": "to"
   },
   {
-    "start": 90.58,
-    "end": 90.88,
+    "start": 90.645,
+    "end": 90.905,
     "text": "three"
   },
   {
-    "start": 90.88,
-    "end": 91.52,
+    "start": 91.065,
+    "end": 91.665,
     "text": "articles,"
   },
   {
-    "start": 91.52,
-    "end": 91.96,
+    "start": 91.825,
+    "end": 92.045,
     "text": "plus"
   },
   {
-    "start": 91.96,
-    "end": 92.12,
+    "start": 92.045,
+    "end": 92.106,
     "text": "a"
   },
   {
-    "start": 92.12,
-    "end": 92.36,
+    "start": 92.126,
+    "end": 92.466,
     "text": "tie,"
   },
   {
-    "start": 92.36,
-    "end": 92.92,
+    "start": 92.826,
+    "end": 93.006,
     "text": "from"
   },
   {
-    "start": 92.92,
-    "end": 93.3,
+    "start": 93.026,
+    "end": 93.486,
     "text": "September"
   },
   {
-    "start": 93.3,
-    "end": 94.28,
+    "start": 93.506,
+    "end": 94.406,
     "text": "2026"
   },
   {
-    "start": 94.28,
-    "end": 94.72,
+    "start": 94.626,
+    "end": 94.706,
     "text": "in"
   },
   {
-    "start": 94.72,
-    "end": 95.1,
+    "start": 94.846,
+    "end": 95.246,
     "text": "England,"
   },
   {
-    "start": 96.08,
-    "end": 96.18,
+    "start": 96.106,
+    "end": 96.206,
     "text": "and"
   },
   {
-    "start": 96.18,
-    "end": 96.28,
+    "start": 96.206,
+    "end": 96.326,
     "text": "the"
   },
   {
-    "start": 96.28,
-    "end": 96.68,
+    "start": 96.366,
+    "end": 96.906,
     "text": "education"
   },
   {
-    "start": 96.68,
-    "end": 97.54,
+    "start": 96.986,
+    "end": 97.586,
     "text": "secretary,"
   },
   {
-    "start": 97.54,
-    "end": 98.24,
+    "start": 97.926,
+    "end": 98.326,
     "text": "Bridget"
   },
   {
-    "start": 98.24,
-    "end": 98.9,
+    "start": 98.346,
+    "end": 98.846,
     "text": "Phillipson,"
   },
   {
-    "start": 98.9,
-    "end": 99.38,
+    "start": 99.246,
+    "end": 99.406,
     "text": "has"
   },
   {
-    "start": 99.38,
-    "end": 99.7,
+    "start": 99.546,
+    "end": 99.766,
     "text": "urged"
   },
   {
-    "start": 99.7,
-    "end": 100.14,
+    "start": 99.806,
+    "end": 100.266,
     "text": "schools"
   },
   {
-    "start": 100.14,
-    "end": 100.62,
+    "start": 100.546,
+    "end": 100.646,
     "text": "to"
   },
   {
-    "start": 100.62,
-    "end": 100.84,
+    "start": 100.686,
+    "end": 100.926,
     "text": "bring"
   },
   {
-    "start": 100.84,
-    "end": 101.16,
+    "start": 101.106,
+    "end": 101.206,
     "text": "in"
   },
   {
-    "start": 101.16,
-    "end": 101.66,
+    "start": 101.306,
+    "end": 101.806,
     "text": "reasonable"
   },
   {
-    "start": 101.66,
-    "end": 102.06,
+    "start": 101.826,
+    "end": 102.166,
     "text": "measures"
   },
   {
-    "start": 102.06,
-    "end": 102.68,
+    "start": 102.186,
+    "end": 102.906,
     "text": "beforehand."
   },
   {
-    "start": 103.58,
-    "end": 103.82,
+    "start": 103.706,
+    "end": 103.846,
     "text": "“You"
   },
   {
-    "start": 103.82,
-    "end": 104.1,
+    "start": 103.846,
+    "end": 104.066,
     "text": "don’t"
   },
   {
-    "start": 104.1,
-    "end": 104.36,
+    "start": 104.146,
+    "end": 104.426,
     "text": "need"
   },
   {
-    "start": 104.36,
-    "end": 104.58,
+    "start": 104.546,
+    "end": 104.606,
     "text": "a"
   },
   {
-    "start": 104.58,
-    "end": 104.98,
+    "start": 104.646,
+    "end": 104.966,
     "text": "posh"
   },
   {
-    "start": 104.98,
-    "end": 105.4,
+    "start": 105.006,
+    "end": 105.486,
     "text": "blazer"
   },
   {
-    "start": 105.4,
-    "end": 105.68,
+    "start": 105.586,
+    "end": 105.726,
     "text": "to"
   },
   {
-    "start": 105.68,
-    "end": 105.9,
+    "start": 105.726,
+    "end": 105.946,
     "text": "learn"
   },
   {
-    "start": 105.9,
-    "end": 106.06,
+    "start": 105.966,
+    "end": 106.126,
     "text": "your"
   },
   {
-    "start": 106.06,
-    "end": 106.5,
+    "start": 106.126,
+    "end": 106.466,
     "text": "times"
   },
   {
-    "start": 106.5,
-    "end": 106.84,
+    "start": 106.486,
+    "end": 107.026,
     "text": "tables,"
   },
   {
-    "start": 106.84,
-    "end": 107.64,
+    "start": 107.566,
+    "end": 107.666,
     "text": "and"
   },
   {
-    "start": 107.64,
-    "end": 107.94,
+    "start": 107.686,
+    "end": 108.226,
     "text": "Shakespeare"
   },
   {
-    "start": 107.94,
-    "end": 108.38,
+    "start": 108.286,
+    "end": 108.386,
     "text": "is"
   },
   {
-    "start": 108.38,
-    "end": 108.6,
+    "start": 108.446,
+    "end": 108.686,
     "text": "just"
   },
   {
-    "start": 108.6,
-    "end": 108.8,
+    "start": 108.726,
+    "end": 108.806,
     "text": "as"
   },
   {
-    "start": 108.8,
-    "end": 109.36,
+    "start": 108.867,
+    "end": 109.487,
     "text": "inspiring"
   },
   {
-    "start": 109.36,
-    "end": 109.66,
+    "start": 109.587,
+    "end": 109.667,
     "text": "in"
   },
   {
-    "start": 109.66,
-    "end": 109.74,
+    "start": 109.687,
+    "end": 109.747,
     "text": "a"
   },
   {
-    "start": 109.74,
-    "end": 110.22,
+    "start": 109.787,
+    "end": 110.447,
     "text": "supermarket"
   },
   {
-    "start": 110.22,
-    "end": 110.78,
+    "start": 110.467,
+    "end": 110.887,
     "text": "sweater,”"
   },
   {
-    "start": 110.78,
-    "end": 111.1,
+    "start": 110.987,
+    "end": 111.147,
     "text": "she"
   },
   {
-    "start": 111.1,
-    "end": 111.28,
+    "start": 111.147,
+    "end": 111.407,
     "text": "wrote"
   },
   {
-    "start": 111.28,
-    "end": 111.52,
+    "start": 111.467,
+    "end": 111.547,
     "text": "on"
   },
   {
-    "start": 111.52,
-    "end": 111.82,
+    "start": 111.727,
+    "end": 111.787,
     "text": "X."
   },
   {
-    "start": 112.38,
-    "end": 112.66,
+    "start": 112.607,
+    "end": 112.667,
     "text": "I"
   },
   {
-    "start": 112.66,
-    "end": 112.98,
+    "start": 112.707,
+    "end": 112.987,
     "text": "couldn’t"
   },
   {
-    "start": 112.98,
-    "end": 113.18,
+    "start": 113.027,
+    "end": 113.267,
     "text": "agree"
   },
   {
-    "start": 113.18,
-    "end": 113.48,
+    "start": 113.287,
+    "end": 113.527,
     "text": "more"
   },
   {
-    "start": 113.48,
-    "end": 113.96,
+    "start": 114.087,
+    "end": 114.087,
     "text": "–"
   },
   {
-    "start": 113.96,
-    "end": 114.44,
+    "start": 114.087,
+    "end": 114.587,
     "text": "especially"
   },
   {
-    "start": 114.44,
-    "end": 114.72,
+    "start": 114.607,
+    "end": 114.767,
     "text": "when"
   },
   {
-    "start": 114.72,
-    "end": 115.0,
+    "start": 114.827,
+    "end": 115.027,
     "text": "said"
   },
   {
-    "start": 115.0,
-    "end": 115.36,
+    "start": 115.047,
+    "end": 115.427,
     "text": "blazer"
   },
   {
-    "start": 115.36,
-    "end": 115.52,
+    "start": 115.427,
+    "end": 115.597,
     "text": "will"
   },
   {
-    "start": 115.52,
-    "end": 115.84,
+    "start": 115.597,
+    "end": 115.937,
     "text": "probably"
   },
   {
-    "start": 115.84,
-    "end": 116.0,
+    "start": 115.937,
+    "end": 116.027,
     "text": "be"
   },
   {
-    "start": 116.0,
-    "end": 116.2,
+    "start": 116.047,
+    "end": 116.327,
     "text": "lost"
   },
   {
-    "start": 116.2,
-    "end": 116.44,
+    "start": 116.367,
+    "end": 116.447,
     "text": "in"
   },
   {
-    "start": 116.44,
-    "end": 116.5,
+    "start": 116.447,
+    "end": 116.547,
     "text": "the"
   },
   {
-    "start": 116.5,
-    "end": 116.78,
+    "start": 116.567,
+    "end": 116.827,
     "text": "first"
   },
   {
-    "start": 116.78,
-    "end": 116.98,
+    "start": 116.867,
+    "end": 117.067,
     "text": "week"
   },
   {
-    "start": 116.98,
-    "end": 117.2,
+    "start": 117.127,
+    "end": 117.207,
     "text": "of"
   },
   {
-    "start": 117.2,
-    "end": 117.48,
+    "start": 117.267,
+    "end": 117.567,
     "text": "term."
   },
   {
-    "start": 117.48,
-    "end": 118.62,
+    "start": 118.767,
+    "end": 118.767,
     "text": "[…]"
   },
   {
-    "start": 118.62,
-    "end": 118.9,
+    "start": 118.767,
+    "end": 118.967,
     "text": "There"
   },
   {
-    "start": 118.9,
-    "end": 119.04,
+    "start": 118.987,
+    "end": 119.067,
     "text": "is"
   },
   {
-    "start": 119.04,
-    "end": 119.14,
+    "start": 119.087,
+    "end": 119.167,
     "text": "an"
   },
   {
-    "start": 119.14,
-    "end": 119.48,
+    "start": 119.247,
+    "end": 119.707,
     "text": "argument"
   },
   {
-    "start": 119.48,
-    "end": 119.9,
+    "start": 119.807,
+    "end": 119.947,
     "text": "that"
   },
   {
-    "start": 119.9,
-    "end": 120.3,
+    "start": 120.047,
+    "end": 120.607,
     "text": "uniforms"
   },
   {
-    "start": 120.3,
-    "end": 120.78,
+    "start": 120.627,
+    "end": 120.867,
     "text": "help"
   },
   {
-    "start": 120.78,
-    "end": 121.0,
+    "start": 120.947,
+    "end": 121.047,
     "text": "to"
   },
   {
-    "start": 121.0,
-    "end": 121.24,
+    "start": 121.047,
+    "end": 121.347,
     "text": "drive"
   },
   {
-    "start": 121.24,
-    "end": 121.48,
+    "start": 121.407,
+    "end": 121.507,
     "text": "up"
   },
   {
-    "start": 121.48,
-    "end": 121.94,
+    "start": 121.547,
+    "end": 122.187,
     "text": "standards,"
   },
   {
-    "start": 121.94,
-    "end": 122.7,
+    "start": 122.627,
+    "end": 122.767,
     "text": "that"
   },
   {
-    "start": 122.7,
-    "end": 122.98,
+    "start": 122.787,
+    "end": 123.107,
     "text": "being"
   },
   {
-    "start": 122.98,
-    "end": 123.66,
+    "start": 123.167,
+    "end": 123.687,
     "text": "smartly"
   },
   {
-    "start": 123.66,
-    "end": 123.92,
+    "start": 123.727,
+    "end": 124.127,
     "text": "dressed"
   },
   {
-    "start": 123.92,
-    "end": 124.42,
+    "start": 124.507,
+    "end": 124.587,
     "text": "en-"
   },
   {
-    "start": 124.42,
-    "end": 124.92,
+    "start": 124.627,
+    "end": 125.167,
     "text": "courages"
   },
   {
-    "start": 124.92,
-    "end": 125.36,
+    "start": 125.327,
+    "end": 125.387,
     "text": "a"
   },
   {
-    "start": 125.36,
-    "end": 125.56,
+    "start": 125.407,
+    "end": 125.648,
     "text": "level"
   },
   {
-    "start": 125.56,
-    "end": 125.72,
+    "start": 125.648,
+    "end": 125.728,
     "text": "of"
   },
   {
-    "start": 125.72,
-    "end": 126.16,
+    "start": 125.748,
+    "end": 126.388,
     "text": "engagement"
   },
   {
-    "start": 126.16,
-    "end": 126.52,
+    "start": 126.408,
+    "end": 126.548,
     "text": "with"
   },
   {
-    "start": 126.52,
-    "end": 127.12,
+    "start": 126.588,
+    "end": 127.248,
     "text": "education."
   },
   {
-    "start": 128.0,
-    "end": 128.34,
+    "start": 128.288,
+    "end": 128.388,
     "text": "Or,"
   },
   {
-    "start": 128.34,
-    "end": 128.6,
+    "start": 128.508,
+    "end": 128.628,
     "text": "for"
   },
   {
-    "start": 128.6,
-    "end": 128.96,
+    "start": 128.668,
+    "end": 129.068,
     "text": "schools"
   },
   {
-    "start": 128.96,
-    "end": 129.18,
+    "start": 129.108,
+    "end": 129.188,
     "text": "in"
   },
   {
-    "start": 129.18,
-    "end": 129.38,
+    "start": 129.268,
+    "end": 129.468,
     "text": "big"
   },
   {
-    "start": 129.38,
-    "end": 129.86,
+    "start": 129.508,
+    "end": 129.988,
     "text": "cities"
   },
   {
-    "start": 129.86,
-    "end": 130.38,
+    "start": 130.068,
+    "end": 130.528,
     "text": "struggling"
   },
   {
-    "start": 130.38,
-    "end": 130.66,
+    "start": 130.568,
+    "end": 130.708,
     "text": "to"
   },
   {
-    "start": 130.66,
-    "end": 130.98,
+    "start": 130.728,
+    "end": 131.068,
     "text": "attract"
   },
   {
-    "start": 130.98,
-    "end": 131.5,
+    "start": 131.128,
+    "end": 131.708,
     "text": "pupils,"
   },
   {
-    "start": 132.22,
-    "end": 132.44,
+    "start": 132.228,
+    "end": 132.568,
     "text": "maybe"
   },
   {
-    "start": 132.44,
-    "end": 132.72,
+    "start": 132.588,
+    "end": 132.728,
     "text": "it’s"
   },
   {
-    "start": 132.72,
-    "end": 132.8,
+    "start": 132.748,
+    "end": 132.808,
     "text": "a"
   },
   {
-    "start": 132.8,
-    "end": 132.9,
+    "start": 132.808,
+    "end": 132.948,
     "text": "way"
   },
   {
-    "start": 132.9,
-    "end": 133.04,
+    "start": 132.968,
+    "end": 133.068,
     "text": "for"
   },
   {
-    "start": 133.04,
-    "end": 133.18,
+    "start": 133.088,
+    "end": 133.228,
     "text": "them"
   },
   {
-    "start": 133.18,
-    "end": 133.3,
+    "start": 133.228,
+    "end": 133.348,
     "text": "to"
   },
   {
-    "start": 133.3,
-    "end": 133.54,
+    "start": 133.348,
+    "end": 133.648,
     "text": "stand"
   },
   {
-    "start": 133.54,
-    "end": 133.98,
+    "start": 133.768,
+    "end": 133.968,
     "text": "out"
   },
   {
-    "start": 133.98,
-    "end": 134.36,
+    "start": 134.488,
+    "end": 134.488,
     "text": "–"
   },
   {
-    "start": 134.36,
-    "end": 134.52,
+    "start": 134.488,
+    "end": 134.548,
     "text": "a"
   },
   {
-    "start": 134.52,
-    "end": 134.8,
+    "start": 134.608,
+    "end": 134.848,
     "text": "form"
   },
   {
-    "start": 134.8,
-    "end": 134.98,
+    "start": 134.888,
+    "end": 134.968,
     "text": "of"
   },
   {
-    "start": 134.98,
-    "end": 135.56,
+    "start": 135.048,
+    "end": 135.708,
     "text": "advertising"
   },
   {
-    "start": 135.56,
-    "end": 135.86,
+    "start": 135.728,
+    "end": 135.928,
     "text": "their"
   },
   {
-    "start": 135.86,
-    "end": 136.1,
+    "start": 135.948,
+    "end": 136.148,
     "text": "high"
   },
   {
-    "start": 136.1,
-    "end": 136.64,
+    "start": 136.168,
+    "end": 136.808,
     "text": "standards."
   },
   {
-    "start": 137.58,
-    "end": 138.06,
+    "start": 137.808,
+    "end": 138.208,
     "text": "Private"
   },
   {
-    "start": 138.06,
-    "end": 138.9,
+    "start": 138.208,
+    "end": 139.028,
     "text": "school-inspired"
   },
   {
-    "start": 138.9,
-    "end": 139.44,
+    "start": 139.108,
+    "end": 139.608,
     "text": "uniform"
   },
   {
-    "start": 139.44,
-    "end": 140.22,
+    "start": 140.008,
+    "end": 140.248,
     "text": "must"
   },
   {
-    "start": 140.22,
-    "end": 140.52,
+    "start": 140.288,
+    "end": 140.648,
     "text": "appeal"
   },
   {
-    "start": 140.52,
-    "end": 140.82,
+    "start": 140.728,
+    "end": 140.848,
     "text": "to"
   },
   {
-    "start": 140.82,
-    "end": 141.08,
+    "start": 140.868,
+    "end": 141.108,
     "text": "some"
   },
   {
-    "start": 141.08,
-    "end": 141.58,
+    "start": 141.188,
+    "end": 141.648,
     "text": "socially"
   },
   {
-    "start": 141.58,
-    "end": 142.02,
+    "start": 141.768,
+    "end": 142.188,
     "text": "ambitious"
   },
   {
-    "start": 142.02,
-    "end": 142.78,
+    "start": 142.228,
+    "end": 142.769,
     "text": "parents."
   },
   {
-    "start": 143.58,
-    "end": 143.74,
+    "start": 143.649,
+    "end": 143.809,
     "text": "But"
   },
   {
-    "start": 143.74,
-    "end": 144.22,
+    "start": 143.849,
+    "end": 144.449,
     "text": "research"
   },
   {
-    "start": 144.22,
-    "end": 144.58,
+    "start": 144.549,
+    "end": 144.629,
     "text": "on"
   },
   {
-    "start": 144.58,
-    "end": 144.72,
+    "start": 144.649,
+    "end": 144.769,
     "text": "the"
   },
   {
-    "start": 144.72,
-    "end": 145.06,
+    "start": 144.809,
+    "end": 145.229,
     "text": "impact"
   },
   {
-    "start": 145.06,
-    "end": 145.38,
+    "start": 145.249,
+    "end": 145.329,
     "text": "of"
   },
   {
-    "start": 145.38,
-    "end": 145.78,
+    "start": 145.429,
+    "end": 146.029,
     "text": "uniforms"
   },
   {
-    "start": 145.78,
-    "end": 146.26,
+    "start": 146.209,
+    "end": 146.309,
     "text": "is"
   },
   {
-    "start": 146.26,
-    "end": 146.72,
+    "start": 146.369,
+    "end": 146.769,
     "text": "mixed."
   },
   {
-    "start": 147.38,
-    "end": 147.6,
+    "start": 147.469,
+    "end": 147.689,
     "text": "“There"
   },
   {
-    "start": 147.6,
-    "end": 147.8,
+    "start": 147.709,
+    "end": 147.809,
     "text": "is"
   },
   {
-    "start": 147.8,
-    "end": 148.1,
+    "start": 147.869,
+    "end": 148.169,
     "text": "little"
   },
   {
-    "start": 148.1,
-    "end": 148.6,
+    "start": 148.269,
+    "end": 148.769,
     "text": "robust"
   },
   {
-    "start": 148.6,
-    "end": 149.16,
+    "start": 148.869,
+    "end": 149.369,
     "text": "evidence"
   },
   {
-    "start": 149.16,
-    "end": 149.56,
+    "start": 149.449,
+    "end": 149.609,
     "text": "that"
   },
   {
-    "start": 149.56,
-    "end": 150.04,
+    "start": 149.689,
+    "end": 150.329,
     "text": "introducing"
   },
   {
-    "start": 150.04,
-    "end": 150.38,
+    "start": 150.349,
+    "end": 150.409,
     "text": "a"
   },
   {
-    "start": 150.38,
-    "end": 150.6,
+    "start": 150.429,
+    "end": 150.709,
     "text": "school"
   },
   {
-    "start": 150.6,
-    "end": 151.18,
+    "start": 150.789,
+    "end": 151.289,
     "text": "uniform"
   },
   {
-    "start": 151.18,
-    "end": 151.56,
+    "start": 151.409,
+    "end": 151.649,
     "text": "will,"
   },
   {
-    "start": 151.56,
-    "end": 151.82,
+    "start": 151.709,
+    "end": 151.869,
     "text": "by"
   },
   {
-    "start": 151.82,
-    "end": 152.22,
+    "start": 151.929,
+    "end": 152.369,
     "text": "itself,"
   },
   {
-    "start": 152.22,
-    "end": 152.82,
+    "start": 152.529,
+    "end": 152.989,
     "text": "improve"
   },
   {
-    "start": 152.82,
-    "end": 153.34,
+    "start": 153.089,
+    "end": 153.529,
     "text": "academic"
   },
   {
-    "start": 153.34,
-    "end": 154.0,
+    "start": 153.569,
+    "end": 154.189,
     "text": "performance,"
   },
   {
-    "start": 154.0,
-    "end": 154.7,
+    "start": 154.269,
+    "end": 154.829,
     "text": "behaviour,"
   },
   {
-    "start": 154.7,
-    "end": 155.12,
+    "start": 155.029,
+    "end": 155.129,
     "text": "or"
   },
   {
-    "start": 155.12,
-    "end": 155.6,
+    "start": 155.189,
+    "end": 155.809,
     "text": "attendance,”"
   },
   {
-    "start": 156.18,
-    "end": 156.62,
+    "start": 156.489,
+    "end": 156.709,
     "text": "says"
   },
   {
-    "start": 156.62,
-    "end": 156.82,
+    "start": 156.729,
+    "end": 156.849,
     "text": "the"
   },
   {
-    "start": 156.82,
-    "end": 157.28,
+    "start": 156.889,
+    "end": 157.409,
     "text": "Education"
   },
   {
-    "start": 157.28,
-    "end": 157.78,
+    "start": 157.449,
+    "end": 157.909,
     "text": "Endowment"
   },
   {
-    "start": 157.78,
-    "end": 158.14,
+    "start": 157.949,
+    "end": 158.169,
     "text": "Foun-"
   },
   {
-    "start": 158.14,
-    "end": 158.5,
+    "start": 158.169,
+    "end": 158.629,
     "text": "dation."
   },
   {
-    "start": 159.12,
-    "end": 159.54,
+    "start": 159.45,
+    "end": 159.55,
     "text": "And"
   },
   {
-    "start": 159.54,
-    "end": 159.8,
+    "start": 159.59,
+    "end": 159.95,
     "text": "however"
   },
   {
-    "start": 159.8,
-    "end": 160.1,
+    "start": 159.99,
+    "end": 160.21,
     "text": "much"
   },
   {
-    "start": 160.1,
-    "end": 160.62,
+    "start": 160.29,
+    "end": 160.85,
     "text": "uniforms"
   },
   {
-    "start": 160.62,
-    "end": 160.96,
+    "start": 160.87,
+    "end": 161.0,
     "text": "have"
   },
   {
-    "start": 160.96,
-    "end": 161.1,
+    "start": 161.0,
+    "end": 161.17,
     "text": "been"
   },
   {
-    "start": 161.1,
-    "end": 161.88,
+    "start": 161.19,
+    "end": 161.89,
     "text": "modernised,"
   },
   {
-    "start": 162.3,
-    "end": 162.38,
+    "start": 162.27,
+    "end": 162.43,
     "text": "they"
   },
   {
-    "start": 162.38,
-    "end": 162.7,
+    "start": 162.47,
+    "end": 162.83,
     "text": "remain"
   },
   {
-    "start": 162.7,
-    "end": 163.24,
+    "start": 162.97,
+    "end": 163.35,
     "text": "heavily"
   },
   {
-    "start": 163.24,
-    "end": 163.92,
+    "start": 163.39,
+    "end": 163.85,
     "text": "gendered."
   },
   {
-    "start": 164.28,
-    "end": 164.86,
+    "start": 164.75,
+    "end": 164.91,
     "text": "New"
   },
   {
-    "start": 164.86,
-    "end": 165.34,
+    "start": 164.97,
+    "end": 165.51,
     "text": "research"
   },
   {
-    "start": 165.34,
-    "end": 165.62,
+    "start": 165.51,
+    "end": 165.65,
     "text": "from"
   },
   {
-    "start": 165.62,
-    "end": 165.72,
+    "start": 165.65,
+    "end": 165.75,
     "text": "the"
   },
   {
-    "start": 165.72,
-    "end": 166.2,
+    "start": 165.79,
+    "end": 166.27,
     "text": "University"
   },
   {
-    "start": 166.2,
-    "end": 166.36,
+    "start": 166.29,
+    "end": 166.37,
     "text": "of"
   },
   {
-    "start": 166.36,
-    "end": 166.76,
+    "start": 166.37,
+    "end": 166.93,
     "text": "Cambridge"
   },
   {
-    "start": 166.76,
-    "end": 167.56,
+    "start": 167.39,
+    "end": 167.67,
     "text": "found"
   },
   {
-    "start": 167.56,
-    "end": 167.9,
+    "start": 167.71,
+    "end": 167.99,
     "text": "school"
   },
   {
-    "start": 167.9,
-    "end": 168.3,
+    "start": 168.07,
+    "end": 168.47,
     "text": "uniform"
   },
   {
-    "start": 168.3,
-    "end": 169.04,
+    "start": 168.55,
+    "end": 169.19,
     "text": "policies"
   },
   {
-    "start": 169.04,
-    "end": 169.64,
+    "start": 169.55,
+    "end": 169.75,
     "text": "could"
   },
   {
-    "start": 169.64,
-    "end": 169.94,
+    "start": 169.81,
+    "end": 170.01,
     "text": "even"
   },
   {
-    "start": 169.94,
-    "end": 170.12,
+    "start": 170.03,
+    "end": 170.15,
     "text": "be"
   },
   {
-    "start": 170.12,
-    "end": 170.7,
+    "start": 170.19,
+    "end": 170.81,
     "text": "restricting"
   },
   {
-    "start": 170.7,
-    "end": 170.96,
+    "start": 170.85,
+    "end": 171.07,
     "text": "young"
   },
   {
-    "start": 170.96,
-    "end": 171.4,
+    "start": 171.11,
+    "end": 171.51,
     "text": "people"
   },
   {
-    "start": 171.4,
-    "end": 171.66,
+    "start": 171.55,
+    "end": 171.71,
     "text": "from"
   },
   {
-    "start": 171.66,
-    "end": 171.86,
+    "start": 171.73,
+    "end": 171.99,
     "text": "being"
   },
   {
-    "start": 171.86,
-    "end": 172.38,
+    "start": 172.11,
+    "end": 172.53,
     "text": "active,"
   },
   {
-    "start": 172.92,
-    "end": 173.48,
+    "start": 172.97,
+    "end": 173.63,
     "text": "particularly"
   },
   {
-    "start": 173.48,
-    "end": 173.92,
+    "start": 173.69,
+    "end": 174.07,
     "text": "primary"
   },
   {
-    "start": 173.92,
-    "end": 174.52,
+    "start": 174.09,
+    "end": 174.59,
     "text": "school-age"
   },
   {
-    "start": 174.52,
-    "end": 175.0,
+    "start": 174.63,
+    "end": 175.07,
     "text": "girls."
   },
   {
-    "start": 175.0,
-    "end": 175.96,
+    "start": 176.191,
+    "end": 176.191,
     "text": "[…]"
   },
   {
-    "start": 175.96,
-    "end": 176.28,
+    "start": 176.191,
+    "end": 176.271,
     "text": "As"
   },
   {
-    "start": 176.28,
-    "end": 176.48,
+    "start": 176.371,
+    "end": 176.531,
     "text": "our"
   },
   {
-    "start": 176.48,
-    "end": 176.96,
+    "start": 176.591,
+    "end": 177.111,
     "text": "climate"
   },
   {
-    "start": 176.96,
-    "end": 177.4,
+    "start": 177.171,
+    "end": 177.571,
     "text": "becomes"
   },
   {
-    "start": 177.4,
-    "end": 177.8,
+    "start": 177.631,
+    "end": 177.851,
     "text": "more"
   },
   {
-    "start": 177.8,
-    "end": 178.44,
+    "start": 177.951,
+    "end": 178.671,
     "text": "unpredictable"
   },
   {
-    "start": 178.44,
-    "end": 179.16,
+    "start": 179.071,
+    "end": 179.191,
     "text": "and"
   },
   {
-    "start": 179.16,
-    "end": 179.32,
+    "start": 179.251,
+    "end": 179.371,
     "text": "our"
   },
   {
-    "start": 179.32,
-    "end": 179.58,
+    "start": 179.371,
+    "end": 179.691,
     "text": "school"
   },
   {
-    "start": 179.58,
-    "end": 180.08,
+    "start": 179.751,
+    "end": 180.291,
     "text": "buildings"
   },
   {
-    "start": 180.08,
-    "end": 180.6,
+    "start": 180.351,
+    "end": 180.751,
     "text": "suddenly"
   },
   {
-    "start": 180.6,
-    "end": 180.96,
+    "start": 180.771,
+    "end": 181.031,
     "text": "feel"
   },
   {
-    "start": 180.96,
-    "end": 181.52,
+    "start": 181.111,
+    "end": 181.591,
     "text": "woefully"
   },
   {
-    "start": 181.52,
-    "end": 182.04,
+    "start": 181.691,
+    "end": 182.151,
     "text": "unfit"
   },
   {
-    "start": 182.04,
-    "end": 182.36,
+    "start": 182.271,
+    "end": 182.391,
     "text": "to"
   },
   {
-    "start": 182.36,
-    "end": 182.56,
+    "start": 182.411,
+    "end": 182.671,
     "text": "cope"
   },
   {
-    "start": 182.56,
-    "end": 182.78,
+    "start": 182.671,
+    "end": 182.811,
     "text": "with"
   },
   {
-    "start": 182.78,
-    "end": 182.88,
+    "start": 182.811,
+    "end": 182.911,
     "text": "the"
   },
   {
-    "start": 182.88,
-    "end": 183.24,
+    "start": 182.911,
+    "end": 183.371,
     "text": "changing"
   },
   {
-    "start": 183.24,
-    "end": 183.98,
+    "start": 183.431,
+    "end": 184.191,
     "text": "temperatures,"
   },
   {
-    "start": 184.7,
-    "end": 185.02,
+    "start": 184.971,
+    "end": 185.071,
     "text": "it"
   },
   {
-    "start": 185.02,
-    "end": 185.28,
+    "start": 185.091,
+    "end": 185.371,
     "text": "feels"
   },
   {
-    "start": 185.28,
-    "end": 185.52,
+    "start": 185.411,
+    "end": 185.611,
     "text": "more"
   },
   {
-    "start": 185.52,
-    "end": 185.94,
+    "start": 185.631,
+    "end": 186.041,
     "text": "important"
   },
   {
-    "start": 185.94,
-    "end": 186.12,
+    "start": 186.041,
+    "end": 186.191,
     "text": "than"
   },
   {
-    "start": 186.12,
-    "end": 186.42,
+    "start": 186.231,
+    "end": 186.451,
     "text": "ever"
   },
   {
-    "start": 186.42,
-    "end": 186.88,
+    "start": 186.791,
+    "end": 186.951,
     "text": "that"
   },
   {
-    "start": 186.88,
-    "end": 187.06,
+    "start": 186.991,
+    "end": 187.111,
     "text": "our"
   },
   {
-    "start": 187.06,
-    "end": 187.42,
+    "start": 187.111,
+    "end": 187.531,
     "text": "children"
   },
   {
-    "start": 187.42,
-    "end": 187.7,
+    "start": 187.651,
+    "end": 187.751,
     "text": "are"
   },
   {
-    "start": 187.7,
-    "end": 187.94,
+    "start": 187.751,
+    "end": 188.011,
     "text": "dressed"
   },
   {
-    "start": 187.94,
-    "end": 188.56,
+    "start": 188.051,
+    "end": 188.731,
     "text": "comfortably"
   },
   {
-    "start": 188.56,
-    "end": 189.2,
+    "start": 189.131,
+    "end": 189.251,
     "text": "and"
   },
   {
-    "start": 189.2,
-    "end": 189.32,
+    "start": 189.251,
+    "end": 189.391,
     "text": "that"
   },
   {
-    "start": 189.32,
-    "end": 189.46,
+    "start": 189.391,
+    "end": 189.491,
     "text": "the"
   },
   {
-    "start": 189.46,
-    "end": 189.72,
+    "start": 189.511,
+    "end": 189.891,
     "text": "fabrics"
   },
   {
-    "start": 189.72,
-    "end": 190.0,
+    "start": 189.911,
+    "end": 190.051,
     "text": "they"
   },
   {
-    "start": 190.0,
-    "end": 190.26,
+    "start": 190.071,
+    "end": 190.331,
     "text": "wear"
   },
   {
-    "start": 190.26,
-    "end": 190.7,
+    "start": 190.651,
+    "end": 190.771,
     "text": "are"
   },
   {
-    "start": 190.7,
-    "end": 190.86,
+    "start": 190.771,
+    "end": 190.951,
     "text": "not"
   },
   {
-    "start": 190.86,
-    "end": 191.1,
+    "start": 190.971,
+    "end": 191.151,
     "text": "just"
   },
   {
-    "start": 191.1,
-    "end": 191.64,
+    "start": 191.191,
+    "end": 191.711,
     "text": "breathable"
   },
   {
-    "start": 191.64,
-    "end": 192.02,
+    "start": 191.931,
+    "end": 192.071,
     "text": "but"
   },
   {
-    "start": 192.02,
-    "end": 192.36,
+    "start": 192.131,
+    "end": 192.451,
     "text": "also"
   },
   {
-    "start": 192.36,
-    "end": 193.16,
+    "start": 192.592,
+    "end": 193.292,
     "text": "sustainable."
   },
   {
-    "start": 194.46,
-    "end": 195.64,
+    "start": 196.052,
+    "end": 196.052,
     "text": "[…]"
   },
   {
-    "start": 195.98,
-    "end": 196.2,
+    "start": 196.052,
+    "end": 196.372,
     "text": "August"
   },
   {
-    "start": 196.2,
-    "end": 197.16,
+    "start": 196.412,
+    "end": 197.472,
     "text": "2025"
-  },
-  {
-    "start": 197.16,
-    "end": 197.16,
-    "text": "98/140"
   }
 ]

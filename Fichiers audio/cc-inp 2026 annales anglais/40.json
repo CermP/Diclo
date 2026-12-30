@@ -1,2327 +1,2322 @@
 [
   {
-    "start": 1.82,
-    "end": 2.9,
+    "start": 2.7,
+    "end": 3.12,
     "text": "HARVARD"
   },
   {
-    "start": 2.9,
-    "end": 3.52,
+    "start": 3.18,
+    "end": 3.7,
     "text": "STUDENTS"
   },
   {
-    "start": 3.52,
-    "end": 3.92,
+    "start": 3.74,
+    "end": 4.02,
     "text": "SKIP"
   },
   {
-    "start": 3.92,
-    "end": 4.3,
+    "start": 4.06,
+    "end": 4.46,
     "text": "CLASS"
   },
   {
-    "start": 4.3,
-    "end": 4.78,
+    "start": 4.7,
+    "end": 4.82,
     "text": "AND"
   },
   {
-    "start": 4.78,
-    "end": 5.1,
+    "start": 4.86,
+    "end": 5.18,
     "text": "STILL"
   },
   {
-    "start": 5.1,
-    "end": 5.32,
+    "start": 5.22,
+    "end": 5.38,
     "text": "GET"
   },
   {
-    "start": 5.32,
-    "end": 5.58,
+    "start": 5.42,
+    "end": 5.64,
     "text": "HIGH"
   },
   {
-    "start": 5.58,
-    "end": 6.14,
+    "start": 5.66,
+    "end": 6.16,
     "text": "GRADES"
   },
   {
-    "start": 7.12,
-    "end": 7.54,
+    "start": 7.32,
+    "end": 7.66,
     "text": "Harvard"
   },
   {
-    "start": 7.54,
-    "end": 8.32,
+    "start": 7.74,
+    "end": 8.42,
     "text": "University"
   },
   {
-    "start": 8.32,
-    "end": 8.88,
+    "start": 8.82,
+    "end": 8.92,
     "text": "is"
   },
   {
-    "start": 8.88,
-    "end": 9.06,
+    "start": 8.98,
+    "end": 9.1,
     "text": "one"
   },
   {
-    "start": 9.06,
+    "start": 9.1,
     "end": 9.18,
     "text": "of"
   },
   {
     "start": 9.18,
-    "end": 9.26,
+    "end": 9.3,
     "text": "the"
   },
   {
-    "start": 9.26,
-    "end": 9.46,
+    "start": 9.3,
+    "end": 9.5,
     "text": "most"
   },
   {
-    "start": 9.46,
-    "end": 9.78,
+    "start": 9.5,
+    "end": 9.901,
     "text": "difficult"
   },
   {
-    "start": 9.78,
-    "end": 10.2,
+    "start": 9.941,
+    "end": 10.441,
     "text": "schools"
   },
   {
-    "start": 10.2,
-    "end": 10.58,
+    "start": 10.481,
+    "end": 10.601,
     "text": "to"
   },
   {
-    "start": 10.58,
-    "end": 10.74,
+    "start": 10.601,
+    "end": 10.841,
     "text": "gain"
   },
   {
-    "start": 10.74,
-    "end": 11.18,
+    "start": 10.881,
+    "end": 11.281,
     "text": "admission"
   },
   {
-    "start": 11.18,
-    "end": 11.54,
+    "start": 11.341,
+    "end": 11.541,
     "text": "to,"
   },
   {
-    "start": 11.88,
-    "end": 12.2,
+    "start": 12.101,
+    "end": 12.241,
     "text": "with"
   },
   {
-    "start": 12.2,
-    "end": 12.32,
+    "start": 12.241,
+    "end": 12.341,
     "text": "the"
   },
   {
-    "start": 12.32,
-    "end": 12.6,
+    "start": 12.361,
+    "end": 12.661,
     "text": "school"
   },
   {
-    "start": 12.6,
-    "end": 12.98,
+    "start": 12.761,
+    "end": 13.081,
     "text": "turning"
   },
   {
-    "start": 12.98,
-    "end": 13.28,
+    "start": 13.101,
+    "end": 13.361,
     "text": "away"
   },
   {
-    "start": 13.28,
-    "end": 13.8,
+    "start": 13.661,
+    "end": 13.881,
     "text": "some"
   },
   {
-    "start": 13.8,
-    "end": 14.34,
+    "start": 13.921,
+    "end": 14.561,
     "text": "97"
   },
   {
-    "start": 14.34,
-    "end": 14.84,
+    "start": 14.581,
+    "end": 15.021,
     "text": "percent"
   },
   {
-    "start": 14.84,
-    "end": 15.18,
+    "start": 15.101,
+    "end": 15.181,
     "text": "of"
   },
   {
-    "start": 15.18,
-    "end": 15.6,
+    "start": 15.261,
+    "end": 15.801,
     "text": "applicants"
   },
   {
-    "start": 15.6,
-    "end": 16.08,
+    "start": 15.921,
+    "end": 16.141,
     "text": "every"
   },
   {
-    "start": 16.08,
-    "end": 16.44,
+    "start": 16.161,
+    "end": 16.421,
     "text": "year."
   },
   {
-    "start": 17.14,
-    "end": 17.38,
+    "start": 17.261,
+    "end": 17.401,
     "text": "But"
   },
   {
-    "start": 17.38,
-    "end": 17.58,
+    "start": 17.461,
+    "end": 17.641,
     "text": "once"
   },
   {
-    "start": 17.58,
-    "end": 17.76,
+    "start": 17.641,
+    "end": 17.801,
     "text": "they"
   },
   {
-    "start": 17.76,
-    "end": 17.96,
+    "start": 17.801,
+    "end": 18.021,
     "text": "get"
   },
   {
-    "start": 17.96,
-    "end": 18.26,
+    "start": 18.121,
+    "end": 18.221,
     "text": "in,"
   },
   {
-    "start": 18.6,
-    "end": 18.72,
+    "start": 18.561,
+    "end": 18.781,
     "text": "many"
   },
   {
-    "start": 18.72,
-    "end": 18.86,
+    "start": 18.781,
+    "end": 18.861,
     "text": "of"
   },
   {
-    "start": 18.86,
-    "end": 19.0,
+    "start": 18.901,
+    "end": 19.021,
     "text": "its"
   },
   {
-    "start": 19.0,
-    "end": 19.4,
+    "start": 19.021,
+    "end": 19.541,
     "text": "students"
   },
   {
-    "start": 19.4,
-    "end": 19.8,
+    "start": 19.621,
+    "end": 19.901,
     "text": "skip"
   },
   {
-    "start": 19.8,
-    "end": 20.24,
+    "start": 19.981,
+    "end": 20.361,
     "text": "class"
   },
   {
-    "start": 20.24,
-    "end": 20.82,
+    "start": 20.741,
+    "end": 20.861,
     "text": "and"
   },
   {
-    "start": 20.82,
-    "end": 21.1,
+    "start": 20.921,
+    "end": 21.181,
     "text": "fail"
   },
   {
-    "start": 21.1,
-    "end": 21.32,
+    "start": 21.241,
+    "end": 21.341,
     "text": "to"
   },
   {
-    "start": 21.32,
-    "end": 21.44,
+    "start": 21.341,
+    "end": 21.441,
     "text": "do"
   },
   {
-    "start": 21.44,
-    "end": 21.56,
+    "start": 21.481,
+    "end": 21.581,
     "text": "the"
   },
   {
-    "start": 21.56,
-    "end": 21.96,
+    "start": 21.601,
+    "end": 22.001,
     "text": "reading,"
   },
   {
-    "start": 22.46,
-    "end": 22.74,
+    "start": 22.501,
+    "end": 22.901,
     "text": "according"
   },
   {
-    "start": 22.74,
-    "end": 23.02,
+    "start": 22.921,
+    "end": 23.041,
     "text": "to"
   },
   {
-    "start": 23.02,
-    "end": 23.12,
+    "start": 23.061,
+    "end": 23.121,
     "text": "a"
   },
   {
-    "start": 23.12,
-    "end": 23.42,
+    "start": 23.141,
+    "end": 23.561,
     "text": "report"
   },
   {
-    "start": 23.42,
-    "end": 23.8,
+    "start": 23.721,
+    "end": 23.801,
     "text": "on"
   },
   {
-    "start": 23.8,
-    "end": 24.28,
+    "start": 23.861,
+    "end": 24.301,
     "text": "Harvard’s"
   },
   {
-    "start": 24.28,
-    "end": 24.72,
+    "start": 24.301,
+    "end": 24.821,
     "text": "classroom"
   },
   {
-    "start": 24.72,
-    "end": 25.3,
+    "start": 24.861,
+    "end": 25.381,
     "text": "culture."
   },
   {
-    "start": 26.0,
-    "end": 26.58,
+    "start": 26.481,
+    "end": 26.641,
     "text": "When"
   },
   {
-    "start": 26.58,
-    "end": 26.76,
+    "start": 26.641,
+    "end": 26.781,
     "text": "they"
   },
   {
-    "start": 26.76,
-    "end": 26.94,
+    "start": 26.801,
+    "end": 26.961,
     "text": "do"
   },
   {
-    "start": 26.94,
-    "end": 27.18,
+    "start": 27.021,
+    "end": 27.221,
     "text": "show"
   },
   {
-    "start": 27.18,
-    "end": 27.32,
+    "start": 27.261,
+    "end": 27.341,
     "text": "up"
   },
   {
-    "start": 27.32,
-    "end": 27.44,
+    "start": 27.361,
+    "end": 27.501,
     "text": "for"
   },
   {
-    "start": 27.44,
-    "end": 27.72,
+    "start": 27.501,
+    "end": 27.861,
     "text": "class,"
   },
   {
-    "start": 28.22,
-    "end": 28.28,
+    "start": 28.161,
+    "end": 28.301,
     "text": "they"
   },
   {
-    "start": 28.28,
-    "end": 28.38,
+    "start": 28.301,
+    "end": 28.421,
     "text": "are"
   },
   {
-    "start": 28.38,
-    "end": 28.72,
+    "start": 28.441,
+    "end": 28.901,
     "text": "focused"
   },
   {
-    "start": 28.72,
-    "end": 29.0,
+    "start": 28.921,
+    "end": 29.001,
     "text": "on"
   },
   {
-    "start": 29.0,
-    "end": 29.14,
+    "start": 29.001,
+    "end": 29.182,
     "text": "their"
   },
   {
-    "start": 29.14,
-    "end": 29.66,
+    "start": 29.182,
+    "end": 29.822,
     "text": "devices,"
   },
   {
-    "start": 29.66,
-    "end": 30.32,
+    "start": 30.262,
+    "end": 30.362,
     "text": "and"
   },
   {
-    "start": 30.32,
-    "end": 30.44,
+    "start": 30.382,
+    "end": 30.482,
     "text": "are"
   },
   {
-    "start": 30.44,
-    "end": 30.82,
+    "start": 30.482,
+    "end": 30.982,
     "text": "reluctant"
   },
   {
-    "start": 30.82,
-    "end": 31.1,
+    "start": 31.002,
+    "end": 31.122,
     "text": "to"
   },
   {
-    "start": 31.1,
-    "end": 31.32,
+    "start": 31.142,
+    "end": 31.382,
     "text": "speak"
   },
   {
-    "start": 31.32,
-    "end": 31.82,
+    "start": 31.542,
+    "end": 31.722,
     "text": "out."
   },
   {
-    "start": 32.4,
-    "end": 32.98,
+    "start": 32.522,
+    "end": 33.082,
     "text": "Sometimes"
   },
   {
-    "start": 32.98,
-    "end": 33.13,
+    "start": 33.142,
+    "end": 33.232,
     "text": "it"
   },
   {
-    "start": 33.13,
-    "end": 33.28,
+    "start": 33.232,
+    "end": 33.302,
     "text": "is"
   },
   {
-    "start": 33.28,
-    "end": 33.5,
+    "start": 33.302,
+    "end": 33.562,
     "text": "because"
   },
   {
-    "start": 33.5,
-    "end": 33.66,
+    "start": 33.562,
+    "end": 33.702,
     "text": "they"
   },
   {
-    "start": 33.66,
-    "end": 33.76,
+    "start": 33.702,
+    "end": 33.822,
     "text": "are"
   },
   {
-    "start": 33.76,
-    "end": 34.12,
+    "start": 33.822,
+    "end": 34.222,
     "text": "afraid"
   },
   {
-    "start": 34.12,
-    "end": 34.32,
+    "start": 34.262,
+    "end": 34.342,
     "text": "of"
   },
   {
-    "start": 34.32,
-    "end": 34.54,
+    "start": 34.362,
+    "end": 34.742,
     "text": "sharing"
   },
   {
-    "start": 34.54,
-    "end": 35.06,
+    "start": 34.802,
+    "end": 35.242,
     "text": "ideas"
   },
   {
-    "start": 35.06,
-    "end": 35.36,
+    "start": 35.262,
+    "end": 35.422,
     "text": "that"
   },
   {
-    "start": 35.36,
-    "end": 35.68,
+    "start": 35.522,
+    "end": 35.782,
     "text": "others"
   },
   {
-    "start": 35.68,
-    "end": 35.88,
+    "start": 35.782,
+    "end": 35.962,
     "text": "will"
   },
   {
-    "start": 35.88,
-    "end": 36.24,
+    "start": 35.962,
+    "end": 36.382,
     "text": "disagree"
   },
   {
-    "start": 36.24,
-    "end": 36.68,
+    "start": 36.402,
+    "end": 36.622,
     "text": "with."
   },
   {
-    "start": 37.26,
-    "end": 37.48,
+    "start": 37.362,
+    "end": 37.522,
     "text": "But"
   },
   {
-    "start": 37.48,
-    "end": 37.8,
+    "start": 37.582,
+    "end": 37.882,
     "text": "often,"
   },
   {
-    "start": 37.8,
-    "end": 38.2,
+    "start": 38.082,
+    "end": 38.242,
     "text": "they"
   },
   {
-    "start": 38.2,
-    "end": 38.32,
+    "start": 38.242,
+    "end": 38.362,
     "text": "have"
   },
   {
-    "start": 38.32,
-    "end": 38.48,
+    "start": 38.362,
+    "end": 38.542,
     "text": "not"
   },
   {
-    "start": 38.48,
-    "end": 38.68,
+    "start": 38.582,
+    "end": 38.762,
     "text": "read"
   },
   {
-    "start": 38.68,
-    "end": 38.94,
+    "start": 38.782,
+    "end": 39.022,
     "text": "enough"
   },
   {
-    "start": 38.94,
-    "end": 39.08,
+    "start": 39.042,
+    "end": 39.122,
     "text": "of"
   },
   {
-    "start": 39.08,
-    "end": 39.2,
+    "start": 39.122,
+    "end": 39.222,
     "text": "the"
   },
   {
-    "start": 39.2,
-    "end": 39.56,
+    "start": 39.242,
+    "end": 39.682,
     "text": "homework"
   },
   {
-    "start": 39.56,
-    "end": 39.86,
+    "start": 39.762,
+    "end": 39.882,
     "text": "to"
   },
   {
-    "start": 39.86,
-    "end": 40.02,
+    "start": 39.902,
+    "end": 40.102,
     "text": "make"
   },
   {
-    "start": 40.02,
-    "end": 40.16,
+    "start": 40.102,
+    "end": 40.162,
     "text": "a"
   },
   {
-    "start": 40.16,
-    "end": 40.5,
+    "start": 40.202,
+    "end": 40.682,
     "text": "meaningful"
   },
   {
-    "start": 40.5,
-    "end": 41.36,
+    "start": 40.742,
+    "end": 41.442,
     "text": "contribution,"
   },
   {
-    "start": 41.36,
-    "end": 41.74,
+    "start": 41.662,
+    "end": 41.762,
     "text": "the"
   },
   {
-    "start": 41.74,
-    "end": 42.02,
+    "start": 41.782,
+    "end": 42.142,
     "text": "report"
   },
   {
-    "start": 42.02,
-    "end": 42.76,
+    "start": 42.202,
+    "end": 42.782,
     "text": "continued."
   },
   {
-    "start": 43.94,
-    "end": 44.5,
+    "start": 44.082,
+    "end": 44.522,
     "text": "Rampant"
   },
   {
-    "start": 44.5,
-    "end": 44.78,
+    "start": 44.602,
+    "end": 44.902,
     "text": "grade"
   },
   {
-    "start": 44.78,
-    "end": 45.38,
+    "start": 44.922,
+    "end": 45.482,
     "text": "inflation"
   },
   {
-    "start": 45.38,
-    "end": 46.02,
+    "start": 45.862,
+    "end": 46.162,
     "text": "allows"
   },
   {
-    "start": 46.02,
-    "end": 46.3,
+    "start": 46.162,
+    "end": 46.322,
     "text": "them"
   },
   {
-    "start": 46.3,
-    "end": 46.44,
+    "start": 46.362,
+    "end": 46.482,
     "text": "to"
   },
   {
-    "start": 46.44,
-    "end": 46.82,
+    "start": 46.502,
+    "end": 46.982,
     "text": "succeed"
   },
   {
-    "start": 46.82,
-    "end": 47.4,
+    "start": 47.122,
+    "end": 47.482,
     "text": "anyway."
   },
   {
-    "start": 48.12,
-    "end": 48.48,
+    "start": 48.362,
+    "end": 48.563,
     "text": "That"
   },
   {
-    "start": 48.48,
-    "end": 48.78,
+    "start": 48.623,
+    "end": 48.963,
     "text": "means"
   },
   {
-    "start": 48.78,
-    "end": 49.18,
+    "start": 49.043,
+    "end": 49.283,
     "text": "many"
   },
   {
-    "start": 49.18,
-    "end": 49.72,
+    "start": 49.323,
+    "end": 49.843,
     "text": "students"
   },
   {
-    "start": 49.72,
-    "end": 50.3,
+    "start": 49.923,
+    "end": 50.543,
     "text": "graduate"
   },
   {
-    "start": 50.3,
-    "end": 51.14,
+    "start": 50.923,
+    "end": 51.283,
     "text": "without"
   },
   {
-    "start": 51.14,
-    "end": 51.5,
+    "start": 51.323,
+    "end": 51.583,
     "text": "having"
   },
   {
-    "start": 51.5,
-    "end": 52.08,
+    "start": 51.603,
+    "end": 52.203,
     "text": "benefited"
   },
   {
-    "start": 52.08,
-    "end": 52.44,
+    "start": 52.323,
+    "end": 52.483,
     "text": "from"
   },
   {
-    "start": 52.44,
-    "end": 52.82,
+    "start": 52.563,
+    "end": 52.943,
     "text": "talking"
   },
   {
-    "start": 52.82,
-    "end": 53.12,
+    "start": 52.963,
+    "end": 53.203,
     "text": "very"
   },
   {
-    "start": 53.12,
-    "end": 53.4,
+    "start": 53.243,
+    "end": 53.543,
     "text": "much"
   },
   {
-    "start": 53.4,
-    "end": 53.72,
+    "start": 53.623,
+    "end": 53.763,
     "text": "with"
   },
   {
-    "start": 53.72,
-    "end": 53.88,
+    "start": 53.763,
+    "end": 53.943,
     "text": "their"
   },
   {
-    "start": 53.88,
-    "end": 54.24,
+    "start": 53.943,
+    "end": 54.323,
     "text": "teachers"
   },
   {
-    "start": 54.24,
-    "end": 54.42,
+    "start": 54.343,
+    "end": 54.463,
     "text": "and"
   },
   {
-    "start": 54.42,
-    "end": 54.78,
+    "start": 54.463,
+    "end": 54.883,
     "text": "peers,"
   },
   {
-    "start": 55.44,
-    "end": 55.64,
+    "start": 55.543,
+    "end": 55.663,
     "text": "and"
   },
   {
-    "start": 55.64,
-    "end": 55.78,
+    "start": 55.663,
+    "end": 55.823,
     "text": "they"
   },
   {
-    "start": 55.78,
-    "end": 56.04,
+    "start": 55.863,
+    "end": 56.103,
     "text": "stay"
   },
   {
-    "start": 56.04,
-    "end": 56.42,
+    "start": 56.163,
+    "end": 56.503,
     "text": "stuck"
   },
   {
-    "start": 56.42,
-    "end": 56.7,
+    "start": 56.623,
+    "end": 56.703,
     "text": "in"
   },
   {
-    "start": 56.7,
-    "end": 57.2,
+    "start": 56.863,
+    "end": 57.503,
     "text": "ideological"
   },
   {
-    "start": 57.2,
-    "end": 57.82,
+    "start": 57.543,
+    "end": 58.003,
     "text": "bubbles,"
   },
   {
-    "start": 58.52,
-    "end": 58.82,
+    "start": 58.563,
+    "end": 59.023,
     "text": "unwilling"
   },
   {
-    "start": 58.82,
-    "end": 59.28,
+    "start": 59.203,
+    "end": 59.303,
     "text": "or"
   },
   {
-    "start": 59.28,
-    "end": 59.76,
+    "start": 59.443,
+    "end": 59.883,
     "text": "unable"
   },
   {
-    "start": 59.76,
-    "end": 60.28,
+    "start": 60.183,
+    "end": 60.323,
     "text": "to"
   },
   {
-    "start": 60.28,
-    "end": 60.62,
+    "start": 60.383,
+    "end": 60.803,
     "text": "engage"
   },
   {
-    "start": 60.62,
-    "end": 60.9,
+    "start": 60.803,
+    "end": 60.963,
     "text": "with"
   },
   {
-    "start": 60.9,
-    "end": 61.34,
+    "start": 61.003,
+    "end": 61.503,
     "text": "challenging"
   },
   {
-    "start": 61.34,
-    "end": 62.0,
+    "start": 61.583,
+    "end": 62.103,
     "text": "ideas."
   },
   {
-    "start": 62.72,
-    "end": 63.0,
+    "start": 62.923,
+    "end": 63.043,
     "text": "The"
   },
   {
-    "start": 63.0,
-    "end": 63.3,
+    "start": 63.063,
+    "end": 63.443,
     "text": "report"
   },
   {
-    "start": 63.3,
-    "end": 63.74,
+    "start": 63.563,
+    "end": 63.843,
     "text": "added"
   },
   {
-    "start": 63.74,
-    "end": 64.06,
+    "start": 63.963,
+    "end": 64.123,
     "text": "that,"
   },
   {
-    "start": 64.06,
-    "end": 64.26,
+    "start": 64.143,
+    "end": 64.303,
     "text": "by"
   },
   {
-    "start": 64.26,
-    "end": 64.46,
+    "start": 64.363,
+    "end": 64.543,
     "text": "not"
   },
   {
-    "start": 64.46,
-    "end": 64.86,
+    "start": 64.583,
+    "end": 65.043,
     "text": "attending"
   },
   {
-    "start": 64.86,
-    "end": 65.34,
+    "start": 65.083,
+    "end": 65.483,
     "text": "class,"
   },
   {
-    "start": 65.9,
-    "end": 66.16,
+    "start": 65.823,
+    "end": 66.303,
     "text": "“students"
   },
   {
-    "start": 66.16,
-    "end": 66.4,
+    "start": 66.343,
+    "end": 66.463,
     "text": "are"
   },
   {
-    "start": 66.4,
-    "end": 66.64,
+    "start": 66.463,
+    "end": 66.763,
     "text": "missing"
   },
   {
-    "start": 66.64,
-    "end": 67.34,
+    "start": 66.763,
+    "end": 67.583,
     "text": "opportunities"
   },
   {
-    "start": 67.34,
-    "end": 67.74,
+    "start": 67.643,
+    "end": 67.743,
     "text": "to"
   },
   {
-    "start": 67.74,
-    "end": 67.94,
+    "start": 67.763,
+    "end": 67.984,
     "text": "hear"
   },
   {
-    "start": 67.94,
-    "end": 68.08,
+    "start": 67.984,
+    "end": 68.104,
     "text": "the"
   },
   {
-    "start": 68.08,
-    "end": 68.4,
+    "start": 68.104,
+    "end": 68.684,
     "text": "perspectives"
   },
   {
-    "start": 68.4,
-    "end": 68.78,
+    "start": 68.704,
+    "end": 68.804,
     "text": "of"
   },
   {
-    "start": 68.78,
-    "end": 69.0,
+    "start": 68.844,
+    "end": 69.044,
     "text": "other"
   },
   {
-    "start": 69.0,
-    "end": 69.4,
+    "start": 69.044,
+    "end": 69.544,
     "text": "students"
   },
   {
-    "start": 69.4,
-    "end": 69.68,
+    "start": 69.584,
+    "end": 69.744,
     "text": "with"
   },
   {
-    "start": 69.68,
-    "end": 70.08,
+    "start": 69.764,
+    "end": 70.144,
     "text": "different"
   },
   {
-    "start": 70.08,
-    "end": 70.76,
+    "start": 70.164,
+    "end": 70.824,
     "text": "viewpoints.”"
   },
   {
-    "start": 71.66,
-    "end": 72.0,
+    "start": 71.944,
+    "end": 72.044,
     "text": "In"
   },
   {
-    "start": 72.0,
-    "end": 72.36,
+    "start": 72.104,
+    "end": 72.604,
     "text": "response,"
   },
   {
-    "start": 72.7,
-    "end": 72.98,
+    "start": 72.664,
+    "end": 73.084,
     "text": "Harvard"
   },
   {
-    "start": 72.98,
-    "end": 73.22,
+    "start": 73.144,
+    "end": 73.264,
     "text": "and"
   },
   {
-    "start": 73.22,
-    "end": 73.4,
+    "start": 73.284,
+    "end": 73.444,
     "text": "its"
   },
   {
-    "start": 73.4,
-    "end": 73.88,
+    "start": 73.464,
+    "end": 74.044,
     "text": "professors"
   },
   {
-    "start": 73.88,
-    "end": 74.46,
+    "start": 74.364,
+    "end": 74.524,
     "text": "have"
   },
   {
-    "start": 74.46,
-    "end": 74.64,
+    "start": 74.524,
+    "end": 74.704,
     "text": "been"
   },
   {
-    "start": 74.64,
-    "end": 74.96,
+    "start": 74.744,
+    "end": 75.064,
     "text": "trying"
   },
   {
-    "start": 74.96,
-    "end": 75.16,
+    "start": 75.084,
+    "end": 75.184,
     "text": "to"
   },
   {
-    "start": 75.16,
-    "end": 75.48,
+    "start": 75.224,
+    "end": 75.504,
     "text": "shift"
   },
   {
-    "start": 75.48,
-    "end": 75.64,
+    "start": 75.544,
+    "end": 75.684,
     "text": "the"
   },
   {
-    "start": 75.64,
-    "end": 76.14,
+    "start": 75.724,
+    "end": 76.444,
     "text": "undergraduate"
   },
   {
-    "start": 76.14,
-    "end": 77.02,
+    "start": 76.484,
+    "end": 77.164,
     "text": "experience"
   },
   {
-    "start": 77.02,
-    "end": 77.38,
+    "start": 77.224,
+    "end": 77.404,
     "text": "this"
   },
   {
-    "start": 77.38,
-    "end": 77.68,
+    "start": 77.464,
+    "end": 77.784,
     "text": "fall,"
   },
   {
-    "start": 78.26,
-    "end": 78.38,
+    "start": 78.304,
+    "end": 78.424,
     "text": "to"
   },
   {
-    "start": 78.38,
-    "end": 78.64,
+    "start": 78.444,
+    "end": 78.664,
     "text": "turn"
   },
   {
-    "start": 78.64,
-    "end": 78.8,
+    "start": 78.704,
+    "end": 78.844,
     "text": "its"
   },
   {
-    "start": 78.8,
-    "end": 79.18,
+    "start": 78.844,
+    "end": 79.344,
     "text": "students"
   },
   {
-    "start": 79.18,
-    "end": 79.52,
+    "start": 79.404,
+    "end": 79.604,
     "text": "into"
   },
   {
-    "start": 79.52,
-    "end": 79.76,
+    "start": 79.644,
+    "end": 79.824,
     "text": "more"
   },
   {
-    "start": 79.76,
-    "end": 80.56,
+    "start": 79.924,
+    "end": 80.684,
     "text": "open-minded"
   },
   {
-    "start": 80.56,
-    "end": 80.92,
+    "start": 80.804,
+    "end": 80.924,
     "text": "and"
   },
   {
-    "start": 80.92,
-    "end": 81.38,
+    "start": 81.024,
+    "end": 81.644,
     "text": "academically"
   },
   {
-    "start": 81.38,
-    "end": 82.18,
+    "start": 81.664,
+    "end": 82.244,
     "text": "engaged"
   },
   {
-    "start": 82.18,
-    "end": 82.66,
+    "start": 82.284,
+    "end": 82.704,
     "text": "people."
   },
   {
-    "start": 83.54,
-    "end": 83.84,
+    "start": 83.704,
+    "end": 83.904,
     "text": "Some"
   },
   {
-    "start": 83.84,
-    "end": 84.5,
+    "start": 83.924,
+    "end": 84.604,
     "text": "instructors"
   },
   {
-    "start": 84.5,
-    "end": 84.76,
+    "start": 84.664,
+    "end": 84.804,
     "text": "now"
   },
   {
-    "start": 84.76,
-    "end": 85.08,
+    "start": 84.864,
+    "end": 85.084,
     "text": "take"
   },
   {
-    "start": 85.08,
-    "end": 85.56,
+    "start": 85.124,
+    "end": 85.744,
     "text": "attendance."
   },
   {
-    "start": 86.56,
-    "end": 87.02,
+    "start": 86.704,
+    "end": 87.144,
     "text": "Students"
   },
   {
-    "start": 87.02,
-    "end": 87.22,
+    "start": 87.144,
+    "end": 87.255,
     "text": "are"
   },
   {
-    "start": 87.22,
-    "end": 87.42,
+    "start": 87.255,
+    "end": 87.465,
     "text": "being"
   },
   {
-    "start": 87.42,
-    "end": 87.86,
+    "start": 87.485,
+    "end": 88.045,
     "text": "encouraged"
   },
   {
-    "start": 87.86,
-    "end": 88.2,
+    "start": 88.125,
+    "end": 88.225,
     "text": "to"
   },
   {
-    "start": 88.2,
-    "end": 88.42,
+    "start": 88.245,
+    "end": 88.465,
     "text": "take"
   },
   {
-    "start": 88.42,
-    "end": 88.64,
+    "start": 88.505,
+    "end": 88.745,
     "text": "notes"
   },
   {
-    "start": 88.64,
-    "end": 88.9,
+    "start": 88.785,
+    "end": 88.945,
     "text": "by"
   },
   {
-    "start": 88.9,
-    "end": 89.42,
+    "start": 89.025,
+    "end": 89.365,
     "text": "hand,"
   },
   {
-    "start": 89.68,
-    "end": 89.96,
+    "start": 89.725,
+    "end": 90.005,
     "text": "rather"
   },
   {
-    "start": 89.96,
-    "end": 90.16,
+    "start": 90.005,
+    "end": 90.165,
     "text": "than"
   },
   {
-    "start": 90.16,
-    "end": 90.24,
+    "start": 90.185,
+    "end": 90.265,
     "text": "on"
   },
   {
-    "start": 90.24,
-    "end": 90.4,
+    "start": 90.285,
+    "end": 90.465,
     "text": "their"
   },
   {
-    "start": 90.4,
-    "end": 90.74,
+    "start": 90.485,
+    "end": 90.805,
     "text": "phones"
   },
   {
-    "start": 90.74,
-    "end": 90.9,
+    "start": 90.825,
+    "end": 90.925,
     "text": "or"
   },
   {
-    "start": 90.9,
-    "end": 91.28,
+    "start": 90.965,
+    "end": 91.545,
     "text": "laptops,"
   },
   {
-    "start": 91.9,
-    "end": 92.02,
+    "start": 91.905,
+    "end": 92.025,
     "text": "to"
   },
   {
-    "start": 92.02,
-    "end": 92.36,
+    "start": 92.085,
+    "end": 92.445,
     "text": "avoid"
   },
   {
-    "start": 92.36,
-    "end": 92.9,
+    "start": 92.525,
+    "end": 92.965,
     "text": "digital"
   },
   {
-    "start": 92.9,
-    "end": 93.58,
+    "start": 93.025,
+    "end": 93.825,
     "text": "distractions."
   },
   {
-    "start": 94.3,
-    "end": 94.66,
+    "start": 94.585,
+    "end": 94.685,
     "text": "And"
   },
   {
-    "start": 94.66,
-    "end": 94.8,
+    "start": 94.705,
+    "end": 94.805,
     "text": "to"
   },
   {
-    "start": 94.8,
-    "end": 94.94,
+    "start": 94.825,
+    "end": 95.005,
     "text": "help"
   },
   {
-    "start": 94.94,
-    "end": 95.36,
+    "start": 95.065,
+    "end": 95.485,
     "text": "students"
   },
   {
-    "start": 95.36,
-    "end": 95.72,
+    "start": 95.565,
+    "end": 95.945,
     "text": "overcome"
   },
   {
-    "start": 95.72,
-    "end": 96.22,
+    "start": 95.985,
+    "end": 96.325,
     "text": "fears"
   },
   {
-    "start": 96.22,
-    "end": 96.5,
+    "start": 96.345,
+    "end": 96.585,
     "text": "about"
   },
   {
-    "start": 96.5,
-    "end": 96.9,
+    "start": 96.625,
+    "end": 97.025,
     "text": "speaking"
   },
   {
-    "start": 96.9,
-    "end": 97.28,
+    "start": 97.125,
+    "end": 97.225,
     "text": "up,"
   },
   {
-    "start": 97.72,
-    "end": 98.04,
+    "start": 97.645,
+    "end": 98.145,
     "text": "professors"
   },
   {
-    "start": 98.04,
-    "end": 98.24,
+    "start": 98.165,
+    "end": 98.285,
     "text": "are"
   },
   {
-    "start": 98.24,
-    "end": 98.62,
+    "start": 98.305,
+    "end": 98.765,
     "text": "adopting"
   },
   {
-    "start": 98.62,
-    "end": 98.98,
+    "start": 98.805,
+    "end": 99.145,
     "text": "rules"
   },
   {
-    "start": 98.98,
-    "end": 99.3,
+    "start": 99.185,
+    "end": 99.325,
     "text": "that"
   },
   {
-    "start": 99.3,
-    "end": 99.56,
+    "start": 99.385,
+    "end": 99.605,
     "text": "bar"
   },
   {
-    "start": 99.56,
-    "end": 100.02,
+    "start": 99.685,
+    "end": 100.165,
     "text": "students"
   },
   {
-    "start": 100.02,
-    "end": 100.34,
+    "start": 100.205,
+    "end": 100.365,
     "text": "from"
   },
   {
-    "start": 100.34,
-    "end": 100.72,
+    "start": 100.425,
+    "end": 100.865,
     "text": "sharing"
   },
   {
-    "start": 100.72,
-    "end": 100.98,
+    "start": 100.885,
+    "end": 101.065,
     "text": "what"
   },
   {
-    "start": 100.98,
-    "end": 101.3,
+    "start": 101.085,
+    "end": 101.405,
     "text": "people"
   },
   {
-    "start": 101.3,
-    "end": 101.68,
+    "start": 101.485,
+    "end": 101.745,
     "text": "say"
   },
   {
-    "start": 101.68,
-    "end": 102.38,
+    "start": 101.965,
+    "end": 102.565,
     "text": "inside."
   },
   {
-    "start": 103.62,
-    "end": 104.28,
+    "start": 103.765,
+    "end": 104.405,
     "text": "Classrooms"
   },
   {
-    "start": 104.28,
-    "end": 104.6,
+    "start": 104.545,
+    "end": 104.665,
     "text": "are"
   },
   {
-    "start": 104.6,
-    "end": 104.88,
+    "start": 104.665,
+    "end": 105.015,
     "text": "supposed"
   },
   {
-    "start": 104.88,
-    "end": 105.08,
+    "start": 105.015,
+    "end": 105.085,
     "text": "to"
   },
   {
-    "start": 105.08,
-    "end": 105.18,
+    "start": 105.105,
+    "end": 105.205,
     "text": "be"
   },
   {
-    "start": 105.18,
-    "end": 105.62,
+    "start": 105.225,
+    "end": 105.765,
     "text": "places"
   },
   {
-    "start": 105.62,
-    "end": 106.22,
+    "start": 106.105,
+    "end": 106.275,
     "text": "where"
   },
   {
-    "start": 106.22,
-    "end": 106.36,
+    "start": 106.275,
+    "end": 106.415,
     "text": "there"
   },
   {
-    "start": 106.36,
-    "end": 106.48,
+    "start": 106.415,
+    "end": 106.525,
     "text": "can"
   },
   {
-    "start": 106.48,
-    "end": 106.6,
+    "start": 106.545,
+    "end": 106.636,
     "text": "be"
   },
   {
-    "start": 106.6,
-    "end": 106.6,
+    "start": 106.636,
+    "end": 106.686,
     "text": "a"
   },
   {
-    "start": 106.6,
-    "end": 106.88,
+    "start": 106.706,
+    "end": 106.946,
     "text": "free"
   },
   {
-    "start": 106.88,
-    "end": 107.32,
+    "start": 107.086,
+    "end": 107.566,
     "text": "exchange"
   },
   {
-    "start": 107.32,
-    "end": 107.66,
+    "start": 107.586,
+    "end": 107.666,
     "text": "of"
   },
   {
-    "start": 107.66,
-    "end": 108.06,
+    "start": 107.726,
+    "end": 108.206,
     "text": "ideas"
   },
   {
-    "start": 108.06,
-    "end": 108.68,
+    "start": 108.766,
+    "end": 108.766,
     "text": "."
   },
   {
-    "start": 108.68,
-    "end": 108.88,
+    "start": 108.766,
+    "end": 108.926,
     "text": "Yet"
   },
   {
-    "start": 108.88,
-    "end": 109.02,
+    "start": 108.966,
+    "end": 109.046,
     "text": "in"
   },
   {
-    "start": 109.02,
-    "end": 109.12,
+    "start": 109.046,
+    "end": 109.146,
     "text": "the"
   },
   {
-    "start": 109.12,
-    "end": 109.36,
+    "start": 109.146,
+    "end": 109.446,
     "text": "spring"
   },
   {
-    "start": 109.36,
-    "end": 109.54,
+    "start": 109.486,
+    "end": 109.566,
     "text": "of"
   },
   {
-    "start": 109.54,
-    "end": 110.3,
+    "start": 109.586,
+    "end": 110.486,
     "text": "2024,"
   },
   {
-    "start": 110.3,
-    "end": 110.78,
+    "start": 110.626,
+    "end": 110.826,
     "text": "only"
   },
   {
-    "start": 110.78,
-    "end": 110.92,
+    "start": 110.886,
+    "end": 110.946,
     "text": "a"
   },
   {
-    "start": 110.92,
-    "end": 111.28,
+    "start": 111.006,
+    "end": 111.366,
     "text": "third"
   },
   {
-    "start": 111.28,
-    "end": 111.56,
+    "start": 111.466,
+    "end": 111.566,
     "text": "of"
   },
   {
-    "start": 111.56,
-    "end": 111.82,
+    "start": 111.586,
+    "end": 111.926,
     "text": "Harvard"
   },
   {
-    "start": 111.82,
-    "end": 112.32,
+    "start": 111.966,
+    "end": 112.466,
     "text": "seniors"
   },
   {
-    "start": 112.32,
-    "end": 113.04,
+    "start": 112.906,
+    "end": 113.106,
     "text": "said"
   },
   {
-    "start": 113.04,
-    "end": 113.24,
+    "start": 113.126,
+    "end": 113.266,
     "text": "they"
   },
   {
-    "start": 113.24,
-    "end": 113.48,
+    "start": 113.306,
+    "end": 113.526,
     "text": "felt"
   },
   {
-    "start": 113.48,
-    "end": 113.9,
+    "start": 113.586,
+    "end": 114.126,
     "text": "completely"
   },
   {
-    "start": 113.9,
-    "end": 114.42,
+    "start": 114.166,
+    "end": 114.426,
     "text": "free"
   },
   {
-    "start": 114.42,
-    "end": 114.84,
+    "start": 114.766,
+    "end": 114.866,
     "text": "to"
   },
   {
-    "start": 114.84,
-    "end": 115.22,
+    "start": 114.946,
+    "end": 115.386,
     "text": "“express"
   },
   {
-    "start": 115.22,
-    "end": 115.78,
+    "start": 115.426,
+    "end": 115.866,
     "text": "personal"
   },
   {
-    "start": 115.78,
-    "end": 116.2,
+    "start": 115.926,
+    "end": 116.406,
     "text": "feelings"
   },
   {
-    "start": 116.2,
-    "end": 116.52,
+    "start": 116.466,
+    "end": 116.586,
     "text": "and"
   },
   {
-    "start": 116.52,
-    "end": 116.84,
+    "start": 116.586,
+    "end": 117.006,
     "text": "beliefs"
   },
   {
-    "start": 116.84,
-    "end": 117.36,
+    "start": 117.186,
+    "end": 117.466,
     "text": "about"
   },
   {
-    "start": 117.36,
-    "end": 118.08,
+    "start": 117.486,
+    "end": 118.186,
     "text": "controversial"
   },
   {
-    "start": 118.08,
-    "end": 118.6,
+    "start": 118.246,
+    "end": 118.846,
     "text": "topics.”"
   },
   {
-    "start": 119.24,
-    "end": 119.84,
+    "start": 119.726,
+    "end": 119.866,
     "text": "They"
   },
   {
-    "start": 119.84,
-    "end": 119.96,
+    "start": 119.866,
+    "end": 120.006,
     "text": "were"
   },
   {
-    "start": 119.96,
-    "end": 120.44,
+    "start": 120.006,
+    "end": 120.566,
     "text": "embarrassed"
   },
   {
-    "start": 120.44,
-    "end": 120.78,
+    "start": 120.646,
+    "end": 120.906,
     "text": "about"
   },
   {
-    "start": 120.78,
-    "end": 121.26,
+    "start": 120.926,
+    "end": 121.346,
     "text": "possibly"
   },
   {
-    "start": 121.26,
-    "end": 121.66,
+    "start": 121.366,
+    "end": 121.766,
     "text": "sounding"
   },
   {
-    "start": 121.66,
-    "end": 122.24,
+    "start": 121.866,
+    "end": 122.386,
     "text": "stupid."
   },
   {
-    "start": 122.88,
-    "end": 123.26,
+    "start": 123.146,
+    "end": 123.306,
     "text": "They"
   },
   {
-    "start": 123.26,
-    "end": 123.54,
+    "start": 123.346,
+    "end": 123.566,
     "text": "felt"
   },
   {
-    "start": 123.54,
-    "end": 123.7,
+    "start": 123.586,
+    "end": 123.726,
     "text": "that"
   },
   {
-    "start": 123.7,
-    "end": 123.84,
+    "start": 123.726,
+    "end": 123.866,
     "text": "they"
   },
   {
-    "start": 123.84,
-    "end": 123.96,
+    "start": 123.866,
+    "end": 124.006,
     "text": "had"
   },
   {
-    "start": 123.96,
-    "end": 124.14,
+    "start": 124.046,
+    "end": 124.146,
     "text": "to"
   },
   {
-    "start": 124.14,
-    "end": 124.44,
+    "start": 124.206,
+    "end": 124.546,
     "text": "align"
   },
   {
-    "start": 124.44,
-    "end": 124.72,
+    "start": 124.586,
+    "end": 124.786,
     "text": "their"
   },
   {
-    "start": 124.72,
-    "end": 125.28,
+    "start": 124.786,
+    "end": 125.386,
     "text": "viewpoints"
   },
   {
-    "start": 125.28,
-    "end": 125.58,
+    "start": 125.486,
+    "end": 125.646,
     "text": "with"
   },
   {
-    "start": 125.58,
-    "end": 125.78,
+    "start": 125.646,
+    "end": 125.846,
     "text": "their"
   },
   {
-    "start": 125.78,
-    "end": 126.28,
+    "start": 125.846,
+    "end": 126.447,
     "text": "professor’s"
   },
   {
-    "start": 126.28,
-    "end": 126.64,
+    "start": 126.587,
+    "end": 126.667,
     "text": "in"
   },
   {
-    "start": 126.64,
-    "end": 126.84,
+    "start": 126.707,
+    "end": 126.927,
     "text": "order"
   },
   {
-    "start": 126.84,
-    "end": 127.0,
+    "start": 126.947,
+    "end": 127.047,
     "text": "to"
   },
   {
-    "start": 127.0,
-    "end": 127.14,
+    "start": 127.047,
+    "end": 127.207,
     "text": "get"
   },
   {
-    "start": 127.14,
-    "end": 127.26,
+    "start": 127.227,
+    "end": 127.287,
     "text": "a"
   },
   {
-    "start": 127.26,
-    "end": 127.42,
+    "start": 127.287,
+    "end": 127.467,
     "text": "good"
   },
   {
-    "start": 127.42,
-    "end": 127.74,
+    "start": 127.487,
+    "end": 127.887,
     "text": "grade."
   },
   {
-    "start": 128.4,
-    "end": 128.66,
+    "start": 128.567,
+    "end": 128.687,
     "text": "And"
   },
   {
-    "start": 128.66,
-    "end": 128.8,
+    "start": 128.687,
+    "end": 128.847,
     "text": "they"
   },
   {
-    "start": 128.8,
-    "end": 129.06,
+    "start": 128.867,
+    "end": 129.167,
     "text": "chose"
   },
   {
-    "start": 129.06,
-    "end": 129.28,
+    "start": 129.167,
+    "end": 129.347,
     "text": "their"
   },
   {
-    "start": 129.28,
-    "end": 129.74,
+    "start": 129.347,
+    "end": 129.847,
     "text": "classes"
   },
   {
-    "start": 129.74,
-    "end": 130.4,
+    "start": 130.207,
+    "end": 130.507,
     "text": "based"
   },
   {
-    "start": 130.4,
-    "end": 130.58,
+    "start": 130.527,
+    "end": 130.607,
     "text": "on"
   },
   {
-    "start": 130.58,
-    "end": 130.68,
+    "start": 130.607,
+    "end": 130.727,
     "text": "the"
   },
   {
-    "start": 130.68,
-    "end": 131.14,
+    "start": 130.747,
+    "end": 131.287,
     "text": "likelihood"
   },
   {
-    "start": 131.14,
-    "end": 131.36,
+    "start": 131.307,
+    "end": 131.387,
     "text": "of"
   },
   {
-    "start": 131.36,
-    "end": 131.52,
+    "start": 131.387,
+    "end": 131.707,
     "text": "getting"
   },
   {
-    "start": 131.52,
-    "end": 131.74,
+    "start": 131.707,
+    "end": 131.767,
     "text": "a"
   },
   {
-    "start": 131.74,
-    "end": 131.94,
+    "start": 131.787,
+    "end": 131.967,
     "text": "good"
   },
   {
-    "start": 131.94,
-    "end": 132.3,
+    "start": 132.007,
+    "end": 132.387,
     "text": "grade,"
   },
   {
-    "start": 132.3,
-    "end": 132.96,
+    "start": 132.767,
+    "end": 133.067,
     "text": "rather"
   },
   {
-    "start": 132.96,
-    "end": 133.16,
+    "start": 133.067,
+    "end": 133.207,
     "text": "than"
   },
   {
-    "start": 133.16,
-    "end": 133.38,
+    "start": 133.247,
+    "end": 133.407,
     "text": "out"
   },
   {
-    "start": 133.38,
-    "end": 133.52,
+    "start": 133.447,
+    "end": 133.527,
     "text": "of"
   },
   {
-    "start": 133.52,
-    "end": 134.06,
+    "start": 133.567,
+    "end": 134.247,
     "text": "intellectual"
   },
   {
-    "start": 134.06,
-    "end": 134.96,
+    "start": 134.307,
+    "end": 135.087,
     "text": "curiosity."
   },
   {
-    "start": 135.86,
-    "end": 136.3,
+    "start": 136.187,
+    "end": 136.307,
     "text": "At"
   },
   {
-    "start": 136.3,
-    "end": 136.7,
+    "start": 136.347,
+    "end": 136.827,
     "text": "Harvard,"
   },
   {
-    "start": 137.24,
-    "end": 137.36,
+    "start": 137.227,
+    "end": 137.447,
     "text": "some"
   },
   {
-    "start": 137.36,
-    "end": 137.78,
+    "start": 137.467,
+    "end": 137.907,
     "text": "students"
   },
   {
-    "start": 137.78,
-    "end": 137.98,
+    "start": 137.927,
+    "end": 138.017,
     "text": "are"
   },
   {
-    "start": 137.98,
-    "end": 138.22,
+    "start": 138.017,
+    "end": 138.327,
     "text": "pushing"
   },
   {
-    "start": 138.22,
-    "end": 138.6,
+    "start": 138.347,
+    "end": 138.607,
     "text": "back"
   },
   {
-    "start": 138.6,
-    "end": 138.94,
+    "start": 138.727,
+    "end": 139.027,
     "text": "against"
   },
   {
-    "start": 138.94,
-    "end": 139.12,
+    "start": 139.047,
+    "end": 139.147,
     "text": "the"
   },
   {
-    "start": 139.12,
-    "end": 139.44,
+    "start": 139.167,
+    "end": 139.587,
     "text": "notion"
   },
   {
-    "start": 139.44,
-    "end": 139.8,
+    "start": 139.687,
+    "end": 139.847,
     "text": "that"
   },
   {
-    "start": 139.8,
-    "end": 140.1,
+    "start": 139.847,
+    "end": 140.107,
     "text": "they"
   },
   {
-    "start": 140.1,
-    "end": 140.3,
+    "start": 140.247,
+    "end": 140.337,
     "text": "are"
   },
   {
-    "start": 140.3,
-    "end": 140.4,
+    "start": 140.337,
+    "end": 140.427,
     "text": "the"
   },
   {
-    "start": 140.4,
-    "end": 140.76,
+    "start": 140.447,
+    "end": 140.847,
     "text": "problem."
   },
   {
-    "start": 140.76,
-    "end": 141.62,
+    "start": 141.567,
+    "end": 141.687,
     "text": "The"
   },
   {
-    "start": 141.62,
-    "end": 142.14,
+    "start": 141.707,
+    "end": 142.267,
     "text": "competition"
   },
   {
-    "start": 142.14,
-    "end": 142.42,
+    "start": 142.307,
+    "end": 142.427,
     "text": "for"
   },
   {
-    "start": 142.42,
-    "end": 142.96,
+    "start": 142.467,
+    "end": 143.247,
     "text": "internships"
   },
   {
-    "start": 142.96,
-    "end": 143.54,
+    "start": 143.427,
+    "end": 143.567,
     "text": "and,"
   },
   {
-    "start": 143.54,
-    "end": 144.04,
+    "start": 143.607,
+    "end": 144.207,
     "text": "eventually,"
   },
   {
-    "start": 144.04,
-    "end": 144.64,
+    "start": 144.267,
+    "end": 144.667,
     "text": "jobs"
   },
   {
-    "start": 144.64,
-    "end": 145.1,
+    "start": 145.047,
+    "end": 145.147,
     "text": "in"
   },
   {
-    "start": 145.1,
-    "end": 145.46,
+    "start": 145.207,
+    "end": 145.588,
     "text": "fields"
   },
   {
-    "start": 145.46,
-    "end": 145.76,
+    "start": 145.608,
+    "end": 145.828,
     "text": "like"
   },
   {
-    "start": 145.76,
-    "end": 146.04,
+    "start": 145.908,
+    "end": 146.148,
     "text": "law"
   },
   {
-    "start": 146.04,
-    "end": 146.34,
+    "start": 146.248,
+    "end": 146.388,
     "text": "and"
   },
   {
-    "start": 146.34,
-    "end": 146.82,
+    "start": 146.448,
+    "end": 147.028,
     "text": "finance"
   },
   {
-    "start": 146.82,
-    "end": 147.3,
+    "start": 147.168,
+    "end": 147.388,
     "text": "can"
   },
   {
-    "start": 147.3,
-    "end": 147.54,
+    "start": 147.448,
+    "end": 147.568,
     "text": "be"
   },
   {
-    "start": 147.54,
-    "end": 148.08,
+    "start": 147.648,
+    "end": 148.248,
     "text": "ferocious,"
   },
   {
-    "start": 148.32,
-    "end": 148.44,
+    "start": 148.308,
+    "end": 148.488,
     "text": "they"
   },
   {
-    "start": 148.44,
-    "end": 148.68,
+    "start": 148.508,
+    "end": 148.728,
     "text": "say."
   },
   {
-    "start": 149.22,
-    "end": 149.64,
+    "start": 149.508,
+    "end": 149.628,
     "text": "So"
   },
   {
-    "start": 149.64,
-    "end": 149.76,
+    "start": 149.648,
+    "end": 149.788,
     "text": "they"
   },
   {
-    "start": 149.76,
-    "end": 149.86,
+    "start": 149.788,
+    "end": 149.928,
     "text": "have"
   },
   {
-    "start": 149.86,
-    "end": 150.04,
+    "start": 149.948,
+    "end": 150.068,
     "text": "no"
   },
   {
-    "start": 150.04,
-    "end": 150.42,
+    "start": 150.168,
+    "end": 150.508,
     "text": "choice"
   },
   {
-    "start": 150.42,
-    "end": 150.86,
+    "start": 150.788,
+    "end": 150.938,
     "text": "but"
   },
   {
-    "start": 150.86,
-    "end": 151.02,
+    "start": 150.938,
+    "end": 151.048,
     "text": "to"
   },
   {
-    "start": 151.02,
-    "end": 151.28,
+    "start": 151.088,
+    "end": 151.408,
     "text": "invest"
   },
   {
-    "start": 151.28,
-    "end": 151.92,
+    "start": 151.448,
+    "end": 152.068,
     "text": "significant"
   },
   {
-    "start": 151.92,
-    "end": 152.24,
+    "start": 152.088,
+    "end": 152.428,
     "text": "amounts"
   },
   {
-    "start": 152.24,
-    "end": 152.5,
+    "start": 152.448,
+    "end": 152.528,
     "text": "of"
   },
   {
-    "start": 152.5,
-    "end": 152.78,
+    "start": 152.568,
+    "end": 152.888,
     "text": "time"
   },
   {
-    "start": 152.78,
-    "end": 152.98,
+    "start": 152.908,
+    "end": 153.008,
     "text": "in"
   },
   {
-    "start": 152.98,
-    "end": 153.3,
+    "start": 153.088,
+    "end": 153.488,
     "text": "clubs"
   },
   {
-    "start": 153.3,
-    "end": 153.92,
+    "start": 153.828,
+    "end": 153.958,
     "text": "that"
   },
   {
-    "start": 153.92,
-    "end": 154.06,
+    "start": 153.958,
+    "end": 154.128,
     "text": "will"
   },
   {
-    "start": 154.06,
-    "end": 154.26,
+    "start": 154.128,
+    "end": 154.328,
     "text": "show"
   },
   {
-    "start": 154.26,
-    "end": 154.46,
+    "start": 154.348,
+    "end": 154.488,
     "text": "off"
   },
   {
-    "start": 154.46,
-    "end": 154.58,
+    "start": 154.488,
+    "end": 154.648,
     "text": "their"
   },
   {
-    "start": 154.58,
-    "end": 154.96,
+    "start": 154.668,
+    "end": 155.108,
     "text": "interests"
   },
   {
-    "start": 154.96,
-    "end": 155.22,
+    "start": 155.128,
+    "end": 155.248,
     "text": "and"
   },
   {
-    "start": 155.22,
-    "end": 155.66,
+    "start": 155.288,
+    "end": 155.748,
     "text": "skills,"
   },
   {
-    "start": 155.66,
-    "end": 156.26,
+    "start": 156.188,
+    "end": 156.308,
     "text": "and"
   },
   {
-    "start": 156.26,
-    "end": 156.84,
+    "start": 156.328,
+    "end": 157.128,
     "text": "differentiate"
   },
   {
-    "start": 156.84,
-    "end": 157.3,
+    "start": 157.148,
+    "end": 157.308,
     "text": "them"
   },
   {
-    "start": 157.3,
-    "end": 157.72,
+    "start": 157.628,
+    "end": 157.788,
     "text": "from"
   },
   {
-    "start": 157.72,
-    "end": 157.94,
+    "start": 157.848,
+    "end": 157.988,
     "text": "all"
   },
   {
-    "start": 157.94,
-    "end": 158.06,
+    "start": 157.988,
+    "end": 158.088,
     "text": "the"
   },
   {
-    "start": 158.06,
-    "end": 158.32,
+    "start": 158.148,
+    "end": 158.348,
     "text": "other"
   },
   {
-    "start": 158.32,
-    "end": 158.62,
+    "start": 158.388,
+    "end": 158.748,
     "text": "Harvard"
   },
   {
-    "start": 158.62,
-    "end": 159.1,
+    "start": 158.788,
+    "end": 159.268,
     "text": "students"
   },
   {
-    "start": 159.1,
-    "end": 159.4,
+    "start": 159.288,
+    "end": 159.408,
     "text": "who"
   },
   {
-    "start": 159.4,
-    "end": 159.48,
+    "start": 159.428,
+    "end": 159.538,
     "text": "are"
   },
   {
-    "start": 159.48,
-    "end": 159.8,
+    "start": 159.538,
+    "end": 159.868,
     "text": "getting"
   },
   {
-    "start": 159.8,
-    "end": 160.38,
+    "start": 160.028,
+    "end": 160.268,
     "text": "A’s."
   },
   {
-    "start": 161.46,
-    "end": 161.82,
+    "start": 161.548,
+    "end": 161.948,
     "text": "Harvard"
   },
   {
-    "start": 161.82,
-    "end": 162.1,
+    "start": 161.988,
+    "end": 162.148,
     "text": "may"
   },
   {
-    "start": 162.1,
-    "end": 162.26,
+    "start": 162.168,
+    "end": 162.288,
     "text": "be"
   },
   {
-    "start": 162.26,
-    "end": 162.6,
+    "start": 162.348,
+    "end": 162.688,
     "text": "partly"
   },
   {
-    "start": 162.6,
-    "end": 162.78,
+    "start": 162.708,
+    "end": 162.828,
     "text": "to"
   },
   {
-    "start": 162.78,
-    "end": 163.0,
+    "start": 162.828,
+    "end": 163.108,
     "text": "blame"
   },
   {
-    "start": 163.0,
-    "end": 163.26,
+    "start": 163.148,
+    "end": 163.288,
     "text": "for"
   },
   {
-    "start": 163.26,
-    "end": 163.74,
+    "start": 163.328,
+    "end": 163.928,
     "text": "encouraging"
   },
   {
-    "start": 163.74,
-    "end": 164.28,
+    "start": 163.988,
+    "end": 164.388,
     "text": "student"
   },
   {
-    "start": 164.28,
-    "end": 164.82,
+    "start": 164.468,
+    "end": 165.049,
     "text": "absences,"
   },
   {
-    "start": 165.4,
-    "end": 165.64,
+    "start": 165.549,
+    "end": 165.689,
     "text": "with"
   },
   {
-    "start": 165.64,
-    "end": 165.74,
+    "start": 165.709,
+    "end": 165.769,
     "text": "a"
   },
   {
-    "start": 165.74,
-    "end": 166.16,
+    "start": 165.789,
+    "end": 166.249,
     "text": "policy"
   },
   {
-    "start": 166.16,
-    "end": 166.46,
+    "start": 166.369,
+    "end": 166.529,
     "text": "that"
   },
   {
-    "start": 166.46,
-    "end": 166.7,
+    "start": 166.549,
+    "end": 166.849,
     "text": "allows"
   },
   {
-    "start": 166.7,
-    "end": 167.18,
+    "start": 166.869,
+    "end": 167.329,
     "text": "students"
   },
   {
-    "start": 167.18,
-    "end": 167.44,
+    "start": 167.329,
+    "end": 167.449,
     "text": "to"
   },
   {
-    "start": 167.44,
-    "end": 167.7,
+    "start": 167.469,
+    "end": 167.829,
     "text": "enroll"
   },
   {
-    "start": 167.7,
-    "end": 168.04,
+    "start": 167.969,
+    "end": 168.069,
     "text": "in"
   },
   {
-    "start": 168.04,
-    "end": 168.3,
+    "start": 168.129,
+    "end": 168.329,
     "text": "two"
   },
   {
-    "start": 168.3,
-    "end": 168.76,
+    "start": 168.389,
+    "end": 168.929,
     "text": "classes"
   },
   {
-    "start": 168.76,
-    "end": 169.1,
+    "start": 168.989,
+    "end": 169.149,
     "text": "that"
   },
   {
-    "start": 169.1,
-    "end": 169.28,
+    "start": 169.169,
+    "end": 169.369,
     "text": "meet"
   },
   {
-    "start": 169.28,
-    "end": 169.46,
+    "start": 169.409,
+    "end": 169.489,
     "text": "at"
   },
   {
-    "start": 169.46,
-    "end": 169.56,
+    "start": 169.489,
+    "end": 169.589,
     "text": "the"
   },
   {
-    "start": 169.56,
-    "end": 169.78,
+    "start": 169.609,
+    "end": 169.869,
     "text": "same"
   },
   {
-    "start": 169.78,
-    "end": 170.26,
+    "start": 169.909,
+    "end": 170.269,
     "text": "time."
   },
   {
-    "start": 170.26,
-    "end": 171.4,
+    "start": 171.149,
+    "end": 171.489,
     "text": "Dr."
   },
   {
-    "start": 171.52,
-    "end": 171.92,
+    "start": 171.509,
+    "end": 171.949,
     "text": "Laibson"
   },
   {
-    "start": 171.92,
-    "end": 172.4,
+    "start": 172.269,
+    "end": 172.529,
     "text": "tells"
   },
   {
-    "start": 172.4,
-    "end": 172.62,
+    "start": 172.549,
+    "end": 172.669,
     "text": "his"
   },
   {
-    "start": 172.62,
-    "end": 173.04,
+    "start": 172.689,
+    "end": 173.229,
     "text": "students"
   },
   {
-    "start": 173.04,
-    "end": 173.34,
+    "start": 173.229,
+    "end": 173.389,
     "text": "that"
   },
   {
-    "start": 173.34,
-    "end": 173.54,
+    "start": 173.469,
+    "end": 173.549,
     "text": "in-"
   },
   {
-    "start": 173.54,
-    "end": 173.88,
+    "start": 173.609,
+    "end": 173.989,
     "text": "person"
   },
   {
-    "start": 173.88,
-    "end": 174.32,
+    "start": 174.049,
+    "end": 174.469,
     "text": "learning"
   },
   {
-    "start": 174.32,
-    "end": 174.66,
+    "start": 174.629,
+    "end": 174.749,
     "text": "is"
   },
   {
-    "start": 174.66,
-    "end": 175.04,
+    "start": 174.769,
+    "end": 175.129,
     "text": "better"
   },
   {
-    "start": 175.04,
-    "end": 175.3,
+    "start": 175.189,
+    "end": 175.329,
     "text": "than"
   },
   {
-    "start": 175.3,
-    "end": 175.62,
+    "start": 175.389,
+    "end": 175.709,
     "text": "learning"
   },
   {
-    "start": 175.62,
-    "end": 175.84,
+    "start": 175.729,
+    "end": 175.869,
     "text": "by"
   },
   {
-    "start": 175.84,
-    "end": 176.22,
+    "start": 175.889,
+    "end": 176.309,
     "text": "video."
   },
   {
-    "start": 176.72,
-    "end": 176.88,
+    "start": 176.769,
+    "end": 176.929,
     "text": "But"
   },
   {
-    "start": 176.88,
-    "end": 177.04,
+    "start": 176.949,
+    "end": 177.049,
     "text": "he"
   },
   {
-    "start": 177.04,
-    "end": 177.46,
+    "start": 177.209,
+    "end": 177.509,
     "text": "also"
   },
   {
-    "start": 177.46,
-    "end": 178.06,
+    "start": 177.589,
+    "end": 178.029,
     "text": "defends"
   },
   {
-    "start": 178.06,
-    "end": 178.47,
+    "start": 178.049,
+    "end": 178.149,
     "text": "the"
   },
   {
-    "start": 178.47,
-    "end": 178.88,
+    "start": 178.169,
+    "end": 179.109,
     "text": "double-scheduling"
   },
   {
-    "start": 178.88,
-    "end": 179.5,
+    "start": 179.109,
+    "end": 179.629,
     "text": "practice"
   },
   {
-    "start": 179.5,
-    "end": 180.2,
+    "start": 180.049,
+    "end": 180.329,
     "text": "because"
   },
   {
-    "start": 180.2,
-    "end": 180.5,
+    "start": 180.369,
+    "end": 180.509,
     "text": "so"
   },
   {
-    "start": 180.5,
-    "end": 180.68,
+    "start": 180.549,
+    "end": 180.749,
     "text": "many"
   },
   {
-    "start": 180.68,
-    "end": 181.14,
+    "start": 180.789,
+    "end": 181.269,
     "text": "classes"
   },
   {
-    "start": 181.14,
-    "end": 181.42,
+    "start": 181.309,
+    "end": 181.409,
     "text": "at"
   },
   {
-    "start": 181.42,
-    "end": 181.76,
+    "start": 181.449,
+    "end": 181.909,
     "text": "Harvard"
   },
   {
-    "start": 181.76,
-    "end": 182.22,
+    "start": 182.069,
+    "end": 182.329,
     "text": "meet"
   },
   {
-    "start": 182.22,
-    "end": 182.62,
+    "start": 182.569,
+    "end": 182.669,
     "text": "at"
   },
   {
-    "start": 182.62,
-    "end": 183.08,
+    "start": 182.769,
+    "end": 183.309,
     "text": "overlapping"
   },
   {
-    "start": 183.08,
-    "end": 183.96,
+    "start": 183.389,
+    "end": 183.869,
     "text": "times."
   },
   {
-    "start": 187.1,
-    "end": 187.52,
+    "start": 185.21,
+    "end": 185.65,
     "text": "October"
   },
   {
-    "start": 187.52,
-    "end": 188.54,
+    "start": 185.67,
+    "end": 186.71,
     "text": "2025"
-  },
-  {
-    "start": 188.54,
-    "end": 188.54,
-    "text": "47/140"
   }
 ]

@@ -1,2337 +1,2332 @@
 [
   {
-    "start": 2.26,
-    "end": 2.78,
+    "start": 2.7,
+    "end": 2.82,
     "text": "THE"
   },
   {
-    "start": 2.78,
-    "end": 3.06,
+    "start": 2.84,
+    "end": 3.16,
     "text": "FRENCH"
   },
   {
-    "start": 3.06,
-    "end": 3.62,
+    "start": 3.22,
+    "end": 3.72,
     "text": "SECRET"
   },
   {
-    "start": 3.62,
-    "end": 4.0,
+    "start": 3.9,
+    "end": 4.04,
     "text": "TO"
   },
   {
-    "start": 4.0,
-    "end": 4.44,
+    "start": 4.06,
+    "end": 4.52,
     "text": "HEALTHIER"
   },
   {
-    "start": 4.44,
-    "end": 5.06,
+    "start": 4.58,
+    "end": 5.02,
     "text": "EATING"
   },
   {
-    "start": 6.0,
-    "end": 6.28,
+    "start": 6.12,
+    "end": 6.38,
     "text": "Just"
   },
   {
-    "start": 6.28,
+    "start": 6.46,
     "end": 6.62,
     "text": "off"
   },
   {
-    "start": 6.62,
+    "start": 6.66,
     "end": 6.72,
     "text": "a"
   },
   {
-    "start": 6.72,
-    "end": 7.06,
+    "start": 6.74,
+    "end": 7.16,
     "text": "bustling"
   },
   {
-    "start": 7.06,
-    "end": 7.5,
+    "start": 7.22,
+    "end": 7.58,
     "text": "street"
   },
   {
-    "start": 7.5,
-    "end": 7.78,
+    "start": 7.66,
+    "end": 7.84,
     "text": "near"
   },
   {
-    "start": 7.78,
-    "end": 7.96,
+    "start": 7.86,
+    "end": 8.0,
     "text": "her"
   },
   {
-    "start": 7.96,
-    "end": 8.42,
+    "start": 8.02,
+    "end": 8.54,
     "text": "apartment"
   },
   {
-    "start": 8.42,
-    "end": 8.68,
+    "start": 8.58,
+    "end": 8.681,
     "text": "in"
   },
   {
-    "start": 8.68,
-    "end": 9.06,
+    "start": 8.741,
+    "end": 9.161,
     "text": "Paris,"
   },
   {
-    "start": 9.82,
-    "end": 10.14,
+    "start": 9.761,
+    "end": 10.221,
     "text": "Mathilde"
   },
   {
-    "start": 10.14,
-    "end": 10.66,
+    "start": 10.261,
+    "end": 10.701,
     "text": "Touvier,"
   },
   {
-    "start": 11.0,
-    "end": 11.26,
+    "start": 11.141,
+    "end": 11.281,
     "text": "one"
   },
   {
-    "start": 11.26,
-    "end": 11.32,
+    "start": 11.281,
+    "end": 11.361,
     "text": "of"
   },
   {
-    "start": 11.32,
-    "end": 11.82,
+    "start": 11.381,
+    "end": 11.861,
     "text": "France’s"
   },
   {
-    "start": 11.82,
-    "end": 12.2,
+    "start": 11.901,
+    "end": 12.281,
     "text": "leading"
   },
   {
-    "start": 12.2,
-    "end": 12.62,
+    "start": 12.341,
+    "end": 12.801,
     "text": "nutrition"
   },
   {
-    "start": 12.62,
-    "end": 13.46,
+    "start": 12.861,
+    "end": 13.741,
     "text": "scientists,"
   },
   {
-    "start": 14.3,
-    "end": 14.42,
+    "start": 14.241,
+    "end": 14.561,
     "text": "slips"
   },
   {
-    "start": 14.42,
-    "end": 14.8,
+    "start": 14.601,
+    "end": 14.821,
     "text": "into"
   },
   {
-    "start": 14.8,
-    "end": 15.26,
+    "start": 14.861,
+    "end": 15.341,
     "text": "Picard,"
   },
   {
-    "start": 15.72,
-    "end": 15.78,
+    "start": 15.681,
+    "end": 15.801,
     "text": "the"
   },
   {
-    "start": 15.78,
-    "end": 16.48,
+    "start": 15.821,
+    "end": 16.581,
     "text": "frozen-food"
   },
   {
-    "start": 16.48,
-    "end": 16.94,
+    "start": 16.641,
+    "end": 17.081,
     "text": "grocery"
   },
   {
-    "start": 16.94,
-    "end": 17.34,
+    "start": 17.121,
+    "end": 17.421,
     "text": "chain."
   },
   {
-    "start": 18.02,
-    "end": 18.22,
+    "start": 18.101,
+    "end": 18.241,
     "text": "She"
   },
   {
-    "start": 18.22,
-    "end": 18.66,
+    "start": 18.261,
+    "end": 18.781,
     "text": "beelines"
   },
   {
-    "start": 18.66,
-    "end": 18.9,
+    "start": 18.801,
+    "end": 18.931,
     "text": "for"
   },
   {
-    "start": 18.9,
-    "end": 19.0,
+    "start": 18.931,
+    "end": 19.041,
     "text": "the"
   },
   {
-    "start": 19.0,
-    "end": 19.34,
+    "start": 19.041,
+    "end": 19.281,
     "text": "back,"
   },
   {
-    "start": 19.34,
-    "end": 19.8,
+    "start": 19.661,
+    "end": 19.861,
     "text": "where"
   },
   {
-    "start": 19.8,
-    "end": 20.42,
+    "start": 19.901,
+    "end": 20.381,
     "text": "freezers"
   },
   {
-    "start": 20.42,
-    "end": 20.66,
+    "start": 20.441,
+    "end": 20.681,
     "text": "brim"
   },
   {
-    "start": 20.66,
-    "end": 20.9,
+    "start": 20.741,
+    "end": 20.901,
     "text": "with"
   },
   {
-    "start": 20.9,
-    "end": 21.1,
+    "start": 20.941,
+    "end": 21.261,
     "text": "bags"
   },
   {
-    "start": 21.1,
-    "end": 21.36,
+    "start": 21.281,
+    "end": 21.401,
     "text": "and"
   },
   {
-    "start": 21.36,
-    "end": 21.76,
+    "start": 21.421,
+    "end": 21.921,
     "text": "boxes"
   },
   {
-    "start": 21.76,
-    "end": 22.36,
+    "start": 22.301,
+    "end": 22.381,
     "text": "of"
   },
   {
-    "start": 22.36,
-    "end": 23.14,
+    "start": 22.481,
+    "end": 23.121,
     "text": "prechopped"
   },
   {
-    "start": 23.14,
-    "end": 23.32,
+    "start": 23.161,
+    "end": 23.361,
     "text": "raw"
   },
   {
-    "start": 23.32,
-    "end": 23.78,
+    "start": 23.441,
+    "end": 24.161,
     "text": "vegetables."
   },
   {
-    "start": 24.8,
-    "end": 25.18,
+    "start": 25.041,
+    "end": 25.201,
     "text": "She"
   },
   {
-    "start": 25.18,
-    "end": 25.36,
+    "start": 25.221,
+    "end": 25.541,
     "text": "plucks"
   },
   {
-    "start": 25.36,
-    "end": 25.78,
+    "start": 25.621,
+    "end": 25.782,
     "text": "out"
   },
   {
-    "start": 25.78,
-    "end": 25.88,
+    "start": 25.842,
+    "end": 25.902,
     "text": "a"
   },
   {
-    "start": 25.88,
-    "end": 26.04,
+    "start": 25.902,
+    "end": 26.082,
     "text": "bag"
   },
   {
-    "start": 26.04,
-    "end": 26.18,
+    "start": 26.102,
+    "end": 26.182,
     "text": "of"
   },
   {
-    "start": 26.18,
-    "end": 26.44,
+    "start": 26.222,
+    "end": 26.662,
     "text": "onions."
   },
   {
-    "start": 27.0,
-    "end": 27.28,
+    "start": 27.242,
+    "end": 27.322,
     "text": "“If"
   },
   {
-    "start": 27.28,
-    "end": 27.46,
+    "start": 27.322,
+    "end": 27.462,
     "text": "you"
   },
   {
-    "start": 27.46,
-    "end": 27.64,
+    "start": 27.482,
+    "end": 27.682,
     "text": "cut"
   },
   {
-    "start": 27.64,
-    "end": 27.84,
+    "start": 27.722,
+    "end": 27.882,
     "text": "all"
   },
   {
-    "start": 27.84,
-    "end": 28.04,
+    "start": 27.882,
+    "end": 28.122,
     "text": "these"
   },
   {
-    "start": 28.04,
-    "end": 28.3,
+    "start": 28.182,
+    "end": 28.342,
     "text": "by"
   },
   {
-    "start": 28.3,
-    "end": 28.72,
+    "start": 28.382,
+    "end": 28.822,
     "text": "yourself,”"
   },
   {
-    "start": 28.94,
-    "end": 29.06,
+    "start": 28.942,
+    "end": 29.082,
     "text": "she"
   },
   {
-    "start": 29.06,
-    "end": 29.28,
+    "start": 29.102,
+    "end": 29.442,
     "text": "says,"
   },
   {
-    "start": 29.78,
-    "end": 29.86,
+    "start": 29.762,
+    "end": 29.882,
     "text": "“you"
   },
   {
-    "start": 29.86,
-    "end": 30.02,
+    "start": 29.882,
+    "end": 30.062,
     "text": "would"
   },
   {
-    "start": 30.02,
-    "end": 30.32,
+    "start": 30.082,
+    "end": 30.402,
     "text": "cry."
   },
   {
-    "start": 30.64,
-    "end": 30.72,
+    "start": 30.642,
+    "end": 30.742,
     "text": "And"
   },
   {
-    "start": 30.72,
-    "end": 30.82,
+    "start": 30.762,
+    "end": 30.842,
     "text": "it"
   },
   {
-    "start": 30.82,
-    "end": 30.98,
+    "start": 30.842,
+    "end": 31.062,
     "text": "takes"
   },
   {
-    "start": 30.98,
-    "end": 31.1,
+    "start": 31.082,
+    "end": 31.142,
     "text": "a"
   },
   {
-    "start": 31.1,
-    "end": 31.24,
+    "start": 31.142,
+    "end": 31.322,
     "text": "lot"
   },
   {
-    "start": 31.24,
-    "end": 31.38,
+    "start": 31.322,
+    "end": 31.402,
     "text": "of"
   },
   {
-    "start": 31.38,
-    "end": 31.72,
+    "start": 31.442,
+    "end": 31.762,
     "text": "time.”"
   },
   {
-    "start": 32.58,
-    "end": 32.78,
+    "start": 32.722,
+    "end": 32.802,
     "text": "At"
   },
   {
-    "start": 32.78,
-    "end": 33.06,
+    "start": 32.842,
+    "end": 33.102,
     "text": "home,"
   },
   {
-    "start": 33.06,
-    "end": 33.28,
+    "start": 33.182,
+    "end": 33.322,
     "text": "she"
   },
   {
-    "start": 33.28,
-    "end": 33.78,
+    "start": 33.402,
+    "end": 33.922,
     "text": "regularly"
   },
   {
-    "start": 33.78,
-    "end": 34.08,
+    "start": 33.942,
+    "end": 34.222,
     "text": "melts"
   },
   {
-    "start": 34.08,
-    "end": 34.78,
+    "start": 34.242,
+    "end": 34.742,
     "text": "Picard’s"
   },
   {
-    "start": 34.78,
-    "end": 35.0,
+    "start": 34.822,
+    "end": 35.222,
     "text": "onions,"
   },
   {
-    "start": 35.64,
-    "end": 35.76,
+    "start": 35.642,
+    "end": 35.882,
     "text": "along"
   },
   {
-    "start": 35.76,
-    "end": 36.0,
+    "start": 35.882,
+    "end": 36.022,
     "text": "with"
   },
   {
-    "start": 36.0,
-    "end": 36.16,
+    "start": 36.042,
+    "end": 36.182,
     "text": "its"
   },
   {
-    "start": 36.16,
-    "end": 36.48,
+    "start": 36.202,
+    "end": 36.582,
     "text": "frozen"
   },
   {
-    "start": 36.48,
-    "end": 36.88,
+    "start": 36.622,
+    "end": 36.982,
     "text": "garlic"
   },
   {
-    "start": 36.88,
-    "end": 37.12,
+    "start": 37.002,
+    "end": 37.122,
     "text": "and"
   },
   {
-    "start": 37.12,
-    "end": 37.42,
+    "start": 37.142,
+    "end": 37.462,
     "text": "diced"
   },
   {
-    "start": 37.42,
-    "end": 37.94,
+    "start": 37.502,
+    "end": 38.042,
     "text": "parsley,"
   },
   {
-    "start": 37.94,
-    "end": 38.46,
+    "start": 38.382,
+    "end": 38.462,
     "text": "in"
   },
   {
-    "start": 38.46,
-    "end": 38.66,
+    "start": 38.542,
+    "end": 38.802,
     "text": "olive"
   },
   {
-    "start": 38.66,
-    "end": 39.06,
+    "start": 38.882,
+    "end": 39.042,
     "text": "oil"
   },
   {
-    "start": 39.06,
-    "end": 39.42,
+    "start": 39.302,
+    "end": 39.442,
     "text": "for"
   },
   {
-    "start": 39.42,
-    "end": 39.52,
+    "start": 39.482,
+    "end": 39.542,
     "text": "a"
   },
   {
-    "start": 39.52,
-    "end": 39.84,
+    "start": 39.562,
+    "end": 39.842,
     "text": "fast"
   },
   {
-    "start": 39.84,
-    "end": 40.06,
+    "start": 39.882,
+    "end": 40.362,
     "text": "tomato"
   },
   {
-    "start": 40.06,
-    "end": 40.72,
+    "start": 40.462,
+    "end": 40.882,
     "text": "sauce"
   },
   {
-    "start": 40.72,
-    "end": 41.44,
+    "start": 41.342,
+    "end": 41.462,
     "text": "to"
   },
   {
-    "start": 41.44,
-    "end": 41.74,
+    "start": 41.482,
+    "end": 41.802,
     "text": "serve"
   },
   {
-    "start": 41.74,
-    "end": 41.98,
+    "start": 41.822,
+    "end": 41.982,
     "text": "with"
   },
   {
-    "start": 41.98,
-    "end": 42.16,
+    "start": 42.002,
+    "end": 42.222,
     "text": "whole"
   },
   {
-    "start": 42.16,
-    "end": 42.36,
+    "start": 42.222,
+    "end": 42.422,
     "text": "wheat"
   },
   {
-    "start": 42.36,
-    "end": 42.82,
+    "start": 42.462,
+    "end": 42.882,
     "text": "pasta"
   },
   {
-    "start": 42.82,
-    "end": 43.16,
+    "start": 43.083,
+    "end": 43.183,
     "text": "or"
   },
   {
-    "start": 43.16,
-    "end": 43.5,
+    "start": 43.243,
+    "end": 43.663,
     "text": "homemade"
   },
   {
-    "start": 43.5,
-    "end": 44.06,
+    "start": 43.683,
+    "end": 44.163,
     "text": "pizza"
   },
   {
-    "start": 45.02,
-    "end": 45.17,
+    "start": 45.123,
+    "end": 45.123,
     "text": "[…]."
   },
   {
-    "start": 45.17,
-    "end": 45.32,
+    "start": 45.123,
+    "end": 45.363,
     "text": "Ms."
   },
   {
-    "start": 45.32,
-    "end": 45.8,
+    "start": 45.383,
+    "end": 45.823,
     "text": "Touvier,"
   },
   {
-    "start": 46.08,
-    "end": 46.22,
+    "start": 46.163,
+    "end": 46.223,
     "text": "a"
   },
   {
-    "start": 46.22,
-    "end": 46.52,
+    "start": 46.263,
+    "end": 46.623,
     "text": "working"
   },
   {
-    "start": 46.52,
-    "end": 46.8,
+    "start": 46.643,
+    "end": 46.903,
     "text": "mother"
   },
   {
-    "start": 46.8,
-    "end": 47.0,
+    "start": 46.943,
+    "end": 47.023,
     "text": "of"
   },
   {
-    "start": 47.0,
-    "end": 47.24,
+    "start": 47.063,
+    "end": 47.283,
     "text": "two,"
   },
   {
-    "start": 47.74,
-    "end": 47.9,
+    "start": 47.723,
+    "end": 48.003,
     "text": "says"
   },
   {
-    "start": 47.9,
-    "end": 48.18,
+    "start": 48.043,
+    "end": 48.183,
     "text": "it’s"
   },
   {
-    "start": 48.18,
-    "end": 48.28,
+    "start": 48.203,
+    "end": 48.363,
     "text": "all"
   },
   {
-    "start": 48.28,
-    "end": 48.62,
+    "start": 48.383,
+    "end": 48.703,
     "text": "about"
   },
   {
-    "start": 48.62,
-    "end": 49.0,
+    "start": 48.903,
+    "end": 49.023,
     "text": "“the"
   },
   {
-    "start": 49.0,
-    "end": 49.18,
+    "start": 49.023,
+    "end": 49.283,
     "text": "gain"
   },
   {
-    "start": 49.18,
-    "end": 49.36,
+    "start": 49.303,
+    "end": 49.383,
     "text": "of"
   },
   {
-    "start": 49.36,
-    "end": 49.82,
+    "start": 49.463,
+    "end": 49.843,
     "text": "time.”"
   },
   {
-    "start": 50.94,
-    "end": 51.66,
+    "start": 51.403,
+    "end": 51.823,
     "text": "Before"
   },
   {
-    "start": 51.66,
-    "end": 51.96,
+    "start": 51.823,
+    "end": 52.003,
     "text": "there"
   },
   {
-    "start": 51.96,
-    "end": 52.08,
+    "start": 52.003,
+    "end": 52.143,
     "text": "were"
   },
   {
-    "start": 52.08,
-    "end": 52.5,
+    "start": 52.143,
+    "end": 52.543,
     "text": "MAHA"
   },
   {
-    "start": 52.5,
-    "end": 52.96,
+    "start": 52.643,
+    "end": 53.003,
     "text": "moms"
   },
   {
-    "start": 52.96,
-    "end": 53.12,
+    "start": 53.043,
+    "end": 53.163,
     "text": "and"
   },
   {
-    "start": 53.12,
-    "end": 53.44,
+    "start": 53.183,
+    "end": 53.463,
     "text": "trad"
   },
   {
-    "start": 53.44,
-    "end": 53.88,
+    "start": 53.523,
+    "end": 53.963,
     "text": "wives"
   },
   {
-    "start": 54.28,
-    "end": 54.56,
+    "start": 54.243,
+    "end": 54.663,
     "text": "boasting"
   },
   {
-    "start": 54.56,
-    "end": 54.96,
+    "start": 54.703,
+    "end": 55.143,
     "text": "homemade"
   },
   {
-    "start": 54.96,
-    "end": 55.32,
+    "start": 55.163,
+    "end": 55.383,
     "text": "bread"
   },
   {
-    "start": 55.32,
-    "end": 55.52,
+    "start": 55.423,
+    "end": 55.523,
     "text": "and"
   },
   {
-    "start": 55.52,
-    "end": 55.84,
+    "start": 55.543,
+    "end": 55.883,
     "text": "feta"
   },
   {
-    "start": 55.84,
-    "end": 56.08,
+    "start": 56.023,
+    "end": 56.103,
     "text": "on"
   },
   {
-    "start": 56.08,
-    "end": 56.44,
+    "start": 56.163,
+    "end": 56.523,
     "text": "social"
   },
   {
-    "start": 56.44,
-    "end": 56.92,
+    "start": 56.583,
+    "end": 56.963,
     "text": "media,"
   },
   {
-    "start": 57.6,
-    "end": 57.8,
+    "start": 57.683,
+    "end": 57.843,
     "text": "there"
   },
   {
-    "start": 57.8,
-    "end": 57.94,
+    "start": 57.843,
+    "end": 57.983,
     "text": "was"
   },
   {
-    "start": 57.94,
-    "end": 58.06,
+    "start": 58.003,
+    "end": 58.063,
     "text": "a"
   },
   {
-    "start": 58.06,
-    "end": 58.58,
+    "start": 58.103,
+    "end": 58.683,
     "text": "societal"
   },
   {
-    "start": 58.58,
-    "end": 58.96,
+    "start": 58.763,
+    "end": 59.123,
     "text": "push"
   },
   {
-    "start": 58.96,
-    "end": 59.52,
+    "start": 59.423,
+    "end": 59.543,
     "text": "to"
   },
   {
-    "start": 59.52,
-    "end": 59.66,
+    "start": 59.543,
+    "end": 59.723,
     "text": "get"
   },
   {
-    "start": 59.66,
-    "end": 60.12,
+    "start": 59.783,
+    "end": 60.364,
     "text": "Americans"
   },
   {
-    "start": 60.12,
-    "end": 60.5,
+    "start": 60.404,
+    "end": 60.584,
     "text": "back"
   },
   {
-    "start": 60.5,
-    "end": 60.78,
+    "start": 60.624,
+    "end": 60.804,
     "text": "into"
   },
   {
-    "start": 60.78,
-    "end": 60.94,
+    "start": 60.824,
+    "end": 60.944,
     "text": "the"
   },
   {
-    "start": 60.94,
-    "end": 61.28,
+    "start": 60.944,
+    "end": 61.404,
     "text": "kitchen."
   },
   {
-    "start": 62.12,
-    "end": 62.5,
+    "start": 62.264,
+    "end": 62.664,
     "text": "Cooking"
   },
   {
-    "start": 62.5,
-    "end": 62.84,
+    "start": 62.684,
+    "end": 62.844,
     "text": "was"
   },
   {
-    "start": 62.84,
-    "end": 63.16,
+    "start": 62.884,
+    "end": 63.264,
     "text": "framed"
   },
   {
-    "start": 63.16,
-    "end": 63.44,
+    "start": 63.384,
+    "end": 63.484,
     "text": "as"
   },
   {
-    "start": 63.44,
-    "end": 63.92,
+    "start": 63.524,
+    "end": 64.104,
     "text": "resistance"
   },
   {
-    "start": 63.92,
-    "end": 64.24,
+    "start": 64.144,
+    "end": 64.264,
     "text": "to"
   },
   {
-    "start": 64.24,
-    "end": 64.76,
+    "start": 64.284,
+    "end": 65.104,
     "text": "corporations"
   },
   {
-    "start": 64.76,
-    "end": 65.46,
+    "start": 65.164,
+    "end": 65.544,
     "text": "peddling"
   },
   {
-    "start": 65.46,
-    "end": 65.95,
+    "start": 65.704,
+    "end": 66.484,
     "text": "ultraprocessed"
   },
   {
-    "start": 65.95,
-    "end": 66.43,
+    "start": 66.524,
+    "end": 66.884,
     "text": "food."
   },
   {
-    "start": 66.43,
-    "end": 66.92,
+    "start": 67.804,
+    "end": 67.804,
     "text": "[…]."
   },
   {
-    "start": 67.7,
-    "end": 67.94,
+    "start": 67.804,
+    "end": 67.964,
     "text": "By"
   },
   {
-    "start": 67.94,
-    "end": 68.3,
+    "start": 68.004,
+    "end": 68.404,
     "text": "buying"
   },
   {
-    "start": 68.3,
-    "end": 68.54,
+    "start": 68.484,
+    "end": 68.604,
     "text": "and"
   },
   {
-    "start": 68.54,
-    "end": 69.08,
+    "start": 68.604,
+    "end": 69.224,
     "text": "preparing"
   },
   {
-    "start": 69.08,
-    "end": 69.82,
+    "start": 69.344,
+    "end": 69.964,
     "text": "farm-fresh"
   },
   {
-    "start": 69.82,
-    "end": 70.42,
+    "start": 70.004,
+    "end": 70.344,
     "text": "food,"
   },
   {
-    "start": 70.94,
-    "end": 71.32,
+    "start": 70.924,
+    "end": 71.564,
     "text": "Americans"
   },
   {
-    "start": 71.32,
-    "end": 71.92,
+    "start": 71.784,
+    "end": 71.984,
     "text": "could"
   },
   {
-    "start": 71.92,
-    "end": 72.34,
+    "start": 72.004,
+    "end": 72.484,
     "text": "reclaim"
   },
   {
-    "start": 72.34,
-    "end": 72.64,
+    "start": 72.524,
+    "end": 72.724,
     "text": "their"
   },
   {
-    "start": 72.64,
-    "end": 73.06,
+    "start": 72.724,
+    "end": 73.044,
     "text": "health"
   },
   {
-    "start": 73.06,
-    "end": 73.38,
+    "start": 73.324,
+    "end": 73.444,
     "text": "and"
   },
   {
-    "start": 73.38,
-    "end": 73.68,
+    "start": 73.464,
+    "end": 73.804,
     "text": "repair"
   },
   {
-    "start": 73.68,
-    "end": 73.9,
+    "start": 73.844,
+    "end": 73.944,
     "text": "the"
   },
   {
-    "start": 73.9,
-    "end": 74.14,
+    "start": 73.964,
+    "end": 74.204,
     "text": "food"
   },
   {
-    "start": 74.14,
-    "end": 74.62,
+    "start": 74.264,
+    "end": 74.684,
     "text": "system."
   },
   {
-    "start": 75.34,
-    "end": 75.72,
+    "start": 75.444,
+    "end": 75.804,
     "text": "Today,"
   },
   {
-    "start": 76.3,
-    "end": 76.46,
+    "start": 76.304,
+    "end": 76.544,
     "text": "Make"
   },
   {
-    "start": 76.46,
-    "end": 76.86,
+    "start": 76.564,
+    "end": 76.984,
     "text": "America"
   },
   {
-    "start": 76.86,
-    "end": 77.26,
+    "start": 77.024,
+    "end": 77.365,
     "text": "Healthy"
   },
   {
-    "start": 77.26,
-    "end": 77.62,
+    "start": 77.405,
+    "end": 77.685,
     "text": "Again"
   },
   {
-    "start": 77.62,
-    "end": 78.1,
+    "start": 77.765,
+    "end": 78.265,
     "text": "leaders"
   },
   {
-    "start": 78.1,
-    "end": 78.82,
+    "start": 78.665,
+    "end": 78.965,
     "text": "have,"
   },
   {
-    "start": 78.82,
-    "end": 79.08,
+    "start": 79.025,
+    "end": 79.105,
     "text": "at"
   },
   {
-    "start": 79.08,
-    "end": 79.24,
+    "start": 79.145,
+    "end": 79.365,
     "text": "least"
   },
   {
-    "start": 79.24,
-    "end": 79.52,
+    "start": 79.425,
+    "end": 79.505,
     "text": "in"
   },
   {
-    "start": 79.52,
-    "end": 79.92,
+    "start": 79.545,
+    "end": 80.025,
     "text": "rhetoric,"
   },
   {
-    "start": 79.92,
-    "end": 80.6,
+    "start": 80.465,
+    "end": 80.745,
     "text": "picked"
   },
   {
-    "start": 80.6,
-    "end": 80.9,
+    "start": 80.845,
+    "end": 80.945,
     "text": "up"
   },
   {
-    "start": 80.9,
-    "end": 81.18,
+    "start": 81.025,
+    "end": 81.225,
     "text": "where"
   },
   {
-    "start": 81.18,
-    "end": 81.36,
+    "start": 81.245,
+    "end": 81.425,
     "text": "that"
   },
   {
-    "start": 81.36,
-    "end": 81.74,
+    "start": 81.465,
+    "end": 81.885,
     "text": "movement"
   },
   {
-    "start": 81.74,
-    "end": 82.04,
+    "start": 81.925,
+    "end": 82.165,
     "text": "left"
   },
   {
-    "start": 82.04,
-    "end": 82.54,
+    "start": 82.305,
+    "end": 82.465,
     "text": "off,"
   },
   {
-    "start": 82.96,
-    "end": 83.36,
+    "start": 82.925,
+    "end": 83.345,
     "text": "railing"
   },
   {
-    "start": 83.36,
-    "end": 83.74,
+    "start": 83.525,
+    "end": 83.845,
     "text": "against"
   },
   {
-    "start": 83.74,
-    "end": 84.54,
+    "start": 83.965,
+    "end": 84.705,
     "text": "ultraprocessed"
   },
   {
-    "start": 84.54,
-    "end": 85.0,
+    "start": 84.705,
+    "end": 85.185,
     "text": "foods"
   },
   {
-    "start": 85.0,
-    "end": 85.68,
+    "start": 85.605,
+    "end": 85.725,
     "text": "and"
   },
   {
-    "start": 85.68,
-    "end": 86.34,
+    "start": 85.745,
+    "end": 86.265,
     "text": "touting"
   },
   {
-    "start": 86.34,
-    "end": 86.84,
+    "start": 86.465,
+    "end": 86.845,
     "text": "“MAHA"
   },
   {
-    "start": 86.84,
-    "end": 87.34,
+    "start": 86.985,
+    "end": 87.485,
     "text": "boxes”"
   },
   {
-    "start": 87.34,
-    "end": 87.94,
+    "start": 87.885,
+    "end": 87.965,
     "text": "of"
   },
   {
-    "start": 87.94,
-    "end": 88.2,
+    "start": 88.045,
+    "end": 88.305,
     "text": "fresh"
   },
   {
-    "start": 88.2,
-    "end": 88.74,
+    "start": 88.365,
+    "end": 88.905,
     "text": "produce"
   },
   {
-    "start": 88.74,
-    "end": 89.04,
+    "start": 88.945,
+    "end": 89.045,
     "text": "to"
   },
   {
-    "start": 89.04,
-    "end": 89.14,
+    "start": 89.065,
+    "end": 89.165,
     "text": "be"
   },
   {
-    "start": 89.14,
-    "end": 89.42,
+    "start": 89.185,
+    "end": 89.505,
     "text": "shipped"
   },
   {
-    "start": 89.42,
-    "end": 90.12,
+    "start": 89.545,
+    "end": 90.325,
     "text": "nationwide."
   },
   {
-    "start": 90.98,
-    "end": 91.74,
+    "start": 91.645,
+    "end": 91.825,
     "text": "All"
   },
   {
-    "start": 91.74,
-    "end": 91.9,
+    "start": 91.825,
+    "end": 91.905,
     "text": "of"
   },
   {
-    "start": 91.9,
-    "end": 92.12,
+    "start": 91.925,
+    "end": 92.165,
     "text": "this"
   },
   {
-    "start": 92.12,
-    "end": 92.8,
+    "start": 92.325,
+    "end": 92.785,
     "text": "overlooks"
   },
   {
-    "start": 92.8,
-    "end": 92.88,
+    "start": 92.825,
+    "end": 92.885,
     "text": "a"
   },
   {
-    "start": 92.88,
-    "end": 93.04,
+    "start": 92.885,
+    "end": 93.085,
     "text": "key"
   },
   {
-    "start": 93.04,
-    "end": 93.58,
+    "start": 93.145,
+    "end": 93.585,
     "text": "fact:"
   },
   {
-    "start": 94.26,
-    "end": 94.4,
+    "start": 94.305,
+    "end": 94.446,
     "text": "The"
   },
   {
-    "start": 94.4,
-    "end": 94.74,
+    "start": 94.446,
+    "end": 94.826,
     "text": "burden"
   },
   {
-    "start": 94.74,
-    "end": 94.96,
+    "start": 94.866,
+    "end": 94.946,
     "text": "of"
   },
   {
-    "start": 94.96,
-    "end": 95.22,
+    "start": 95.026,
+    "end": 95.286,
     "text": "food"
   },
   {
-    "start": 95.22,
-    "end": 95.78,
+    "start": 95.366,
+    "end": 95.946,
     "text": "procurement"
   },
   {
-    "start": 95.78,
-    "end": 96.12,
+    "start": 96.006,
+    "end": 96.126,
     "text": "and"
   },
   {
-    "start": 96.12,
-    "end": 96.46,
+    "start": 96.166,
+    "end": 96.586,
     "text": "cooking"
   },
   {
-    "start": 96.46,
-    "end": 97.08,
+    "start": 97.046,
+    "end": 97.146,
     "text": "is"
   },
   {
-    "start": 97.08,
-    "end": 97.4,
+    "start": 97.166,
+    "end": 97.446,
     "text": "still"
   },
   {
-    "start": 97.4,
-    "end": 98.14,
+    "start": 97.506,
+    "end": 97.986,
     "text": "shouldered"
   },
   {
-    "start": 98.14,
-    "end": 98.54,
+    "start": 98.206,
+    "end": 98.966,
     "text": "overwhelmingly"
   },
   {
-    "start": 98.54,
-    "end": 99.28,
+    "start": 99.166,
+    "end": 99.326,
     "text": "by"
   },
   {
-    "start": 99.28,
-    "end": 99.62,
+    "start": 99.406,
+    "end": 99.726,
     "text": "women,"
   },
   {
-    "start": 100.2,
-    "end": 100.5,
+    "start": 100.266,
+    "end": 100.526,
     "text": "most"
   },
   {
-    "start": 100.5,
-    "end": 100.64,
+    "start": 100.586,
+    "end": 100.666,
     "text": "of"
   },
   {
-    "start": 100.64,
-    "end": 100.9,
+    "start": 100.686,
+    "end": 100.906,
     "text": "whom"
   },
   {
-    "start": 100.9,
-    "end": 101.38,
+    "start": 101.246,
+    "end": 101.426,
     "text": "now"
   },
   {
-    "start": 101.38,
-    "end": 101.78,
+    "start": 101.546,
+    "end": 101.846,
     "text": "also"
   },
   {
-    "start": 101.78,
-    "end": 102.14,
+    "start": 101.946,
+    "end": 102.206,
     "text": "work"
   },
   {
-    "start": 102.14,
-    "end": 102.7,
+    "start": 102.366,
+    "end": 102.826,
     "text": "outside"
   },
   {
-    "start": 102.7,
-    "end": 102.96,
+    "start": 102.866,
+    "end": 102.966,
     "text": "the"
   },
   {
-    "start": 102.96,
-    "end": 103.26,
+    "start": 102.986,
+    "end": 103.246,
     "text": "home."
   },
   {
-    "start": 104.1,
-    "end": 104.38,
+    "start": 104.126,
+    "end": 104.486,
     "text": "Asking"
   },
   {
-    "start": 104.38,
-    "end": 104.78,
+    "start": 104.526,
+    "end": 104.886,
     "text": "people"
   },
   {
-    "start": 104.78,
-    "end": 105.0,
+    "start": 104.926,
+    "end": 105.046,
     "text": "to"
   },
   {
-    "start": 105.0,
-    "end": 105.2,
+    "start": 105.046,
+    "end": 105.266,
     "text": "cook"
   },
   {
-    "start": 105.2,
-    "end": 105.54,
+    "start": 105.346,
+    "end": 105.606,
     "text": "more"
   },
   {
-    "start": 105.54,
-    "end": 106.06,
+    "start": 105.986,
+    "end": 106.086,
     "text": "is"
   },
   {
-    "start": 106.06,
-    "end": 106.44,
+    "start": 106.186,
+    "end": 106.526,
     "text": "usually"
   },
   {
-    "start": 106.44,
-    "end": 106.92,
+    "start": 106.726,
+    "end": 107.086,
     "text": "asking"
   },
   {
-    "start": 106.92,
-    "end": 107.32,
+    "start": 107.126,
+    "end": 107.446,
     "text": "women"
   },
   {
-    "start": 107.32,
-    "end": 107.72,
+    "start": 107.646,
+    "end": 107.786,
     "text": "to"
   },
   {
-    "start": 107.72,
-    "end": 107.98,
+    "start": 107.786,
+    "end": 108.006,
     "text": "cook"
   },
   {
-    "start": 107.98,
-    "end": 108.32,
+    "start": 108.086,
+    "end": 108.326,
     "text": "more."
   },
   {
-    "start": 109.04,
-    "end": 109.38,
+    "start": 109.226,
+    "end": 109.446,
     "text": "Even"
   },
   {
-    "start": 109.38,
-    "end": 109.6,
+    "start": 109.506,
+    "end": 109.586,
     "text": "in"
   },
   {
-    "start": 109.6,
-    "end": 109.92,
+    "start": 109.666,
+    "end": 110.326,
     "text": "households"
   },
   {
-    "start": 109.92,
-    "end": 110.44,
+    "start": 110.346,
+    "end": 110.486,
     "text": "that"
   },
   {
-    "start": 110.44,
-    "end": 110.6,
+    "start": 110.506,
+    "end": 110.706,
     "text": "want"
   },
   {
-    "start": 110.6,
-    "end": 110.8,
+    "start": 110.706,
+    "end": 110.806,
     "text": "to"
   },
   {
-    "start": 110.8,
-    "end": 110.94,
+    "start": 110.826,
+    "end": 111.026,
     "text": "make"
   },
   {
-    "start": 110.94,
-    "end": 111.24,
+    "start": 111.086,
+    "end": 111.286,
     "text": "every"
   },
   {
-    "start": 111.24,
-    "end": 111.46,
+    "start": 111.306,
+    "end": 111.526,
     "text": "meal"
   },
   {
-    "start": 111.46,
-    "end": 111.7,
+    "start": 111.546,
+    "end": 111.707,
     "text": "from"
   },
   {
-    "start": 111.7,
-    "end": 112.08,
+    "start": 111.767,
+    "end": 112.227,
     "text": "scratch,"
   },
   {
-    "start": 112.58,
-    "end": 112.66,
+    "start": 112.567,
+    "end": 112.707,
     "text": "the"
   },
   {
-    "start": 112.66,
-    "end": 113.08,
+    "start": 112.727,
+    "end": 113.187,
     "text": "hours"
   },
   {
-    "start": 113.08,
-    "end": 113.64,
+    "start": 113.627,
+    "end": 113.627,
     "text": "–"
   },
   {
-    "start": 113.64,
-    "end": 113.92,
+    "start": 113.627,
+    "end": 114.087,
     "text": "planning,"
   },
   {
-    "start": 114.24,
-    "end": 114.4,
+    "start": 114.167,
+    "end": 114.547,
     "text": "buying,"
   },
   {
-    "start": 114.72,
-    "end": 115.0,
+    "start": 114.627,
+    "end": 115.107,
     "text": "cleaning,"
   },
   {
-    "start": 115.44,
-    "end": 115.52,
+    "start": 115.427,
+    "end": 115.607,
     "text": "not"
   },
   {
-    "start": 115.52,
-    "end": 115.68,
+    "start": 115.607,
+    "end": 115.707,
     "text": "to"
   },
   {
-    "start": 115.68,
-    "end": 115.92,
+    "start": 115.727,
+    "end": 116.007,
     "text": "mention"
   },
   {
-    "start": 115.92,
-    "end": 116.08,
+    "start": 116.007,
+    "end": 116.107,
     "text": "the"
   },
   {
-    "start": 116.08,
-    "end": 116.4,
+    "start": 116.127,
+    "end": 116.447,
     "text": "actual"
   },
   {
-    "start": 116.4,
-    "end": 116.82,
+    "start": 116.487,
+    "end": 116.887,
     "text": "cooking"
   },
   {
-    "start": 116.82,
-    "end": 117.32,
+    "start": 117.307,
+    "end": 117.307,
     "text": "–"
   },
   {
-    "start": 117.32,
-    "end": 117.6,
+    "start": 117.307,
+    "end": 117.687,
     "text": "simply"
   },
   {
-    "start": 117.6,
-    "end": 118.08,
+    "start": 117.827,
+    "end": 118.047,
     "text": "aren’t"
   },
   {
-    "start": 118.08,
-    "end": 118.34,
+    "start": 118.067,
+    "end": 118.367,
     "text": "there."
   },
   {
-    "start": 119.28,
-    "end": 119.82,
+    "start": 119.267,
+    "end": 119.887,
     "text": "Parisians"
   },
   {
-    "start": 119.82,
-    "end": 120.06,
+    "start": 119.947,
+    "end": 120.127,
     "text": "like"
   },
   {
-    "start": 120.06,
-    "end": 120.32,
+    "start": 120.147,
+    "end": 120.337,
     "text": "Ms."
   },
   {
-    "start": 120.32,
-    "end": 120.72,
+    "start": 120.337,
+    "end": 120.767,
     "text": "Touvier"
   },
   {
-    "start": 120.72,
-    "end": 121.2,
+    "start": 121.087,
+    "end": 121.247,
     "text": "have"
   },
   {
-    "start": 121.2,
-    "end": 121.38,
+    "start": 121.267,
+    "end": 121.467,
     "text": "come"
   },
   {
-    "start": 121.38,
-    "end": 121.56,
+    "start": 121.467,
+    "end": 121.587,
     "text": "to"
   },
   {
-    "start": 121.56,
-    "end": 121.84,
+    "start": 121.607,
+    "end": 121.947,
     "text": "embrace"
   },
   {
-    "start": 121.84,
-    "end": 122.02,
+    "start": 121.987,
+    "end": 122.047,
     "text": "a"
   },
   {
-    "start": 122.02,
-    "end": 122.26,
+    "start": 122.067,
+    "end": 122.387,
     "text": "middle"
   },
   {
-    "start": 122.26,
-    "end": 122.66,
+    "start": 122.427,
+    "end": 122.787,
     "text": "path."
   },
   {
-    "start": 123.5,
-    "end": 123.72,
+    "start": 123.647,
+    "end": 123.727,
     "text": "As"
   },
   {
-    "start": 123.72,
-    "end": 123.84,
+    "start": 123.787,
+    "end": 123.887,
     "text": "is"
   },
   {
-    "start": 123.84,
-    "end": 123.98,
+    "start": 123.907,
+    "end": 124.007,
     "text": "the"
   },
   {
-    "start": 123.98,
-    "end": 124.12,
+    "start": 124.007,
+    "end": 124.247,
     "text": "case"
   },
   {
-    "start": 124.12,
-    "end": 124.34,
+    "start": 124.287,
+    "end": 124.367,
     "text": "in"
   },
   {
-    "start": 124.34,
-    "end": 124.74,
+    "start": 124.387,
+    "end": 124.827,
     "text": "America,"
   },
   {
-    "start": 124.98,
-    "end": 125.2,
+    "start": 124.927,
+    "end": 125.347,
     "text": "companies"
   },
   {
-    "start": 125.2,
-    "end": 125.44,
+    "start": 125.387,
+    "end": 125.467,
     "text": "in"
   },
   {
-    "start": 125.44,
-    "end": 125.74,
+    "start": 125.527,
+    "end": 125.887,
     "text": "France"
   },
   {
-    "start": 125.74,
-    "end": 125.98,
+    "start": 125.907,
+    "end": 126.017,
     "text": "have"
   },
   {
-    "start": 125.98,
-    "end": 126.1,
+    "start": 126.017,
+    "end": 126.187,
     "text": "been"
   },
   {
-    "start": 126.1,
-    "end": 126.46,
+    "start": 126.207,
+    "end": 126.707,
     "text": "marketing"
   },
   {
-    "start": 126.46,
-    "end": 127.14,
+    "start": 126.727,
+    "end": 127.307,
     "text": "convenience"
   },
   {
-    "start": 127.14,
-    "end": 127.56,
+    "start": 127.367,
+    "end": 127.707,
     "text": "foods"
   },
   {
-    "start": 127.56,
-    "end": 127.82,
+    "start": 127.727,
+    "end": 127.847,
     "text": "to"
   },
   {
-    "start": 127.82,
-    "end": 128.02,
+    "start": 127.867,
+    "end": 128.107,
     "text": "women"
   },
   {
-    "start": 128.02,
-    "end": 128.2,
+    "start": 128.107,
+    "end": 128.247,
     "text": "for"
   },
   {
-    "start": 128.2,
-    "end": 128.68,
+    "start": 128.267,
+    "end": 128.848,
     "text": "decades"
   },
   {
-    "start": 129.32,
-    "end": 129.58,
+    "start": 129.508,
+    "end": 129.608,
     "text": "as"
   },
   {
-    "start": 129.58,
-    "end": 129.94,
+    "start": 129.628,
+    "end": 130.228,
     "text": "liberation"
   },
   {
-    "start": 129.94,
-    "end": 130.46,
+    "start": 130.328,
+    "end": 130.508,
     "text": "from"
   },
   {
-    "start": 130.46,
-    "end": 130.82,
+    "start": 130.548,
+    "end": 130.928,
     "text": "kitchen"
   },
   {
-    "start": 130.82,
-    "end": 131.4,
+    "start": 130.968,
+    "end": 131.488,
     "text": "drudgery."
   },
   {
-    "start": 131.98,
-    "end": 132.54,
+    "start": 132.288,
+    "end": 132.628,
     "text": "Also"
   },
   {
-    "start": 132.54,
-    "end": 132.88,
+    "start": 132.788,
+    "end": 132.888,
     "text": "as"
   },
   {
-    "start": 132.88,
-    "end": 132.96,
+    "start": 132.928,
+    "end": 133.008,
     "text": "in"
   },
   {
-    "start": 132.96,
-    "end": 133.4,
+    "start": 133.028,
+    "end": 133.468,
     "text": "America,"
   },
   {
-    "start": 133.96,
-    "end": 134.06,
+    "start": 133.888,
+    "end": 134.188,
     "text": "France"
   },
   {
-    "start": 134.06,
-    "end": 134.28,
+    "start": 134.188,
+    "end": 134.308,
     "text": "has"
   },
   {
-    "start": 134.28,
-    "end": 134.42,
+    "start": 134.308,
+    "end": 134.488,
     "text": "been"
   },
   {
-    "start": 134.42,
-    "end": 134.76,
+    "start": 134.488,
+    "end": 134.948,
     "text": "grappling"
   },
   {
-    "start": 134.76,
-    "end": 135.1,
+    "start": 134.968,
+    "end": 135.128,
     "text": "with"
   },
   {
-    "start": 135.1,
-    "end": 135.38,
+    "start": 135.148,
+    "end": 135.528,
     "text": "rising"
   },
   {
-    "start": 135.38,
-    "end": 135.74,
+    "start": 135.548,
+    "end": 135.828,
     "text": "rates"
   },
   {
-    "start": 135.74,
-    "end": 135.9,
+    "start": 135.848,
+    "end": 135.928,
     "text": "of"
   },
   {
-    "start": 135.9,
-    "end": 136.18,
+    "start": 135.968,
+    "end": 136.268,
     "text": "chronic"
   },
   {
-    "start": 136.18,
-    "end": 136.72,
+    "start": 136.328,
+    "end": 136.908,
     "text": "diseases,"
   },
   {
-    "start": 136.72,
-    "end": 137.56,
+    "start": 137.368,
+    "end": 137.608,
     "text": "such"
   },
   {
-    "start": 137.56,
-    "end": 137.7,
+    "start": 137.628,
+    "end": 137.708,
     "text": "as"
   },
   {
-    "start": 137.7,
-    "end": 138.28,
+    "start": 137.748,
+    "end": 138.308,
     "text": "obesity."
   },
   {
-    "start": 138.94,
-    "end": 139.06,
+    "start": 138.928,
+    "end": 139.088,
     "text": "But"
   },
   {
-    "start": 139.06,
-    "end": 139.2,
+    "start": 139.148,
+    "end": 139.228,
     "text": "in"
   },
   {
-    "start": 139.2,
-    "end": 139.58,
+    "start": 139.288,
+    "end": 139.688,
     "text": "France,"
   },
   {
-    "start": 140.18,
-    "end": 140.4,
+    "start": 140.128,
+    "end": 140.548,
     "text": "federal"
   },
   {
-    "start": 140.4,
-    "end": 140.76,
+    "start": 140.668,
+    "end": 140.788,
     "text": "and"
   },
   {
-    "start": 140.76,
-    "end": 140.98,
+    "start": 140.828,
+    "end": 141.148,
     "text": "local"
   },
   {
-    "start": 140.98,
-    "end": 141.46,
+    "start": 141.148,
+    "end": 141.648,
     "text": "governments"
   },
   {
-    "start": 141.46,
-    "end": 142.02,
+    "start": 141.828,
+    "end": 142.108,
     "text": "acted"
   },
   {
-    "start": 142.02,
-    "end": 142.8,
+    "start": 142.148,
+    "end": 142.888,
     "text": "decisively."
   },
   {
-    "start": 143.54,
-    "end": 143.93,
+    "start": 144.088,
+    "end": 144.088,
     "text": "[…]"
   },
   {
-    "start": 143.93,
-    "end": 144.32,
+    "start": 144.088,
+    "end": 144.348,
     "text": "There’s"
   },
   {
-    "start": 144.32,
-    "end": 144.5,
+    "start": 144.368,
+    "end": 144.508,
     "text": "no"
   },
   {
-    "start": 144.5,
-    "end": 145.0,
+    "start": 144.608,
+    "end": 145.188,
     "text": "shortage"
   },
   {
-    "start": 145.0,
-    "end": 145.38,
+    "start": 145.308,
+    "end": 145.388,
     "text": "of"
   },
   {
-    "start": 145.38,
-    "end": 146.2,
+    "start": 145.468,
+    "end": 146.249,
     "text": "calorie-dense"
   },
   {
-    "start": 146.2,
-    "end": 146.72,
+    "start": 146.369,
+    "end": 146.889,
     "text": "culinary"
   },
   {
-    "start": 146.72,
-    "end": 147.32,
+    "start": 146.909,
+    "end": 147.429,
     "text": "delights,"
   },
   {
-    "start": 147.96,
-    "end": 148.5,
+    "start": 147.909,
+    "end": 148.669,
     "text": "patisseries"
   },
   {
-    "start": 148.5,
-    "end": 149.0,
+    "start": 148.909,
+    "end": 149.029,
     "text": "and"
   },
   {
-    "start": 149.0,
-    "end": 149.22,
+    "start": 149.069,
+    "end": 149.309,
     "text": "junk"
   },
   {
-    "start": 149.22,
-    "end": 149.5,
+    "start": 149.369,
+    "end": 149.609,
     "text": "food"
   },
   {
-    "start": 149.5,
-    "end": 149.9,
+    "start": 149.649,
+    "end": 149.929,
     "text": "here,"
   },
   {
-    "start": 150.28,
-    "end": 150.66,
+    "start": 150.289,
+    "end": 150.769,
     "text": "including"
   },
   {
-    "start": 150.66,
-    "end": 150.86,
+    "start": 150.789,
+    "end": 150.869,
     "text": "at"
   },
   {
-    "start": 150.86,
-    "end": 151.3,
+    "start": 150.889,
+    "end": 151.329,
     "text": "Picard."
   },
   {
-    "start": 151.96,
-    "end": 152.08,
+    "start": 151.969,
+    "end": 152.129,
     "text": "But"
   },
   {
-    "start": 152.08,
-    "end": 152.36,
+    "start": 152.149,
+    "end": 152.469,
     "text": "healthy"
   },
   {
-    "start": 152.36,
-    "end": 152.92,
+    "start": 152.489,
+    "end": 153.089,
     "text": "convenience"
   },
   {
-    "start": 152.92,
-    "end": 153.18,
+    "start": 153.109,
+    "end": 153.209,
     "text": "is"
   },
   {
-    "start": 153.18,
-    "end": 153.54,
+    "start": 153.249,
+    "end": 153.569,
     "text": "also"
   },
   {
-    "start": 153.54,
-    "end": 153.98,
+    "start": 153.669,
+    "end": 154.189,
     "text": "prominent."
   },
   {
-    "start": 154.66,
-    "end": 155.34,
+    "start": 155.169,
+    "end": 155.369,
     "text": "Ms."
   },
   {
-    "start": 155.34,
-    "end": 155.78,
+    "start": 155.369,
+    "end": 155.809,
     "text": "Touvier,"
   },
   {
-    "start": 156.06,
-    "end": 156.12,
+    "start": 156.069,
+    "end": 156.129,
     "text": "a"
   },
   {
-    "start": 156.12,
-    "end": 156.4,
+    "start": 156.149,
+    "end": 156.489,
     "text": "critic"
   },
   {
-    "start": 156.4,
-    "end": 156.62,
+    "start": 156.529,
+    "end": 156.609,
     "text": "of"
   },
   {
-    "start": 156.62,
-    "end": 157.24,
+    "start": 156.669,
+    "end": 157.399,
     "text": "ultraprocessed"
   },
   {
-    "start": 157.24,
-    "end": 157.82,
+    "start": 157.399,
+    "end": 157.849,
     "text": "foods,"
   },
   {
-    "start": 158.28,
-    "end": 158.52,
+    "start": 158.369,
+    "end": 158.649,
     "text": "says"
   },
   {
-    "start": 158.52,
-    "end": 158.84,
+    "start": 158.689,
+    "end": 158.889,
     "text": "her"
   },
   {
-    "start": 158.84,
-    "end": 159.1,
+    "start": 158.949,
+    "end": 159.169,
     "text": "lab"
   },
   {
-    "start": 159.1,
-    "end": 159.68,
+    "start": 159.269,
+    "end": 159.869,
     "text": "employees"
   },
   {
-    "start": 159.68,
-    "end": 160.08,
+    "start": 160.029,
+    "end": 160.129,
     "text": "are"
   },
   {
-    "start": 160.08,
-    "end": 160.42,
+    "start": 160.149,
+    "end": 160.489,
     "text": "70"
   },
   {
-    "start": 160.42,
-    "end": 160.7,
+    "start": 160.489,
+    "end": 160.829,
     "text": "percent"
   },
   {
-    "start": 160.7,
-    "end": 161.08,
+    "start": 160.889,
+    "end": 161.169,
     "text": "women,"
   },
   {
-    "start": 161.56,
-    "end": 161.72,
+    "start": 161.529,
+    "end": 161.769,
     "text": "many"
   },
   {
-    "start": 161.72,
-    "end": 161.86,
+    "start": 161.789,
+    "end": 161.869,
     "text": "of"
   },
   {
-    "start": 161.86,
-    "end": 161.98,
+    "start": 161.889,
+    "end": 162.029,
     "text": "them"
   },
   {
-    "start": 161.98,
-    "end": 162.3,
+    "start": 162.049,
+    "end": 162.429,
     "text": "mothers,"
   },
   {
-    "start": 162.82,
-    "end": 162.96,
+    "start": 162.889,
+    "end": 162.989,
     "text": "and"
   },
   {
-    "start": 162.96,
-    "end": 163.1,
+    "start": 163.009,
+    "end": 163.15,
     "text": "that"
   },
   {
-    "start": 163.1,
-    "end": 163.3,
+    "start": 163.19,
+    "end": 163.35,
     "text": "she"
   },
   {
-    "start": 163.3,
-    "end": 163.64,
+    "start": 163.41,
+    "end": 163.71,
     "text": "views"
   },
   {
-    "start": 163.64,
-    "end": 164.02,
+    "start": 163.77,
+    "end": 164.19,
     "text": "healthier"
   },
   {
-    "start": 164.02,
-    "end": 164.48,
+    "start": 164.21,
+    "end": 164.61,
     "text": "prepared"
   },
   {
-    "start": 164.48,
-    "end": 164.92,
+    "start": 164.67,
+    "end": 165.07,
     "text": "foods"
   },
   {
-    "start": 164.92,
-    "end": 165.54,
+    "start": 165.47,
+    "end": 165.57,
     "text": "as"
   },
   {
-    "start": 165.54,
-    "end": 165.76,
+    "start": 165.63,
+    "end": 165.85,
     "text": "“part"
   },
   {
-    "start": 165.76,
-    "end": 165.96,
+    "start": 165.87,
+    "end": 165.95,
     "text": "of"
   },
   {
-    "start": 165.96,
-    "end": 166.04,
+    "start": 165.97,
+    "end": 166.07,
     "text": "the"
   },
   {
-    "start": 166.04,
-    "end": 166.48,
+    "start": 166.07,
+    "end": 166.55,
     "text": "solution”"
   },
   {
-    "start": 166.48,
-    "end": 166.74,
+    "start": 166.63,
+    "end": 166.77,
     "text": "for"
   },
   {
-    "start": 166.74,
-    "end": 167.0,
+    "start": 166.81,
+    "end": 167.09,
     "text": "busy"
   },
   {
-    "start": 167.0,
-    "end": 167.56,
+    "start": 167.13,
+    "end": 167.67,
     "text": "families."
   },
   {
-    "start": 167.56,
-    "end": 168.52,
+    "start": 168.77,
+    "end": 168.77,
     "text": "[…]"
   },
   {
-    "start": 168.52,
-    "end": 168.86,
+    "start": 168.77,
+    "end": 168.91,
     "text": "To"
   },
   {
-    "start": 168.86,
-    "end": 169.16,
+    "start": 168.93,
+    "end": 169.23,
     "text": "really"
   },
   {
-    "start": 169.16,
-    "end": 169.72,
+    "start": 169.29,
+    "end": 169.75,
     "text": "change"
   },
   {
-    "start": 169.72,
-    "end": 169.9,
+    "start": 169.79,
+    "end": 169.93,
     "text": "how"
   },
   {
-    "start": 169.9,
-    "end": 170.22,
+    "start": 170.01,
+    "end": 170.35,
     "text": "people"
   },
   {
-    "start": 170.22,
-    "end": 170.6,
+    "start": 170.47,
+    "end": 170.69,
     "text": "eat,"
   },
   {
-    "start": 171.14,
-    "end": 171.22,
+    "start": 171.13,
+    "end": 171.25,
     "text": "the"
   },
   {
-    "start": 171.22,
-    "end": 171.52,
+    "start": 171.27,
+    "end": 171.73,
     "text": "United"
   },
   {
-    "start": 171.52,
-    "end": 172.0,
+    "start": 171.77,
+    "end": 172.17,
     "text": "States"
   },
   {
-    "start": 172.0,
-    "end": 172.36,
+    "start": 172.25,
+    "end": 172.53,
     "text": "needs"
   },
   {
-    "start": 172.36,
-    "end": 172.66,
+    "start": 172.57,
+    "end": 172.67,
     "text": "to"
   },
   {
-    "start": 172.66,
-    "end": 172.86,
+    "start": 172.71,
+    "end": 172.95,
     "text": "pull"
   },
   {
-    "start": 172.86,
-    "end": 173.3,
+    "start": 173.11,
+    "end": 173.35,
     "text": "every"
   },
   {
-    "start": 173.3,
-    "end": 173.6,
+    "start": 173.39,
+    "end": 173.69,
     "text": "lever"
   },
   {
-    "start": 173.6,
-    "end": 173.8,
+    "start": 173.75,
+    "end": 173.85,
     "text": "it"
   },
   {
-    "start": 173.8,
-    "end": 174.08,
+    "start": 173.85,
+    "end": 174.15,
     "text": "can"
   },
   {
-    "start": 174.08,
-    "end": 174.66,
+    "start": 174.59,
+    "end": 174.71,
     "text": "to"
   },
   {
-    "start": 174.66,
-    "end": 175.02,
+    "start": 174.73,
+    "end": 175.29,
     "text": "dramatically"
   },
   {
-    "start": 175.02,
-    "end": 175.64,
+    "start": 175.33,
+    "end": 175.81,
     "text": "improve"
   },
   {
-    "start": 175.64,
-    "end": 175.92,
+    "start": 175.85,
+    "end": 175.95,
     "text": "the"
   },
   {
-    "start": 175.92,
-    "end": 176.18,
+    "start": 175.97,
+    "end": 176.23,
     "text": "food"
   },
   {
-    "start": 176.18,
-    "end": 176.78,
+    "start": 176.31,
+    "end": 177.07,
     "text": "environment."
   },
   {
-    "start": 177.72,
-    "end": 178.12,
+    "start": 177.91,
+    "end": 178.27,
     "text": "Healthy"
   },
   {
-    "start": 178.12,
-    "end": 178.6,
+    "start": 178.31,
+    "end": 178.67,
     "text": "foods"
   },
   {
-    "start": 178.6,
-    "end": 178.78,
+    "start": 178.69,
+    "end": 178.89,
     "text": "must"
   },
   {
-    "start": 178.78,
-    "end": 178.96,
+    "start": 178.89,
+    "end": 178.99,
     "text": "be"
   },
   {
-    "start": 178.96,
-    "end": 179.14,
+    "start": 179.01,
+    "end": 179.21,
     "text": "more"
   },
   {
-    "start": 179.14,
-    "end": 179.6,
+    "start": 179.23,
+    "end": 179.79,
     "text": "available,"
   },
   {
-    "start": 180.04,
-    "end": 180.38,
+    "start": 180.07,
+    "end": 180.691,
     "text": "accessible"
   },
   {
-    "start": 180.38,
-    "end": 181.0,
+    "start": 180.951,
+    "end": 181.051,
     "text": "and"
   },
   {
-    "start": 181.0,
-    "end": 181.52,
+    "start": 181.071,
+    "end": 181.691,
     "text": "convenient."
   },
   {
-    "start": 182.2,
-    "end": 182.58,
+    "start": 182.511,
+    "end": 182.671,
     "text": "With"
   },
   {
-    "start": 182.58,
-    "end": 182.84,
+    "start": 182.691,
+    "end": 182.891,
     "text": "more"
   },
   {
-    "start": 182.84,
-    "end": 183.16,
+    "start": 182.971,
+    "end": 183.351,
     "text": "adults,"
   },
   {
-    "start": 183.16,
-    "end": 183.44,
+    "start": 183.391,
+    "end": 183.511,
     "text": "and"
   },
   {
-    "start": 183.44,
-    "end": 183.88,
+    "start": 183.511,
+    "end": 184.011,
     "text": "especially"
   },
   {
-    "start": 183.88,
-    "end": 184.28,
+    "start": 184.071,
+    "end": 184.391,
     "text": "women,"
   },
   {
-    "start": 184.28,
-    "end": 184.92,
+    "start": 184.711,
+    "end": 185.091,
     "text": "working"
   },
   {
-    "start": 184.92,
-    "end": 185.4,
+    "start": 185.131,
+    "end": 185.551,
     "text": "outside"
   },
   {
-    "start": 185.4,
-    "end": 185.66,
+    "start": 185.571,
+    "end": 185.691,
     "text": "the"
   },
   {
-    "start": 185.66,
-    "end": 186.0,
+    "start": 185.711,
+    "end": 185.971,
     "text": "home,"
   },
   {
-    "start": 186.56,
-    "end": 186.68,
+    "start": 186.491,
+    "end": 186.731,
     "text": "food"
   },
   {
-    "start": 186.68,
-    "end": 187.06,
+    "start": 186.791,
+    "end": 187.251,
     "text": "policy"
   },
   {
-    "start": 187.06,
-    "end": 187.46,
+    "start": 187.331,
+    "end": 187.611,
     "text": "needs"
   },
   {
-    "start": 187.46,
-    "end": 187.74,
+    "start": 187.651,
+    "end": 187.771,
     "text": "to"
   },
   {
-    "start": 187.74,
-    "end": 187.96,
+    "start": 187.791,
+    "end": 188.011,
     "text": "make"
   },
   {
-    "start": 187.96,
-    "end": 188.36,
+    "start": 188.071,
+    "end": 188.571,
     "text": "nutritious"
   },
   {
-    "start": 188.36,
-    "end": 188.78,
+    "start": 188.611,
+    "end": 188.951,
     "text": "meals"
   },
   {
-    "start": 188.78,
-    "end": 189.1,
+    "start": 188.991,
+    "end": 189.191,
     "text": "more"
   },
   {
-    "start": 189.1,
-    "end": 189.54,
+    "start": 189.211,
+    "end": 189.751,
     "text": "appealing"
   },
   {
-    "start": 189.54,
-    "end": 189.96,
+    "start": 189.891,
+    "end": 190.011,
     "text": "and"
   },
   {
-    "start": 189.96,
-    "end": 190.36,
+    "start": 190.131,
+    "end": 190.491,
     "text": "easier"
   },
   {
-    "start": 190.36,
-    "end": 190.62,
+    "start": 190.511,
+    "end": 190.631,
     "text": "to"
   },
   {
-    "start": 190.62,
-    "end": 190.92,
+    "start": 190.751,
+    "end": 190.951,
     "text": "eat."
   },
   {
-    "start": 191.72,
-    "end": 191.82,
+    "start": 191.711,
+    "end": 191.891,
     "text": "That"
   },
   {
-    "start": 191.82,
-    "end": 192.2,
+    "start": 191.951,
+    "end": 192.411,
     "text": "includes"
   },
   {
-    "start": 192.2,
-    "end": 192.78,
+    "start": 192.451,
+    "end": 192.891,
     "text": "healthier"
   },
   {
-    "start": 192.98,
-    "end": 193.26,
+    "start": 192.931,
+    "end": 193.431,
     "text": "prepared"
   },
   {
-    "start": 193.26,
-    "end": 193.52,
+    "start": 193.471,
+    "end": 193.591,
     "text": "and"
   },
   {
-    "start": 193.52,
-    "end": 193.94,
+    "start": 193.651,
+    "end": 194.071,
     "text": "frozen"
   },
   {
-    "start": 193.94,
-    "end": 194.48,
+    "start": 194.151,
+    "end": 194.491,
     "text": "food,"
   },
   {
-    "start": 195.04,
-    "end": 195.12,
+    "start": 195.051,
+    "end": 195.151,
     "text": "as"
   },
   {
-    "start": 195.12,
-    "end": 195.26,
+    "start": 195.171,
+    "end": 195.351,
     "text": "well"
   },
   {
-    "start": 195.26,
-    "end": 195.4,
+    "start": 195.351,
+    "end": 195.431,
     "text": "as"
   },
   {
-    "start": 195.4,
-    "end": 195.6,
+    "start": 195.451,
+    "end": 195.751,
     "text": "making"
   },
   {
-    "start": 195.6,
-    "end": 195.92,
+    "start": 195.791,
+    "end": 196.031,
     "text": "fresh"
   },
   {
-    "start": 195.92,
-    "end": 196.38,
+    "start": 196.071,
+    "end": 196.571,
     "text": "produce"
   },
   {
-    "start": 196.38,
-    "end": 196.76,
+    "start": 196.631,
+    "end": 196.851,
     "text": "more"
   },
   {
-    "start": 196.76,
-    "end": 197.36,
+    "start": 196.871,
+    "end": 197.492,
     "text": "accessible."
   },
   {
-    "start": 198.62,
-    "end": 200.22,
+    "start": 200.732,
+    "end": 200.732,
     "text": "[…]"
   },
   {
-    "start": 200.76,
-    "end": 200.98,
+    "start": 200.732,
+    "end": 201.192,
     "text": "November"
   },
   {
-    "start": 200.98,
-    "end": 202.1,
+    "start": 201.312,
+    "end": 202.352,
     "text": "2025"
-  },
-  {
-    "start": 202.1,
-    "end": 202.1,
-    "text": "110/140"
   }
 ]

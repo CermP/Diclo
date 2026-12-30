@@ -1,2322 +1,2317 @@
 [
   {
-    "start": 2.7,
-    "end": 3.08,
+    "start": 2.64,
+    "end": 3.06,
     "text": "COWS"
   },
   {
-    "start": 3.08,
-    "end": 3.42,
+    "start": 3.14,
+    "end": 3.52,
     "text": "PAINTED"
   },
   {
-    "start": 3.42,
-    "end": 3.68,
+    "start": 3.54,
+    "end": 3.74,
     "text": "LIKE"
   },
   {
-    "start": 3.68,
-    "end": 4.12,
+    "start": 3.78,
+    "end": 4.28,
     "text": "ZEBRAS"
   },
   {
-    "start": 4.12,
-    "end": 4.72,
+    "start": 4.6,
+    "end": 4.74,
     "text": "AND"
   },
   {
-    "start": 4.72,
-    "end": 5.48,
+    "start": 4.78,
+    "end": 5.54,
     "text": "PIZZA-EATING"
   },
   {
-    "start": 5.48,
-    "end": 6.0,
+    "start": 5.58,
+    "end": 6.1,
     "text": "LIZARDS:"
   },
   {
     "start": 6.64,
-    "end": 6.76,
+    "end": 6.78,
     "text": "THE"
   },
   {
-    "start": 6.76,
+    "start": 6.86,
     "end": 7.0,
     "text": "IG"
   },
   {
-    "start": 7.0,
-    "end": 7.32,
+    "start": 7.12,
+    "end": 7.44,
     "text": "NOBEL"
   },
   {
-    "start": 7.32,
-    "end": 7.86,
+    "start": 7.54,
+    "end": 8.04,
     "text": "PRIZES"
   },
   {
-    "start": 7.86,
-    "end": 8.24,
+    "start": 8.2,
+    "end": 8.29,
     "text": "ARE"
   },
   {
-    "start": 8.24,
-    "end": 8.44,
+    "start": 8.29,
+    "end": 8.54,
     "text": "BACK"
   },
   {
-    "start": 9.8,
-    "end": 10.08,
+    "start": 9.941,
+    "end": 10.141,
     "text": "Ever"
   },
   {
-    "start": 10.08,
-    "end": 10.5,
+    "start": 10.161,
+    "end": 10.601,
     "text": "wondered"
   },
   {
-    "start": 10.5,
-    "end": 10.78,
+    "start": 10.621,
+    "end": 10.881,
     "text": "whether"
   },
   {
-    "start": 10.78,
-    "end": 11.16,
+    "start": 10.881,
+    "end": 11.301,
     "text": "painting"
   },
   {
-    "start": 11.16,
-    "end": 11.4,
+    "start": 11.321,
+    "end": 11.381,
     "text": "a"
   },
   {
-    "start": 11.4,
-    "end": 11.6,
+    "start": 11.401,
+    "end": 11.661,
     "text": "cow"
   },
   {
-    "start": 11.6,
-    "end": 11.84,
+    "start": 11.701,
+    "end": 11.861,
     "text": "with"
   },
   {
-    "start": 11.84,
-    "end": 12.14,
+    "start": 11.881,
+    "end": 12.221,
     "text": "zebra"
   },
   {
-    "start": 12.14,
-    "end": 12.66,
+    "start": 12.261,
+    "end": 12.721,
     "text": "stripes"
   },
   {
-    "start": 12.66,
-    "end": 12.92,
+    "start": 12.801,
+    "end": 13.021,
     "text": "might"
   },
   {
-    "start": 12.92,
-    "end": 13.26,
+    "start": 13.041,
+    "end": 13.401,
     "text": "reduce"
   },
   {
-    "start": 13.26,
-    "end": 13.52,
+    "start": 13.421,
+    "end": 13.521,
     "text": "the"
   },
   {
-    "start": 13.52,
-    "end": 13.72,
+    "start": 13.541,
+    "end": 13.801,
     "text": "number"
   },
   {
-    "start": 13.72,
-    "end": 13.96,
+    "start": 13.821,
+    "end": 13.901,
     "text": "of"
   },
   {
-    "start": 13.96,
-    "end": 14.25,
+    "start": 13.961,
+    "end": 14.181,
     "text": "fly"
   },
   {
-    "start": 14.25,
-    "end": 14.54,
+    "start": 14.241,
+    "end": 14.581,
     "text": "bites"
   },
   {
-    "start": 14.54,
-    "end": 14.68,
+    "start": 14.621,
+    "end": 14.721,
     "text": "it"
   },
   {
-    "start": 14.68,
-    "end": 14.88,
+    "start": 14.721,
+    "end": 15.061,
     "text": "gets,"
   },
   {
-    "start": 15.48,
-    "end": 15.74,
+    "start": 15.681,
+    "end": 15.781,
     "text": "or"
   },
   {
-    "start": 15.74,
-    "end": 16.12,
+    "start": 15.881,
+    "end": 16.121,
     "text": "which"
   },
   {
-    "start": 16.12,
-    "end": 16.52,
+    "start": 16.201,
+    "end": 16.581,
     "text": "pizza"
   },
   {
-    "start": 16.52,
-    "end": 16.84,
+    "start": 16.601,
+    "end": 17.061,
     "text": "toppings"
   },
   {
-    "start": 16.84,
-    "end": 17.34,
+    "start": 17.101,
+    "end": 17.501,
     "text": "different"
   },
   {
-    "start": 17.34,
-    "end": 17.76,
+    "start": 17.521,
+    "end": 17.861,
     "text": "kinds"
   },
   {
-    "start": 17.76,
-    "end": 18.0,
+    "start": 17.901,
+    "end": 17.981,
     "text": "of"
   },
   {
-    "start": 18.0,
-    "end": 18.4,
+    "start": 18.021,
+    "end": 18.421,
     "text": "lizards"
   },
   {
-    "start": 18.4,
-    "end": 18.76,
+    "start": 18.481,
+    "end": 18.921,
     "text": "prefer?"
   },
   {
-    "start": 19.64,
-    "end": 19.92,
+    "start": 19.841,
+    "end": 19.921,
     "text": "If"
   },
   {
-    "start": 19.92,
-    "end": 20.18,
+    "start": 19.981,
+    "end": 20.201,
     "text": "so,"
   },
   {
-    "start": 20.44,
-    "end": 20.54,
+    "start": 20.361,
+    "end": 20.581,
     "text": "you’re"
   },
   {
-    "start": 20.54,
-    "end": 20.68,
+    "start": 20.581,
+    "end": 20.741,
     "text": "not"
   },
   {
-    "start": 20.68,
-    "end": 20.98,
+    "start": 20.781,
+    "end": 21.081,
     "text": "alone:"
   },
   {
-    "start": 21.74,
-    "end": 21.96,
+    "start": 21.841,
+    "end": 22.041,
     "text": "There"
   },
   {
-    "start": 21.96,
-    "end": 22.14,
+    "start": 22.101,
+    "end": 22.221,
     "text": "are"
   },
   {
-    "start": 22.14,
-    "end": 22.7,
+    "start": 22.241,
+    "end": 22.941,
     "text": "scientists"
   },
   {
-    "start": 22.7,
-    "end": 23.08,
+    "start": 22.961,
+    "end": 23.101,
     "text": "who"
   },
   {
-    "start": 23.08,
-    "end": 23.2,
+    "start": 23.101,
+    "end": 23.241,
     "text": "have"
   },
   {
-    "start": 23.2,
-    "end": 23.56,
+    "start": 23.281,
+    "end": 23.661,
     "text": "studied"
   },
   {
-    "start": 23.56,
-    "end": 23.86,
+    "start": 23.681,
+    "end": 23.961,
     "text": "these"
   },
   {
-    "start": 23.86,
-    "end": 24.18,
+    "start": 24.061,
+    "end": 24.201,
     "text": "and"
   },
   {
-    "start": 24.18,
-    "end": 24.48,
+    "start": 24.281,
+    "end": 24.501,
     "text": "other"
   },
   {
-    "start": 24.48,
-    "end": 24.98,
+    "start": 24.661,
+    "end": 25.141,
     "text": "unusual"
   },
   {
-    "start": 24.98,
-    "end": 25.42,
+    "start": 25.181,
+    "end": 25.601,
     "text": "topics"
   },
   {
-    "start": 25.42,
-    "end": 25.72,
+    "start": 25.641,
+    "end": 25.721,
     "text": "in"
   },
   {
-    "start": 25.72,
-    "end": 25.96,
+    "start": 25.761,
+    "end": 26.041,
     "text": "great"
   },
   {
-    "start": 25.96,
-    "end": 26.48,
+    "start": 26.121,
+    "end": 26.601,
     "text": "detail."
   },
   {
-    "start": 27.2,
-    "end": 27.54,
+    "start": 27.421,
+    "end": 27.621,
     "text": "Some"
   },
   {
-    "start": 27.54,
-    "end": 27.7,
+    "start": 27.621,
+    "end": 27.701,
     "text": "of"
   },
   {
-    "start": 27.7,
-    "end": 27.84,
+    "start": 27.721,
+    "end": 27.861,
     "text": "them"
   },
   {
-    "start": 27.84,
-    "end": 28.0,
+    "start": 27.881,
+    "end": 28.051,
     "text": "were"
   },
   {
-    "start": 28.0,
-    "end": 28.4,
+    "start": 28.051,
+    "end": 28.401,
     "text": "honored"
   },
   {
-    "start": 28.4,
-    "end": 28.66,
+    "start": 28.601,
+    "end": 28.681,
     "text": "at"
   },
   {
-    "start": 28.66,
-    "end": 28.84,
+    "start": 28.701,
+    "end": 28.841,
     "text": "the"
   },
   {
-    "start": 28.84,
-    "end": 29.14,
+    "start": 29.002,
+    "end": 29.142,
     "text": "Ig"
   },
   {
-    "start": 29.14,
-    "end": 29.46,
+    "start": 29.282,
+    "end": 29.602,
     "text": "Nobel"
   },
   {
-    "start": 29.46,
-    "end": 29.88,
+    "start": 29.682,
+    "end": 30.002,
     "text": "Prize"
   },
   {
-    "start": 29.88,
-    "end": 30.28,
+    "start": 30.022,
+    "end": 30.402,
     "text": "awards"
   },
   {
-    "start": 30.28,
-    "end": 30.8,
+    "start": 30.422,
+    "end": 30.882,
     "text": "ceremony"
   },
   {
-    "start": 30.8,
-    "end": 31.14,
+    "start": 31.062,
+    "end": 31.142,
     "text": "in"
   },
   {
-    "start": 31.14,
-    "end": 31.52,
+    "start": 31.182,
+    "end": 31.642,
     "text": "Boston."
   },
   {
-    "start": 32.14,
-    "end": 32.72,
+    "start": 32.622,
+    "end": 32.762,
     "text": "The"
   },
   {
-    "start": 32.72,
-    "end": 33.18,
+    "start": 32.782,
+    "end": 33.322,
     "text": "ceremony,"
   },
   {
-    "start": 33.48,
-    "end": 33.74,
+    "start": 33.582,
+    "end": 33.762,
     "text": "which"
   },
   {
-    "start": 33.74,
-    "end": 33.92,
+    "start": 33.802,
+    "end": 33.982,
     "text": "took"
   },
   {
-    "start": 33.92,
-    "end": 34.26,
+    "start": 34.022,
+    "end": 34.342,
     "text": "place"
   },
   {
-    "start": 34.26,
-    "end": 34.46,
+    "start": 34.402,
+    "end": 34.482,
     "text": "at"
   },
   {
-    "start": 34.46,
-    "end": 34.78,
+    "start": 34.502,
+    "end": 34.862,
     "text": "Boston"
   },
   {
-    "start": 34.78,
-    "end": 35.48,
+    "start": 34.902,
+    "end": 35.542,
     "text": "University,"
   },
   {
-    "start": 36.0,
-    "end": 36.38,
+    "start": 35.982,
+    "end": 36.582,
     "text": "celebrates"
   },
   {
-    "start": 36.38,
-    "end": 37.12,
+    "start": 36.702,
+    "end": 37.362,
     "text": "“achievements"
   },
   {
-    "start": 37.12,
-    "end": 37.54,
+    "start": 37.422,
+    "end": 37.602,
     "text": "that"
   },
   {
-    "start": 37.54,
-    "end": 37.86,
+    "start": 37.662,
+    "end": 38.002,
     "text": "first"
   },
   {
-    "start": 37.86,
-    "end": 38.18,
+    "start": 38.082,
+    "end": 38.262,
     "text": "make"
   },
   {
-    "start": 38.18,
-    "end": 38.54,
+    "start": 38.282,
+    "end": 38.602,
     "text": "people"
   },
   {
-    "start": 38.54,
-    "end": 38.84,
+    "start": 38.642,
+    "end": 38.982,
     "text": "laugh,"
   },
   {
-    "start": 38.84,
-    "end": 39.46,
+    "start": 39.362,
+    "end": 39.482,
     "text": "and"
   },
   {
-    "start": 39.46,
-    "end": 39.72,
+    "start": 39.502,
+    "end": 39.722,
     "text": "then"
   },
   {
-    "start": 39.72,
-    "end": 40.12,
+    "start": 40.002,
+    "end": 40.202,
     "text": "make"
   },
   {
-    "start": 40.12,
-    "end": 40.36,
+    "start": 40.222,
+    "end": 40.362,
     "text": "them"
   },
   {
-    "start": 40.36,
-    "end": 40.68,
+    "start": 40.442,
+    "end": 40.722,
     "text": "think.”"
   },
   {
-    "start": 41.54,
-    "end": 41.8,
+    "start": 41.702,
+    "end": 41.822,
     "text": "As"
   },
   {
-    "start": 41.8,
-    "end": 41.96,
+    "start": 41.842,
+    "end": 41.982,
     "text": "has"
   },
   {
-    "start": 41.96,
-    "end": 42.22,
+    "start": 42.002,
+    "end": 42.322,
     "text": "become"
   },
   {
-    "start": 42.22,
-    "end": 42.68,
+    "start": 42.342,
+    "end": 42.782,
     "text": "tradition"
   },
   {
-    "start": 42.68,
-    "end": 43.02,
+    "start": 42.962,
+    "end": 43.042,
     "text": "at"
   },
   {
-    "start": 43.02,
-    "end": 43.18,
+    "start": 43.062,
+    "end": 43.182,
     "text": "the"
   },
   {
-    "start": 43.18,
-    "end": 43.68,
+    "start": 43.202,
+    "end": 43.702,
     "text": "irreverent"
   },
   {
-    "start": 43.68,
-    "end": 44.0,
+    "start": 43.742,
+    "end": 44.062,
     "text": "event,"
   },
   {
-    "start": 44.44,
-    "end": 44.5,
+    "start": 44.382,
+    "end": 44.522,
     "text": "the"
   },
   {
-    "start": 44.5,
-    "end": 45.02,
+    "start": 44.602,
+    "end": 45.122,
     "text": "in-person"
   },
   {
-    "start": 45.02,
-    "end": 45.52,
+    "start": 45.242,
+    "end": 45.642,
     "text": "audience"
   },
   {
-    "start": 45.52,
-    "end": 45.98,
+    "start": 45.702,
+    "end": 46.002,
     "text": "honors"
   },
   {
-    "start": 45.98,
-    "end": 46.14,
+    "start": 46.022,
+    "end": 46.142,
     "text": "the"
   },
   {
-    "start": 46.14,
-    "end": 46.36,
+    "start": 46.142,
+    "end": 46.502,
     "text": "winners"
   },
   {
-    "start": 46.36,
-    "end": 46.7,
+    "start": 46.582,
+    "end": 46.742,
     "text": "by"
   },
   {
-    "start": 46.7,
-    "end": 47.08,
+    "start": 46.782,
+    "end": 47.202,
     "text": "making"
   },
   {
-    "start": 47.08,
-    "end": 47.36,
+    "start": 47.282,
+    "end": 47.402,
     "text": "and"
   },
   {
-    "start": 47.36,
-    "end": 47.72,
+    "start": 47.422,
+    "end": 47.822,
     "text": "throwing"
   },
   {
-    "start": 47.72,
-    "end": 48.22,
+    "start": 47.942,
+    "end": 48.283,
     "text": "paper"
   },
   {
-    "start": 48.22,
-    "end": 48.82,
+    "start": 48.363,
+    "end": 48.983,
     "text": "airplanes."
   },
   {
-    "start": 48.82,
-    "end": 49.94,
+    "start": 50.183,
+    "end": 50.183,
     "text": "[…]"
   },
   {
-    "start": 49.94,
-    "end": 50.26,
+    "start": 50.183,
+    "end": 50.303,
     "text": "The"
   },
   {
-    "start": 50.26,
-    "end": 50.64,
+    "start": 50.303,
+    "end": 50.823,
     "text": "prizes"
   },
   {
-    "start": 50.64,
-    "end": 51.04,
+    "start": 50.943,
+    "end": 51.093,
     "text": "were"
   },
   {
-    "start": 51.04,
-    "end": 51.52,
+    "start": 51.093,
+    "end": 51.623,
     "text": "presented"
   },
   {
-    "start": 51.52,
-    "end": 51.82,
+    "start": 51.703,
+    "end": 51.843,
     "text": "by"
   },
   {
-    "start": 51.82,
-    "end": 52.16,
+    "start": 51.903,
+    "end": 52.343,
     "text": "genuine"
   },
   {
-    "start": 52.16,
-    "end": 52.62,
+    "start": 52.383,
+    "end": 52.723,
     "text": "Nobel"
   },
   {
-    "start": 52.62,
-    "end": 53.08,
+    "start": 52.803,
+    "end": 53.163,
     "text": "winners."
   },
   {
-    "start": 53.8,
-    "end": 54.06,
+    "start": 53.983,
+    "end": 54.083,
     "text": "As"
   },
   {
-    "start": 54.06,
-    "end": 54.2,
+    "start": 54.083,
+    "end": 54.283,
     "text": "well"
   },
   {
-    "start": 54.2,
-    "end": 54.4,
+    "start": 54.303,
+    "end": 54.403,
     "text": "as"
   },
   {
-    "start": 54.4,
-    "end": 54.48,
+    "start": 54.403,
+    "end": 54.523,
     "text": "the"
   },
   {
-    "start": 54.48,
-    "end": 54.8,
+    "start": 54.523,
+    "end": 55.043,
     "text": "previously"
   },
   {
-    "start": 54.8,
-    "end": 55.48,
+    "start": 55.063,
+    "end": 55.523,
     "text": "mentioned"
   },
   {
-    "start": 55.48,
-    "end": 55.74,
+    "start": 55.583,
+    "end": 55.783,
     "text": "cow"
   },
   {
-    "start": 55.74,
-    "end": 56.26,
+    "start": 55.863,
+    "end": 56.403,
     "text": "painters"
   },
   {
-    "start": 56.26,
-    "end": 56.64,
+    "start": 56.483,
+    "end": 56.623,
     "text": "and"
   },
   {
-    "start": 56.64,
-    "end": 56.86,
+    "start": 56.683,
+    "end": 57.003,
     "text": "lizard"
   },
   {
-    "start": 56.86,
-    "end": 57.6,
+    "start": 57.023,
+    "end": 57.543,
     "text": "feeders,"
   },
   {
-    "start": 58.06,
-    "end": 58.24,
+    "start": 58.083,
+    "end": 58.283,
     "text": "other"
   },
   {
-    "start": 58.24,
-    "end": 58.5,
+    "start": 58.283,
+    "end": 58.603,
     "text": "winners"
   },
   {
-    "start": 58.5,
-    "end": 59.04,
+    "start": 58.703,
+    "end": 59.143,
     "text": "included"
   },
   {
-    "start": 59.04,
-    "end": 59.22,
+    "start": 59.183,
+    "end": 59.243,
     "text": "a"
   },
   {
-    "start": 59.22,
-    "end": 59.7,
+    "start": 59.263,
+    "end": 59.883,
     "text": "scientist"
   },
   {
-    "start": 59.7,
-    "end": 60.3,
+    "start": 60.203,
+    "end": 60.323,
     "text": "who"
   },
   {
-    "start": 60.3,
-    "end": 60.46,
+    "start": 60.343,
+    "end": 60.463,
     "text": "was"
   },
   {
-    "start": 60.46,
-    "end": 60.82,
+    "start": 60.483,
+    "end": 60.903,
     "text": "awarded"
   },
   {
-    "start": 60.82,
-    "end": 61.02,
+    "start": 60.923,
+    "end": 61.043,
     "text": "the"
   },
   {
-    "start": 61.02,
-    "end": 61.32,
+    "start": 61.063,
+    "end": 61.563,
     "text": "literature"
   },
   {
-    "start": 61.32,
-    "end": 61.9,
+    "start": 61.583,
+    "end": 61.963,
     "text": "prize"
   },
   {
-    "start": 61.9,
-    "end": 62.44,
+    "start": 62.343,
+    "end": 62.483,
     "text": "for"
   },
   {
-    "start": 62.44,
-    "end": 62.92,
+    "start": 62.523,
+    "end": 63.083,
     "text": "recording"
   },
   {
-    "start": 62.92,
-    "end": 63.34,
+    "start": 63.223,
+    "end": 63.363,
     "text": "and"
   },
   {
-    "start": 63.34,
-    "end": 64.08,
+    "start": 63.443,
+    "end": 64.103,
     "text": "analyzing"
   },
   {
-    "start": 64.08,
-    "end": 64.28,
+    "start": 64.183,
+    "end": 64.303,
     "text": "the"
   },
   {
-    "start": 64.28,
-    "end": 64.54,
+    "start": 64.323,
+    "end": 64.683,
     "text": "growth"
   },
   {
-    "start": 64.54,
-    "end": 64.86,
+    "start": 64.803,
+    "end": 64.883,
     "text": "of"
   },
   {
-    "start": 64.86,
-    "end": 65.0,
+    "start": 64.943,
+    "end": 65.043,
     "text": "one"
   },
   {
-    "start": 65.0,
-    "end": 65.12,
+    "start": 65.043,
+    "end": 65.143,
     "text": "of"
   },
   {
-    "start": 65.12,
-    "end": 65.28,
+    "start": 65.143,
+    "end": 65.303,
     "text": "his"
   },
   {
-    "start": 65.28,
-    "end": 66.02,
+    "start": 65.323,
+    "end": 65.983,
     "text": "fingernails"
   },
   {
-    "start": 66.02,
-    "end": 66.34,
+    "start": 66.223,
+    "end": 66.363,
     "text": "for"
   },
   {
-    "start": 66.34,
-    "end": 66.9,
+    "start": 66.383,
+    "end": 67.103,
     "text": "thirty-five"
   },
   {
-    "start": 66.9,
-    "end": 67.54,
+    "start": 67.123,
+    "end": 67.503,
     "text": "years,"
   },
   {
-    "start": 68.08,
-    "end": 68.22,
+    "start": 68.104,
+    "end": 68.224,
     "text": "and"
   },
   {
-    "start": 68.22,
-    "end": 68.3,
+    "start": 68.244,
+    "end": 68.304,
     "text": "a"
   },
   {
-    "start": 68.3,
-    "end": 68.62,
+    "start": 68.344,
+    "end": 68.604,
     "text": "team"
   },
   {
-    "start": 68.62,
-    "end": 69.06,
+    "start": 68.944,
+    "end": 69.084,
     "text": "who"
   },
   {
-    "start": 69.06,
-    "end": 69.22,
+    "start": 69.104,
+    "end": 69.244,
     "text": "won"
   },
   {
-    "start": 69.22,
-    "end": 69.4,
+    "start": 69.284,
+    "end": 69.384,
     "text": "the"
   },
   {
-    "start": 69.4,
-    "end": 69.8,
+    "start": 69.384,
+    "end": 70.104,
     "text": "pediatrics"
   },
   {
-    "start": 69.8,
-    "end": 70.48,
+    "start": 70.124,
+    "end": 70.484,
     "text": "prize"
   },
   {
-    "start": 70.48,
-    "end": 70.94,
+    "start": 70.864,
+    "end": 70.984,
     "text": "for"
   },
   {
-    "start": 70.94,
-    "end": 71.12,
+    "start": 71.004,
+    "end": 71.224,
     "text": "their"
   },
   {
-    "start": 71.12,
-    "end": 71.52,
+    "start": 71.244,
+    "end": 71.504,
     "text": "work"
   },
   {
-    "start": 71.52,
-    "end": 71.86,
+    "start": 71.664,
+    "end": 71.944,
     "text": "looking"
   },
   {
-    "start": 71.86,
-    "end": 72.12,
+    "start": 71.964,
+    "end": 72.144,
     "text": "into"
   },
   {
-    "start": 72.12,
-    "end": 72.26,
+    "start": 72.144,
+    "end": 72.264,
     "text": "the"
   },
   {
-    "start": 72.26,
-    "end": 72.84,
+    "start": 72.304,
+    "end": 73.004,
     "text": "experience"
   },
   {
-    "start": 72.84,
-    "end": 73.2,
+    "start": 73.124,
+    "end": 73.204,
     "text": "of"
   },
   {
-    "start": 73.2,
-    "end": 73.28,
+    "start": 73.224,
+    "end": 73.284,
     "text": "a"
   },
   {
-    "start": 73.28,
-    "end": 73.62,
+    "start": 73.324,
+    "end": 73.764,
     "text": "nursing"
   },
   {
-    "start": 73.62,
-    "end": 74.14,
+    "start": 73.804,
+    "end": 74.184,
     "text": "baby"
   },
   {
-    "start": 74.14,
-    "end": 74.62,
+    "start": 74.524,
+    "end": 74.724,
     "text": "whose"
   },
   {
-    "start": 74.62,
-    "end": 75.0,
+    "start": 74.744,
+    "end": 75.044,
     "text": "mother"
   },
   {
-    "start": 75.0,
-    "end": 75.56,
+    "start": 75.344,
+    "end": 75.604,
     "text": "eats"
   },
   {
-    "start": 75.56,
-    "end": 76.02,
+    "start": 75.664,
+    "end": 76.144,
     "text": "garlic."
   },
   {
-    "start": 76.02,
-    "end": 77.16,
+    "start": 77.444,
+    "end": 77.444,
     "text": "[…]"
   },
   {
-    "start": 77.16,
-    "end": 77.58,
+    "start": 77.444,
+    "end": 77.664,
     "text": "Other"
   },
   {
-    "start": 77.58,
-    "end": 77.94,
+    "start": 77.664,
+    "end": 77.964,
     "text": "prize"
   },
   {
-    "start": 77.94,
-    "end": 78.24,
+    "start": 78.004,
+    "end": 78.364,
     "text": "winners"
   },
   {
-    "start": 78.24,
-    "end": 78.84,
+    "start": 78.524,
+    "end": 78.964,
     "text": "included"
   },
   {
-    "start": 78.84,
-    "end": 79.18,
+    "start": 79.004,
+    "end": 79.244,
     "text": "four"
   },
   {
-    "start": 79.18,
-    "end": 79.76,
+    "start": 79.264,
+    "end": 80.144,
     "text": "scientists,"
   },
   {
-    "start": 79.76,
-    "end": 80.66,
+    "start": 80.564,
+    "end": 80.704,
     "text": "who"
   },
   {
-    "start": 80.66,
-    "end": 81.08,
+    "start": 80.744,
+    "end": 81.184,
     "text": "tested"
   },
   {
-    "start": 81.08,
-    "end": 81.28,
+    "start": 81.204,
+    "end": 81.324,
     "text": "the"
   },
   {
-    "start": 81.28,
-    "end": 81.58,
+    "start": 81.344,
+    "end": 81.764,
     "text": "popular"
   },
   {
-    "start": 81.58,
-    "end": 82.16,
+    "start": 81.804,
+    "end": 82.184,
     "text": "theory"
   },
   {
-    "start": 82.16,
-    "end": 82.6,
+    "start": 82.504,
+    "end": 82.644,
     "text": "that"
   },
   {
-    "start": 82.6,
-    "end": 82.94,
+    "start": 82.664,
+    "end": 83.044,
     "text": "drinking"
   },
   {
-    "start": 82.94,
-    "end": 83.36,
+    "start": 83.204,
+    "end": 83.664,
     "text": "alcohol"
   },
   {
-    "start": 83.36,
-    "end": 84.08,
+    "start": 83.964,
+    "end": 84.104,
     "text": "can"
   },
   {
-    "start": 84.08,
-    "end": 84.52,
+    "start": 84.144,
+    "end": 84.584,
     "text": "improve"
   },
   {
-    "start": 84.52,
-    "end": 85.02,
+    "start": 84.664,
+    "end": 85.044,
     "text": "people’s"
   },
   {
-    "start": 85.02,
-    "end": 85.46,
+    "start": 85.044,
+    "end": 85.524,
     "text": "ability"
   },
   {
-    "start": 85.46,
-    "end": 85.7,
+    "start": 85.624,
+    "end": 85.744,
     "text": "to"
   },
   {
-    "start": 85.7,
-    "end": 86.18,
+    "start": 85.764,
+    "end": 86.344,
     "text": "communicate"
   },
   {
-    "start": 86.18,
-    "end": 86.44,
+    "start": 86.364,
+    "end": 86.464,
     "text": "in"
   },
   {
-    "start": 86.44,
-    "end": 86.54,
+    "start": 86.464,
+    "end": 86.524,
     "text": "a"
   },
   {
-    "start": 86.54,
-    "end": 86.72,
+    "start": 86.524,
+    "end": 86.845,
     "text": "foreign"
   },
   {
-    "start": 86.72,
-    "end": 87.38,
+    "start": 86.845,
+    "end": 87.345,
     "text": "language,"
   },
   {
-    "start": 87.84,
-    "end": 88.16,
+    "start": 88.005,
+    "end": 88.225,
     "text": "while"
   },
   {
-    "start": 88.16,
-    "end": 88.48,
+    "start": 88.265,
+    "end": 88.565,
     "text": "another"
   },
   {
-    "start": 88.48,
-    "end": 88.78,
+    "start": 88.565,
+    "end": 88.845,
     "text": "pair"
   },
   {
-    "start": 88.78,
-    "end": 89.35,
+    "start": 89.225,
+    "end": 89.745,
     "text": "analyzed"
   },
   {
-    "start": 89.35,
-    "end": 89.93,
+    "start": 89.785,
+    "end": 89.905,
     "text": "the"
   },
   {
-    "start": 89.93,
-    "end": 90.5,
+    "start": 89.905,
+    "end": 90.545,
     "text": "less-explored"
   },
   {
-    "start": 90.5,
-    "end": 90.86,
+    "start": 90.605,
+    "end": 91.005,
     "text": "avenue"
   },
   {
-    "start": 90.86,
-    "end": 91.42,
+    "start": 91.385,
+    "end": 91.465,
     "text": "of"
   },
   {
-    "start": 91.42,
-    "end": 91.7,
+    "start": 91.545,
+    "end": 91.725,
     "text": "“how"
   },
   {
-    "start": 91.7,
-    "end": 92.5,
+    "start": 91.865,
+    "end": 92.625,
     "text": "foul-smelling"
   },
   {
-    "start": 92.5,
-    "end": 92.84,
+    "start": 92.685,
+    "end": 93.105,
     "text": "shoes"
   },
   {
-    "start": 92.84,
-    "end": 93.68,
+    "start": 93.485,
+    "end": 93.945,
     "text": "affects"
   },
   {
-    "start": 93.68,
-    "end": 94.06,
+    "start": 93.985,
+    "end": 94.085,
     "text": "the"
   },
   {
-    "start": 94.06,
-    "end": 94.22,
+    "start": 94.085,
+    "end": 94.265,
     "text": "good"
   },
   {
-    "start": 94.22,
-    "end": 94.78,
+    "start": 94.285,
+    "end": 94.925,
     "text": "experience"
   },
   {
-    "start": 94.78,
-    "end": 95.12,
+    "start": 95.065,
+    "end": 95.145,
     "text": "of"
   },
   {
-    "start": 95.12,
-    "end": 95.42,
+    "start": 95.245,
+    "end": 95.505,
     "text": "using"
   },
   {
-    "start": 95.42,
-    "end": 95.58,
+    "start": 95.505,
+    "end": 95.565,
     "text": "a"
   },
   {
-    "start": 95.58,
-    "end": 95.96,
+    "start": 95.565,
+    "end": 96.045,
     "text": "shoe-rack”"
   },
   {
-    "start": 95.96,
-    "end": 96.52,
+    "start": 96.425,
+    "end": 96.565,
     "text": "from"
   },
   {
-    "start": 96.52,
-    "end": 96.64,
+    "start": 96.605,
+    "end": 96.685,
     "text": "an"
   },
   {
-    "start": 96.64,
-    "end": 97.14,
+    "start": 96.765,
+    "end": 97.325,
     "text": "engineering"
   },
   {
-    "start": 97.14,
-    "end": 97.64,
+    "start": 97.365,
+    "end": 97.765,
     "text": "design"
   },
   {
-    "start": 97.64,
-    "end": 98.44,
+    "start": 97.845,
+    "end": 98.565,
     "text": "perspective."
   },
   {
-    "start": 98.44,
-    "end": 99.44,
+    "start": 99.665,
+    "end": 99.665,
     "text": "[…]"
   },
   {
-    "start": 99.44,
-    "end": 99.78,
+    "start": 99.665,
+    "end": 99.805,
     "text": "For"
   },
   {
-    "start": 99.78,
-    "end": 100.14,
+    "start": 99.825,
+    "end": 100.185,
     "text": "Carly"
   },
   {
-    "start": 100.14,
-    "end": 100.44,
+    "start": 100.205,
+    "end": 100.545,
     "text": "York,"
   },
   {
-    "start": 100.88,
-    "end": 101.32,
+    "start": 100.885,
+    "end": 101.445,
     "text": "associate"
   },
   {
-    "start": 101.32,
-    "end": 101.84,
+    "start": 101.465,
+    "end": 101.965,
     "text": "professor"
   },
   {
-    "start": 101.84,
-    "end": 102.08,
+    "start": 102.005,
+    "end": 102.085,
     "text": "of"
   },
   {
-    "start": 102.08,
-    "end": 102.54,
+    "start": 102.105,
+    "end": 102.665,
     "text": "biology"
   },
   {
-    "start": 102.54,
-    "end": 102.98,
+    "start": 102.905,
+    "end": 103.005,
     "text": "at"
   },
   {
-    "start": 102.98,
-    "end": 103.74,
+    "start": 103.025,
+    "end": 103.805,
     "text": "Lenoir-Rhyne"
   },
   {
-    "start": 103.74,
-    "end": 104.48,
+    "start": 103.865,
+    "end": 104.585,
     "text": "University,"
   },
   {
-    "start": 104.48,
-    "end": 105.16,
+    "start": 105.065,
+    "end": 105.185,
     "text": "who"
   },
   {
-    "start": 105.16,
-    "end": 105.3,
+    "start": 105.185,
+    "end": 105.325,
     "text": "was"
   },
   {
-    "start": 105.3,
-    "end": 105.44,
+    "start": 105.345,
+    "end": 105.505,
     "text": "not"
   },
   {
-    "start": 105.44,
-    "end": 105.92,
+    "start": 105.565,
+    "end": 105.965,
     "text": "involved"
   },
   {
-    "start": 105.92,
-    "end": 106.06,
+    "start": 105.985,
+    "end": 106.065,
     "text": "in"
   },
   {
-    "start": 106.06,
-    "end": 106.16,
+    "start": 106.065,
+    "end": 106.186,
     "text": "the"
   },
   {
-    "start": 106.16,
-    "end": 106.56,
+    "start": 106.206,
+    "end": 106.666,
     "text": "awards,"
   },
   {
-    "start": 107.16,
-    "end": 107.26,
+    "start": 107.126,
+    "end": 107.306,
     "text": "this"
   },
   {
-    "start": 107.26,
-    "end": 107.66,
+    "start": 107.346,
+    "end": 107.626,
     "text": "year’s"
   },
   {
-    "start": 107.66,
-    "end": 107.9,
+    "start": 107.646,
+    "end": 108.026,
     "text": "winners"
   },
   {
-    "start": 107.9,
-    "end": 108.54,
+    "start": 108.246,
+    "end": 108.686,
     "text": "deliver"
   },
   {
-    "start": 108.54,
-    "end": 109.12,
+    "start": 109.086,
+    "end": 109.166,
     "text": "on"
   },
   {
-    "start": 109.12,
-    "end": 109.3,
+    "start": 109.186,
+    "end": 109.366,
     "text": "their"
   },
   {
-    "start": 109.3,
-    "end": 109.54,
+    "start": 109.446,
+    "end": 109.586,
     "text": "aim"
   },
   {
-    "start": 109.54,
-    "end": 109.68,
+    "start": 109.646,
+    "end": 109.726,
     "text": "of"
   },
   {
-    "start": 109.68,
-    "end": 109.98,
+    "start": 109.766,
+    "end": 110.106,
     "text": "making"
   },
   {
-    "start": 109.98,
-    "end": 110.4,
+    "start": 110.146,
+    "end": 110.466,
     "text": "people"
   },
   {
-    "start": 110.4,
-    "end": 110.68,
+    "start": 110.506,
+    "end": 110.806,
     "text": "laugh"
   },
   {
-    "start": 110.68,
-    "end": 111.02,
+    "start": 110.926,
+    "end": 111.046,
     "text": "and"
   },
   {
-    "start": 111.02,
-    "end": 111.22,
+    "start": 111.066,
+    "end": 111.246,
     "text": "then"
   },
   {
-    "start": 111.22,
-    "end": 111.74,
+    "start": 111.446,
+    "end": 111.706,
     "text": "think."
   },
   {
-    "start": 112.58,
-    "end": 113.0,
+    "start": 112.646,
+    "end": 112.986,
     "text": "“Beneath"
   },
   {
-    "start": 113.0,
-    "end": 113.3,
+    "start": 113.106,
+    "end": 113.346,
     "text": "every"
   },
   {
-    "start": 113.3,
-    "end": 113.98,
+    "start": 113.406,
+    "end": 114.106,
     "text": "experiment"
   },
   {
-    "start": 113.98,
-    "end": 114.42,
+    "start": 114.346,
+    "end": 114.506,
     "text": "that"
   },
   {
-    "start": 114.42,
-    "end": 114.88,
+    "start": 114.566,
+    "end": 114.946,
     "text": "sounds"
   },
   {
-    "start": 114.88,
-    "end": 115.28,
+    "start": 114.986,
+    "end": 115.386,
     "text": "absurd"
   },
   {
-    "start": 115.28,
-    "end": 115.46,
+    "start": 115.426,
+    "end": 115.506,
     "text": "on"
   },
   {
-    "start": 115.46,
-    "end": 115.58,
+    "start": 115.506,
+    "end": 115.626,
     "text": "the"
   },
   {
-    "start": 115.58,
-    "end": 116.08,
+    "start": 115.646,
+    "end": 116.206,
     "text": "surface"
   },
   {
-    "start": 116.08,
-    "end": 116.78,
+    "start": 116.646,
+    "end": 116.926,
     "text": "lies"
   },
   {
-    "start": 116.78,
-    "end": 117.2,
+    "start": 117.006,
+    "end": 117.306,
     "text": "real"
   },
   {
-    "start": 117.2,
-    "end": 117.78,
+    "start": 117.426,
+    "end": 117.966,
     "text": "insight"
   },
   {
-    "start": 117.78,
-    "end": 118.36,
+    "start": 118.106,
+    "end": 118.486,
     "text": "waiting"
   },
   {
-    "start": 118.36,
-    "end": 118.6,
+    "start": 118.526,
+    "end": 118.626,
     "text": "to"
   },
   {
-    "start": 118.6,
-    "end": 118.72,
+    "start": 118.626,
+    "end": 118.746,
     "text": "be"
   },
   {
-    "start": 118.72,
-    "end": 119.2,
+    "start": 118.786,
+    "end": 119.366,
     "text": "uncovered,”"
   },
   {
-    "start": 119.64,
-    "end": 119.82,
+    "start": 119.626,
+    "end": 119.826,
     "text": "said"
   },
   {
-    "start": 119.82,
-    "end": 120.04,
+    "start": 119.846,
+    "end": 120.146,
     "text": "York,"
   },
   {
-    "start": 120.64,
-    "end": 120.78,
+    "start": 120.666,
+    "end": 120.866,
     "text": "whose"
   },
   {
-    "start": 120.78,
-    "end": 120.98,
+    "start": 120.886,
+    "end": 121.066,
     "text": "book"
   },
   {
-    "start": 120.98,
-    "end": 121.46,
+    "start": 121.126,
+    "end": 121.586,
     "text": "explains"
   },
   {
-    "start": 121.46,
-    "end": 121.68,
+    "start": 121.606,
+    "end": 121.726,
     "text": "the"
   },
   {
-    "start": 121.68,
-    "end": 122.2,
+    "start": 121.746,
+    "end": 122.306,
     "text": "importance"
   },
   {
-    "start": 122.2,
-    "end": 122.42,
+    "start": 122.346,
+    "end": 122.446,
     "text": "of"
   },
   {
-    "start": 122.42,
-    "end": 123.08,
+    "start": 122.486,
+    "end": 123.246,
     "text": "curiosity"
   },
   {
-    "start": 123.08,
-    "end": 123.74,
+    "start": 123.666,
+    "end": 123.746,
     "text": "as"
   },
   {
-    "start": 123.74,
-    "end": 123.82,
+    "start": 123.786,
+    "end": 123.846,
     "text": "a"
   },
   {
-    "start": 123.82,
-    "end": 124.24,
+    "start": 123.866,
+    "end": 124.326,
     "text": "driver"
   },
   {
-    "start": 124.24,
-    "end": 124.5,
+    "start": 124.426,
+    "end": 124.526,
     "text": "of"
   },
   {
-    "start": 124.5,
-    "end": 124.94,
+    "start": 124.546,
+    "end": 125.186,
     "text": "scientific"
   },
   {
-    "start": 124.94,
-    "end": 125.64,
+    "start": 125.226,
+    "end": 125.807,
     "text": "progress."
   },
   {
-    "start": 126.12,
-    "end": 126.82,
+    "start": 126.707,
+    "end": 126.847,
     "text": "“But"
   },
   {
-    "start": 126.82,
-    "end": 126.98,
+    "start": 126.907,
+    "end": 127.007,
     "text": "if"
   },
   {
-    "start": 126.98,
-    "end": 127.12,
+    "start": 127.027,
+    "end": 127.147,
     "text": "the"
   },
   {
-    "start": 127.12,
-    "end": 127.46,
+    "start": 127.167,
+    "end": 127.567,
     "text": "value"
   },
   {
-    "start": 127.46,
-    "end": 127.66,
+    "start": 127.607,
+    "end": 127.707,
     "text": "of"
   },
   {
-    "start": 127.66,
-    "end": 127.8,
+    "start": 127.707,
+    "end": 127.887,
     "text": "this"
   },
   {
-    "start": 127.8,
-    "end": 128.34,
+    "start": 127.927,
+    "end": 128.467,
     "text": "research"
   },
   {
-    "start": 128.34,
-    "end": 128.72,
+    "start": 128.547,
+    "end": 128.747,
     "text": "isn’t"
   },
   {
-    "start": 128.72,
-    "end": 129.3,
+    "start": 128.767,
+    "end": 129.387,
     "text": "immediately"
   },
   {
-    "start": 129.3,
-    "end": 129.76,
+    "start": 129.507,
+    "end": 129.907,
     "text": "obvious"
   },
   {
-    "start": 129.76,
-    "end": 130.06,
+    "start": 129.927,
+    "end": 130.087,
     "text": "to"
   },
   {
-    "start": 130.06,
-    "end": 130.36,
+    "start": 130.147,
+    "end": 130.307,
     "text": "you,"
   },
   {
-    "start": 130.76,
-    "end": 131.04,
+    "start": 130.767,
+    "end": 131.167,
     "text": "consider"
   },
   {
-    "start": 131.04,
-    "end": 131.36,
+    "start": 131.167,
+    "end": 131.447,
     "text": "this:"
   },
   {
-    "start": 132.26,
-    "end": 132.68,
+    "start": 132.387,
+    "end": 132.727,
     "text": "Roughly"
   },
   {
-    "start": 132.68,
-    "end": 133.0,
+    "start": 132.747,
+    "end": 133.087,
     "text": "half"
   },
   {
-    "start": 133.0,
-    "end": 133.32,
+    "start": 133.267,
+    "end": 133.347,
     "text": "of"
   },
   {
-    "start": 133.32,
-    "end": 133.62,
+    "start": 133.547,
+    "end": 133.707,
     "text": "all"
   },
   {
-    "start": 133.62,
-    "end": 134.18,
+    "start": 133.847,
+    "end": 134.247,
     "text": "economic"
   },
   {
-    "start": 134.18,
-    "end": 134.44,
+    "start": 134.267,
+    "end": 134.507,
     "text": "growth"
   },
   {
-    "start": 134.44,
-    "end": 134.6,
+    "start": 134.527,
+    "end": 134.607,
     "text": "in"
   },
   {
-    "start": 134.6,
-    "end": 134.7,
+    "start": 134.607,
+    "end": 134.707,
     "text": "the"
   },
   {
-    "start": 134.7,
-    "end": 135.0,
+    "start": 134.787,
+    "end": 135.147,
     "text": "US"
   },
   {
-    "start": 135.0,
-    "end": 135.72,
+    "start": 135.627,
+    "end": 135.767,
     "text": "can"
   },
   {
-    "start": 135.72,
-    "end": 135.86,
+    "start": 135.787,
+    "end": 135.887,
     "text": "be"
   },
   {
-    "start": 135.86,
-    "end": 136.12,
+    "start": 135.927,
+    "end": 136.267,
     "text": "traced"
   },
   {
-    "start": 136.12,
-    "end": 136.46,
+    "start": 136.307,
+    "end": 136.547,
     "text": "back"
   },
   {
-    "start": 136.46,
-    "end": 136.72,
+    "start": 136.647,
+    "end": 136.767,
     "text": "to"
   },
   {
-    "start": 136.72,
-    "end": 137.42,
+    "start": 136.787,
+    "end": 137.607,
     "text": "scientists"
   },
   {
-    "start": 137.42,
-    "end": 137.94,
+    "start": 137.767,
+    "end": 138.067,
     "text": "driven"
   },
   {
-    "start": 137.94,
-    "end": 138.5,
+    "start": 138.147,
+    "end": 138.567,
     "text": "purely"
   },
   {
-    "start": 138.5,
-    "end": 138.96,
+    "start": 138.847,
+    "end": 138.987,
     "text": "by"
   },
   {
-    "start": 138.96,
-    "end": 139.5,
+    "start": 139.027,
+    "end": 139.747,
     "text": "curiosity,”"
   },
   {
-    "start": 140.02,
-    "end": 140.26,
+    "start": 140.147,
+    "end": 140.267,
     "text": "she"
   },
   {
-    "start": 140.26,
-    "end": 140.5,
+    "start": 140.307,
+    "end": 140.587,
     "text": "added."
   },
   {
-    "start": 141.74,
-    "end": 142.16,
+    "start": 141.847,
+    "end": 142.307,
     "text": "“Basic,"
   },
   {
-    "start": 142.16,
-    "end": 143.4,
+    "start": 142.567,
+    "end": 143.467,
     "text": "curiosity-led"
   },
   {
-    "start": 143.4,
-    "end": 143.92,
+    "start": 143.507,
+    "end": 144.147,
     "text": "research"
   },
   {
-    "start": 143.92,
-    "end": 144.58,
+    "start": 144.487,
+    "end": 144.627,
     "text": "has"
   },
   {
-    "start": 144.58,
-    "end": 144.9,
+    "start": 144.688,
+    "end": 145.008,
     "text": "paved"
   },
   {
-    "start": 144.9,
-    "end": 145.1,
+    "start": 145.028,
+    "end": 145.148,
     "text": "the"
   },
   {
-    "start": 145.1,
-    "end": 145.3,
+    "start": 145.148,
+    "end": 145.348,
     "text": "way"
   },
   {
-    "start": 145.3,
-    "end": 145.52,
+    "start": 145.428,
+    "end": 145.568,
     "text": "for"
   },
   {
-    "start": 145.52,
-    "end": 145.7,
+    "start": 145.588,
+    "end": 145.768,
     "text": "some"
   },
   {
-    "start": 145.7,
-    "end": 145.84,
+    "start": 145.768,
+    "end": 145.868,
     "text": "of"
   },
   {
-    "start": 145.84,
-    "end": 145.94,
+    "start": 145.868,
+    "end": 145.988,
     "text": "the"
   },
   {
-    "start": 145.94,
-    "end": 146.18,
+    "start": 146.008,
+    "end": 146.248,
     "text": "most"
   },
   {
-    "start": 146.18,
-    "end": 146.92,
+    "start": 146.288,
+    "end": 147.108,
     "text": "transformative"
   },
   {
-    "start": 146.92,
-    "end": 147.48,
+    "start": 147.188,
+    "end": 147.628,
     "text": "medical"
   },
   {
-    "start": 147.48,
-    "end": 147.82,
+    "start": 147.748,
+    "end": 147.868,
     "text": "and"
   },
   {
-    "start": 147.82,
-    "end": 148.46,
+    "start": 147.908,
+    "end": 148.608,
     "text": "technological"
   },
   {
-    "start": 148.46,
-    "end": 149.36,
+    "start": 148.648,
+    "end": 149.348,
     "text": "breakthroughs"
   },
   {
-    "start": 149.36,
-    "end": 149.52,
+    "start": 149.428,
+    "end": 149.508,
     "text": "of"
   },
   {
-    "start": 149.52,
-    "end": 149.6,
+    "start": 149.528,
+    "end": 149.628,
     "text": "the"
   },
   {
-    "start": 149.6,
-    "end": 149.84,
+    "start": 149.648,
+    "end": 149.988,
     "text": "past"
   },
   {
-    "start": 149.84,
-    "end": 150.5,
+    "start": 150.068,
+    "end": 150.608,
     "text": "century,”"
   },
   {
-    "start": 150.9,
-    "end": 151.1,
+    "start": 150.908,
+    "end": 151.088,
     "text": "said"
   },
   {
-    "start": 151.1,
-    "end": 151.32,
+    "start": 151.128,
+    "end": 151.428,
     "text": "York,"
   },
   {
-    "start": 152.08,
-    "end": 152.2,
+    "start": 152.088,
+    "end": 152.228,
     "text": "who"
   },
   {
-    "start": 152.2,
-    "end": 152.58,
+    "start": 152.268,
+    "end": 152.668,
     "text": "cited"
   },
   {
-    "start": 152.58,
-    "end": 152.8,
+    "start": 152.688,
+    "end": 152.828,
     "text": "the"
   },
   {
-    "start": 152.8,
-    "end": 153.3,
+    "start": 152.868,
+    "end": 153.408,
     "text": "example"
   },
   {
-    "start": 153.3,
-    "end": 153.84,
+    "start": 153.788,
+    "end": 153.868,
     "text": "of"
   },
   {
-    "start": 153.84,
-    "end": 154.02,
+    "start": 153.908,
+    "end": 154.068,
     "text": "how"
   },
   {
-    "start": 154.02,
-    "end": 154.26,
+    "start": 154.108,
+    "end": 154.328,
     "text": "some"
   },
   {
-    "start": 154.26,
-    "end": 154.88,
+    "start": 154.348,
+    "end": 154.988,
     "text": "technology"
   },
   {
-    "start": 154.88,
-    "end": 155.44,
+    "start": 155.248,
+    "end": 155.468,
     "text": "used"
   },
   {
-    "start": 155.44,
-    "end": 155.66,
+    "start": 155.568,
+    "end": 155.648,
     "text": "on"
   },
   {
-    "start": 155.66,
-    "end": 156.06,
+    "start": 155.688,
+    "end": 156.088,
     "text": "DNA"
   },
   {
-    "start": 156.06,
-    "end": 156.84,
+    "start": 156.708,
+    "end": 156.928,
     "text": "grew"
   },
   {
-    "start": 156.84,
-    "end": 157.18,
+    "start": 157.008,
+    "end": 157.168,
     "text": "out"
   },
   {
-    "start": 157.18,
-    "end": 157.32,
+    "start": 157.248,
+    "end": 157.328,
     "text": "of"
   },
   {
-    "start": 157.32,
-    "end": 157.76,
+    "start": 157.388,
+    "end": 157.988,
     "text": "research"
   },
   {
-    "start": 157.76,
-    "end": 158.12,
+    "start": 158.048,
+    "end": 158.148,
     "text": "on"
   },
   {
-    "start": 158.12,
-    "end": 158.32,
+    "start": 158.188,
+    "end": 158.368,
     "text": "how"
   },
   {
-    "start": 158.32,
-    "end": 158.76,
+    "start": 158.408,
+    "end": 159.008,
     "text": "bacteria"
   },
   {
-    "start": 158.76,
-    "end": 159.38,
+    "start": 159.108,
+    "end": 159.568,
     "text": "survive"
   },
   {
-    "start": 159.38,
-    "end": 160.0,
+    "start": 159.668,
+    "end": 160.188,
     "text": "extreme"
   },
   {
-    "start": 160.0,
-    "end": 160.5,
+    "start": 160.228,
+    "end": 160.508,
     "text": "heat."
   },
   {
-    "start": 161.26,
-    "end": 161.56,
+    "start": 161.408,
+    "end": 161.548,
     "text": "“And"
   },
   {
-    "start": 161.56,
-    "end": 161.76,
+    "start": 161.568,
+    "end": 161.828,
     "text": "yet,"
   },
   {
-    "start": 161.76,
-    "end": 162.32,
+    "start": 162.208,
+    "end": 162.388,
     "text": "this"
   },
   {
-    "start": 162.32,
-    "end": 162.6,
+    "start": 162.428,
+    "end": 162.668,
     "text": "kind"
   },
   {
-    "start": 162.6,
-    "end": 162.76,
+    "start": 162.688,
+    "end": 162.768,
     "text": "of"
   },
   {
-    "start": 162.76,
-    "end": 163.16,
+    "start": 162.808,
+    "end": 163.368,
     "text": "research"
   },
   {
-    "start": 163.16,
-    "end": 163.62,
+    "start": 163.448,
+    "end": 163.688,
     "text": "often"
   },
   {
-    "start": 163.62,
-    "end": 163.88,
+    "start": 163.708,
+    "end": 163.949,
     "text": "gets"
   },
   {
-    "start": 163.88,
-    "end": 164.62,
+    "start": 163.989,
+    "end": 164.649,
     "text": "sidelined"
   },
   {
-    "start": 164.62,
-    "end": 164.88,
+    "start": 164.829,
+    "end": 164.929,
     "text": "in"
   },
   {
-    "start": 164.88,
-    "end": 165.18,
+    "start": 164.969,
+    "end": 165.309,
     "text": "favor"
   },
   {
-    "start": 165.18,
-    "end": 165.36,
+    "start": 165.309,
+    "end": 165.389,
     "text": "of"
   },
   {
-    "start": 165.36,
-    "end": 165.76,
+    "start": 165.429,
+    "end": 166.009,
     "text": "projects"
   },
   {
-    "start": 165.76,
-    "end": 166.12,
+    "start": 166.029,
+    "end": 166.189,
     "text": "with"
   },
   {
-    "start": 166.12,
-    "end": 166.36,
+    "start": 166.229,
+    "end": 166.429,
     "text": "more"
   },
   {
-    "start": 166.36,
-    "end": 166.92,
+    "start": 166.489,
+    "end": 167.029,
     "text": "immediate"
   },
   {
-    "start": 166.92,
-    "end": 167.52,
+    "start": 167.069,
+    "end": 167.589,
     "text": "payoffs."
   },
   {
-    "start": 168.06,
-    "end": 168.42,
+    "start": 168.249,
+    "end": 168.489,
     "text": "We’re"
   },
   {
-    "start": 168.42,
-    "end": 168.68,
+    "start": 168.489,
+    "end": 168.789,
     "text": "seeing"
   },
   {
-    "start": 168.68,
-    "end": 168.92,
+    "start": 168.809,
+    "end": 169.009,
     "text": "that"
   },
   {
-    "start": 168.92,
-    "end": 169.34,
+    "start": 169.109,
+    "end": 169.349,
     "text": "now,"
   },
   {
-    "start": 169.76,
-    "end": 169.88,
+    "start": 169.789,
+    "end": 169.869,
     "text": "as"
   },
   {
-    "start": 169.88,
-    "end": 170.22,
+    "start": 169.949,
+    "end": 170.329,
     "text": "federal"
   },
   {
-    "start": 170.22,
-    "end": 170.6,
+    "start": 170.389,
+    "end": 170.789,
     "text": "cuts"
   },
   {
-    "start": 170.6,
-    "end": 171.06,
+    "start": 170.949,
+    "end": 171.149,
     "text": "hit"
   },
   {
-    "start": 171.06,
-    "end": 171.26,
+    "start": 171.189,
+    "end": 171.309,
     "text": "the"
   },
   {
-    "start": 171.26,
-    "end": 171.54,
+    "start": 171.309,
+    "end": 171.689,
     "text": "National"
   },
   {
-    "start": 171.54,
-    "end": 172.02,
+    "start": 171.749,
+    "end": 172.129,
     "text": "Science"
   },
   {
-    "start": 172.02,
-    "end": 172.7,
+    "start": 172.169,
+    "end": 172.809,
     "text": "Foundation,"
   },
   {
-    "start": 173.18,
-    "end": 173.3,
+    "start": 173.209,
+    "end": 173.329,
     "text": "the"
   },
   {
-    "start": 173.3,
-    "end": 173.64,
+    "start": 173.349,
+    "end": 173.749,
     "text": "largest"
   },
   {
-    "start": 173.64,
-    "end": 174.08,
+    "start": 173.769,
+    "end": 174.309,
     "text": "supporter"
   },
   {
-    "start": 174.08,
-    "end": 174.46,
+    "start": 174.389,
+    "end": 174.469,
     "text": "of"
   },
   {
-    "start": 174.46,
-    "end": 174.72,
+    "start": 174.509,
+    "end": 174.909,
     "text": "basic"
   },
   {
-    "start": 174.72,
-    "end": 175.28,
+    "start": 174.969,
+    "end": 175.429,
     "text": "science,”"
   },
   {
-    "start": 175.56,
-    "end": 175.76,
+    "start": 175.649,
+    "end": 175.789,
     "text": "she"
   },
   {
-    "start": 175.76,
-    "end": 176.02,
+    "start": 175.829,
+    "end": 176.089,
     "text": "said."
   },
   {
-    "start": 176.8,
-    "end": 177.0,
+    "start": 176.889,
+    "end": 177.049,
     "text": "“But"
   },
   {
-    "start": 177.0,
-    "end": 177.0,
+    "start": 177.089,
+    "end": 177.089,
     "text": "[…]"
   },
   {
-    "start": 177.0,
-    "end": 177.36,
+    "start": 177.089,
+    "end": 177.489,
     "text": "basic"
   },
   {
-    "start": 177.36,
-    "end": 177.94,
+    "start": 177.549,
+    "end": 178.129,
     "text": "research"
   },
   {
-    "start": 177.94,
-    "end": 178.38,
+    "start": 178.169,
+    "end": 178.489,
     "text": "builds"
   },
   {
-    "start": 178.38,
-    "end": 178.6,
+    "start": 178.509,
+    "end": 178.629,
     "text": "the"
   },
   {
-    "start": 178.6,
-    "end": 179.14,
+    "start": 178.629,
+    "end": 179.229,
     "text": "foundation"
   },
   {
-    "start": 179.14,
-    "end": 179.34,
+    "start": 179.269,
+    "end": 179.349,
     "text": "of"
   },
   {
-    "start": 179.34,
-    "end": 179.62,
+    "start": 179.369,
+    "end": 179.749,
     "text": "knowledge"
   },
   {
-    "start": 179.62,
-    "end": 180.16,
+    "start": 180.049,
+    "end": 180.189,
     "text": "that"
   },
   {
-    "start": 180.16,
-    "end": 180.42,
+    "start": 180.289,
+    "end": 180.589,
     "text": "makes"
   },
   {
-    "start": 180.42,
-    "end": 180.96,
+    "start": 180.649,
+    "end": 181.049,
     "text": "future"
   },
   {
-    "start": 180.96,
-    "end": 181.72,
+    "start": 181.049,
+    "end": 181.729,
     "text": "breakthroughs"
   },
   {
-    "start": 181.72,
-    "end": 182.18,
+    "start": 181.769,
+    "end": 182.269,
     "text": "possible.”"
   },
   {
-    "start": 183.16,
-    "end": 183.5,
+    "start": 183.41,
+    "end": 183.53,
     "text": "And"
   },
   {
-    "start": 183.5,
-    "end": 183.66,
+    "start": 183.55,
+    "end": 183.75,
     "text": "just"
   },
   {
-    "start": 183.66,
-    "end": 183.82,
+    "start": 183.77,
+    "end": 183.85,
     "text": "in"
   },
   {
-    "start": 183.82,
-    "end": 183.98,
+    "start": 183.87,
+    "end": 184.09,
     "text": "case"
   },
   {
-    "start": 183.98,
-    "end": 184.26,
+    "start": 184.11,
+    "end": 184.31,
     "text": "you’re"
   },
   {
-    "start": 184.26,
-    "end": 184.68,
+    "start": 184.31,
+    "end": 184.87,
     "text": "wondering,"
   },
   {
-    "start": 185.48,
-    "end": 185.62,
+    "start": 185.39,
+    "end": 185.77,
     "text": "cows"
   },
   {
-    "start": 185.62,
-    "end": 185.88,
+    "start": 185.79,
+    "end": 185.93,
     "text": "that"
   },
   {
-    "start": 185.88,
-    "end": 186.0,
+    "start": 185.93,
+    "end": 186.07,
     "text": "were"
   },
   {
-    "start": 186.0,
-    "end": 186.34,
+    "start": 186.07,
+    "end": 186.45,
     "text": "painted"
   },
   {
-    "start": 186.34,
-    "end": 186.6,
+    "start": 186.47,
+    "end": 186.63,
     "text": "with"
   },
   {
-    "start": 186.6,
-    "end": 187.1,
+    "start": 186.65,
+    "end": 187.19,
     "text": "zebra-like"
   },
   {
-    "start": 187.1,
-    "end": 187.52,
+    "start": 187.21,
+    "end": 187.67,
     "text": "stripes"
   },
   {
-    "start": 187.52,
-    "end": 188.08,
+    "start": 187.99,
+    "end": 188.17,
     "text": "were"
   },
   {
-    "start": 188.08,
-    "end": 188.32,
+    "start": 188.17,
+    "end": 188.45,
     "text": "nearly"
   },
   {
-    "start": 188.32,
-    "end": 188.78,
+    "start": 188.53,
+    "end": 188.91,
     "text": "fifty"
   },
   {
-    "start": 188.78,
-    "end": 189.24,
+    "start": 188.93,
+    "end": 189.31,
     "text": "percent"
   },
   {
-    "start": 189.24,
-    "end": 189.56,
+    "start": 189.41,
+    "end": 189.65,
     "text": "less"
   },
   {
-    "start": 189.56,
-    "end": 190.08,
+    "start": 189.71,
+    "end": 190.17,
     "text": "likely"
   },
   {
-    "start": 190.08,
-    "end": 190.38,
+    "start": 190.27,
+    "end": 190.41,
     "text": "to"
   },
   {
-    "start": 190.38,
-    "end": 190.62,
+    "start": 190.45,
+    "end": 190.79,
     "text": "endure"
   },
   {
-    "start": 190.62,
-    "end": 191.42,
+    "start": 190.87,
+    "end": 191.43,
     "text": "horsefly"
   },
   {
-    "start": 191.42,
-    "end": 191.76,
+    "start": 191.51,
+    "end": 191.91,
     "text": "bites,"
   },
   {
-    "start": 192.48,
-    "end": 192.62,
+    "start": 192.51,
+    "end": 192.65,
     "text": "and"
   },
   {
-    "start": 192.62,
-    "end": 192.94,
+    "start": 192.67,
+    "end": 193.07,
     "text": "rainbow"
   },
   {
-    "start": 192.94,
-    "end": 193.56,
+    "start": 193.13,
+    "end": 193.59,
     "text": "lizards"
   },
   {
-    "start": 193.56,
-    "end": 194.0,
+    "start": 193.95,
+    "end": 194.03,
     "text": "at"
   },
   {
-    "start": 194.0,
-    "end": 194.12,
+    "start": 194.07,
+    "end": 194.13,
     "text": "a"
   },
   {
-    "start": 194.12,
-    "end": 194.4,
+    "start": 194.15,
+    "end": 194.57,
     "text": "holiday"
   },
   {
-    "start": 194.4,
-    "end": 194.86,
+    "start": 194.59,
+    "end": 194.97,
     "text": "resort"
   },
   {
-    "start": 194.86,
-    "end": 195.12,
+    "start": 195.05,
+    "end": 195.15,
     "text": "in"
   },
   {
-    "start": 195.12,
-    "end": 195.58,
+    "start": 195.23,
+    "end": 195.65,
     "text": "Togo"
   },
   {
-    "start": 195.58,
-    "end": 196.2,
+    "start": 196.09,
+    "end": 196.25,
     "text": "were"
   },
   {
-    "start": 196.2,
-    "end": 196.46,
+    "start": 196.27,
+    "end": 196.53,
     "text": "found"
   },
   {
-    "start": 196.46,
-    "end": 196.64,
+    "start": 196.57,
+    "end": 196.67,
     "text": "to"
   },
   {
-    "start": 196.64,
-    "end": 196.98,
+    "start": 196.69,
+    "end": 197.05,
     "text": "prefer"
   },
   {
-    "start": 196.98,
-    "end": 197.94,
+    "start": 197.37,
+    "end": 197.99,
     "text": "four-cheese"
   },
   {
-    "start": 197.94,
-    "end": 198.36,
+    "start": 198.03,
+    "end": 198.47,
     "text": "pizza."
   },
   {
-    "start": 201.7,
-    "end": 202.1,
+    "start": 201.67,
+    "end": 202.23,
     "text": "September"
   },
   {
-    "start": 202.1,
-    "end": 203.12,
+    "start": 202.33,
+    "end": 203.411,
     "text": "2025"
-  },
-  {
-    "start": 203.12,
-    "end": 203.12,
-    "text": "32/140"
   }
 ]

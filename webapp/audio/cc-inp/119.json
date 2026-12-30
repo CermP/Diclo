@@ -1,2282 +1,2277 @@
 [
   {
-    "start": 1.94,
-    "end": 3.28,
+    "start": 2.84,
+    "end": 3.32,
     "text": "UNIONS"
   },
   {
-    "start": 3.28,
-    "end": 3.48,
+    "start": 3.36,
+    "end": 3.52,
     "text": "FROM"
   },
   {
-    "start": 3.48,
-    "end": 3.98,
+    "start": 3.56,
+    "end": 4.1,
     "text": "36"
   },
   {
-    "start": 3.98,
-    "end": 4.82,
+    "start": 4.22,
+    "end": 4.76,
     "text": "COUNTRIES"
   },
   {
-    "start": 4.82,
-    "end": 5.48,
+    "start": 5.26,
+    "end": 5.661,
     "text": "PROTEST"
   },
   {
-    "start": 5.48,
-    "end": 6.1,
+    "start": 5.761,
+    "end": 6.241,
     "text": "TREATMENT"
   },
   {
-    "start": 6.1,
-    "end": 6.44,
+    "start": 6.321,
+    "end": 6.401,
     "text": "OF"
   },
   {
-    "start": 6.44,
-    "end": 6.76,
+    "start": 6.461,
+    "end": 6.881,
     "text": "MIGRANT"
   },
   {
-    "start": 6.76,
-    "end": 7.3,
+    "start": 6.921,
+    "end": 7.421,
     "text": "WORKERS"
   },
   {
-    "start": 7.3,
-    "end": 7.66,
+    "start": 7.561,
+    "end": 7.661,
     "text": "IN"
   },
   {
-    "start": 7.66,
-    "end": 7.92,
+    "start": 7.701,
+    "end": 8.041,
     "text": "SAUDI"
   },
   {
-    "start": 7.92,
-    "end": 8.56,
+    "start": 8.081,
+    "end": 8.541,
     "text": "ARABIA"
   },
   {
-    "start": 9.4,
-    "end": 10.24,
+    "start": 10.041,
+    "end": 10.341,
     "text": "Trade"
   },
   {
-    "start": 10.24,
-    "end": 10.72,
+    "start": 10.441,
+    "end": 10.841,
     "text": "unions"
   },
   {
-    "start": 10.72,
-    "end": 10.98,
+    "start": 10.881,
+    "end": 11.021,
     "text": "from"
   },
   {
-    "start": 10.98,
-    "end": 11.46,
+    "start": 11.061,
+    "end": 11.561,
     "text": "36"
   },
   {
-    "start": 11.46,
-    "end": 12.1,
+    "start": 11.661,
+    "end": 12.201,
     "text": "countries"
   },
   {
-    "start": 12.1,
-    "end": 12.34,
+    "start": 12.241,
+    "end": 12.421,
     "text": "have"
   },
   {
-    "start": 12.34,
-    "end": 12.7,
+    "start": 12.421,
+    "end": 12.721,
     "text": "filed"
   },
   {
-    "start": 12.7,
-    "end": 12.8,
+    "start": 12.741,
+    "end": 12.801,
     "text": "a"
   },
   {
-    "start": 12.8,
-    "end": 13.16,
+    "start": 12.801,
+    "end": 13.321,
     "text": "complaint"
   },
   {
-    "start": 13.16,
-    "end": 13.52,
+    "start": 13.421,
+    "end": 13.561,
     "text": "with"
   },
   {
-    "start": 13.52,
-    "end": 13.64,
+    "start": 13.561,
+    "end": 13.661,
     "text": "the"
   },
   {
-    "start": 13.64,
-    "end": 14.06,
+    "start": 13.701,
+    "end": 14.281,
     "text": "International"
   },
   {
-    "start": 14.06,
-    "end": 14.54,
+    "start": 14.321,
+    "end": 14.641,
     "text": "Labour"
   },
   {
-    "start": 14.54,
-    "end": 15.36,
+    "start": 14.701,
+    "end": 15.521,
     "text": "Organisation"
   },
   {
-    "start": 15.84,
-    "end": 16.26,
+    "start": 16.141,
+    "end": 16.321,
     "text": "over"
   },
   {
-    "start": 16.26,
-    "end": 16.42,
+    "start": 16.341,
+    "end": 16.442,
     "text": "the"
   },
   {
-    "start": 16.42,
-    "end": 16.78,
+    "start": 16.462,
+    "end": 16.942,
     "text": "treatment"
   },
   {
-    "start": 16.78,
-    "end": 17.1,
+    "start": 17.042,
+    "end": 17.122,
     "text": "of"
   },
   {
-    "start": 17.1,
-    "end": 17.46,
+    "start": 17.182,
+    "end": 17.582,
     "text": "migrant"
   },
   {
-    "start": 17.46,
-    "end": 17.98,
+    "start": 17.622,
+    "end": 18.122,
     "text": "workers"
   },
   {
-    "start": 17.98,
-    "end": 18.3,
+    "start": 18.242,
+    "end": 18.342,
     "text": "in"
   },
   {
-    "start": 18.3,
-    "end": 18.64,
+    "start": 18.382,
+    "end": 18.722,
     "text": "Saudi"
   },
   {
-    "start": 18.64,
-    "end": 19.18,
+    "start": 18.762,
+    "end": 19.222,
     "text": "Arabia."
   },
   {
-    "start": 19.78,
-    "end": 20.2,
+    "start": 20.122,
+    "end": 20.222,
     "text": "The"
   },
   {
-    "start": 20.2,
-    "end": 20.62,
+    "start": 20.242,
+    "end": 20.742,
     "text": "complaint"
   },
   {
-    "start": 20.62,
-    "end": 21.08,
+    "start": 20.842,
+    "end": 21.182,
     "text": "calls"
   },
   {
-    "start": 21.08,
-    "end": 21.32,
+    "start": 21.202,
+    "end": 21.342,
     "text": "for"
   },
   {
-    "start": 21.32,
-    "end": 21.4,
+    "start": 21.362,
+    "end": 21.422,
     "text": "a"
   },
   {
-    "start": 21.4,
-    "end": 21.72,
+    "start": 21.442,
+    "end": 21.822,
     "text": "“commission"
   },
   {
-    "start": 21.72,
-    "end": 21.9,
+    "start": 21.822,
+    "end": 21.902,
     "text": "of"
   },
   {
-    "start": 21.9,
-    "end": 22.46,
+    "start": 21.942,
+    "end": 22.562,
     "text": "inquiry”"
   },
   {
-    "start": 22.46,
-    "end": 23.1,
+    "start": 22.942,
+    "end": 23.162,
     "text": "into"
   },
   {
-    "start": 23.1,
-    "end": 23.42,
+    "start": 23.182,
+    "end": 23.502,
     "text": "labour"
   },
   {
-    "start": 23.42,
-    "end": 23.72,
+    "start": 23.522,
+    "end": 23.842,
     "text": "rights"
   },
   {
-    "start": 23.72,
-    "end": 23.92,
+    "start": 23.862,
+    "end": 23.942,
     "text": "in"
   },
   {
-    "start": 23.92,
-    "end": 24.04,
+    "start": 23.962,
+    "end": 24.082,
     "text": "the"
   },
   {
-    "start": 24.04,
-    "end": 24.46,
+    "start": 24.082,
+    "end": 24.522,
     "text": "country,"
   },
   {
-    "start": 24.86,
-    "end": 25.22,
+    "start": 25.142,
+    "end": 25.262,
     "text": "one"
   },
   {
-    "start": 25.22,
-    "end": 25.32,
+    "start": 25.262,
+    "end": 25.342,
     "text": "of"
   },
   {
-    "start": 25.32,
-    "end": 25.42,
+    "start": 25.342,
+    "end": 25.462,
     "text": "the"
   },
   {
-    "start": 25.42,
-    "end": 25.64,
+    "start": 25.462,
+    "end": 25.662,
     "text": "most"
   },
   {
-    "start": 25.64,
-    "end": 26.06,
+    "start": 25.722,
+    "end": 26.142,
     "text": "powerful"
   },
   {
-    "start": 26.06,
-    "end": 26.5,
+    "start": 26.242,
+    "end": 26.682,
     "text": "tools"
   },
   {
-    "start": 26.5,
-    "end": 27.08,
+    "start": 26.802,
+    "end": 27.342,
     "text": "available"
   },
   {
-    "start": 27.08,
-    "end": 27.66,
+    "start": 27.563,
+    "end": 27.683,
     "text": "to"
   },
   {
-    "start": 27.66,
-    "end": 27.8,
+    "start": 27.683,
+    "end": 27.803,
     "text": "the"
   },
   {
-    "start": 27.8,
-    "end": 28.26,
+    "start": 27.903,
+    "end": 28.283,
     "text": "ILO,"
   },
   {
-    "start": 28.26,
-    "end": 28.7,
+    "start": 28.623,
+    "end": 28.683,
     "text": "a"
   },
   {
-    "start": 28.7,
-    "end": 28.98,
+    "start": 28.743,
+    "end": 29.123,
     "text": "United"
   },
   {
-    "start": 28.98,
-    "end": 29.46,
+    "start": 29.143,
+    "end": 29.523,
     "text": "Nations"
   },
   {
-    "start": 29.46,
-    "end": 30.1,
+    "start": 29.563,
+    "end": 30.083,
     "text": "agency."
   },
   {
-    "start": 30.68,
-    "end": 31.12,
+    "start": 31.043,
+    "end": 31.163,
     "text": "The"
   },
   {
-    "start": 31.12,
-    "end": 31.44,
+    "start": 31.163,
+    "end": 31.563,
     "text": "demand"
   },
   {
-    "start": 31.44,
-    "end": 31.88,
+    "start": 31.643,
+    "end": 31.923,
     "text": "comes"
   },
   {
-    "start": 31.88,
-    "end": 32.12,
+    "start": 31.963,
+    "end": 32.183,
     "text": "amid"
   },
   {
-    "start": 32.12,
-    "end": 32.46,
+    "start": 32.243,
+    "end": 32.583,
     "text": "growing"
   },
   {
-    "start": 32.46,
-    "end": 33.04,
+    "start": 32.603,
+    "end": 33.163,
     "text": "concern"
   },
   {
-    "start": 33.04,
-    "end": 33.66,
+    "start": 33.563,
+    "end": 33.703,
     "text": "that"
   },
   {
-    "start": 33.66,
-    "end": 33.82,
+    "start": 33.723,
+    "end": 33.903,
     "text": "not"
   },
   {
-    "start": 33.82,
-    "end": 34.14,
+    "start": 33.923,
+    "end": 34.263,
     "text": "enough"
   },
   {
-    "start": 34.14,
-    "end": 34.44,
+    "start": 34.363,
+    "end": 34.483,
     "text": "is"
   },
   {
-    "start": 34.44,
-    "end": 34.66,
+    "start": 34.483,
+    "end": 34.763,
     "text": "being"
   },
   {
-    "start": 34.66,
-    "end": 34.98,
+    "start": 34.783,
+    "end": 35.023,
     "text": "done"
   },
   {
-    "start": 34.98,
-    "end": 35.2,
+    "start": 35.103,
+    "end": 35.223,
     "text": "to"
   },
   {
-    "start": 35.2,
-    "end": 35.6,
+    "start": 35.263,
+    "end": 35.683,
     "text": "improve"
   },
   {
-    "start": 35.6,
-    "end": 35.78,
+    "start": 35.703,
+    "end": 35.803,
     "text": "the"
   },
   {
-    "start": 35.78,
-    "end": 36.14,
+    "start": 35.803,
+    "end": 36.303,
     "text": "conditions"
   },
   {
-    "start": 36.14,
-    "end": 36.44,
+    "start": 36.323,
+    "end": 36.403,
     "text": "of"
   },
   {
-    "start": 36.44,
-    "end": 36.84,
+    "start": 36.443,
+    "end": 36.963,
     "text": "workers"
   },
   {
-    "start": 37.36,
-    "end": 37.64,
+    "start": 37.583,
+    "end": 37.663,
     "text": "as"
   },
   {
-    "start": 37.64,
-    "end": 38.04,
+    "start": 37.703,
+    "end": 38.203,
     "text": "development"
   },
   {
-    "start": 38.04,
-    "end": 38.54,
+    "start": 38.203,
+    "end": 38.664,
     "text": "begins"
   },
   {
-    "start": 38.54,
-    "end": 39.12,
+    "start": 39.004,
+    "end": 39.144,
     "text": "to"
   },
   {
-    "start": 39.12,
-    "end": 39.38,
+    "start": 39.164,
+    "end": 39.504,
     "text": "scale"
   },
   {
-    "start": 39.38,
-    "end": 39.7,
+    "start": 39.584,
+    "end": 39.704,
     "text": "up"
   },
   {
-    "start": 39.7,
-    "end": 40.08,
+    "start": 39.884,
+    "end": 40.184,
     "text": "before"
   },
   {
-    "start": 40.08,
-    "end": 40.28,
+    "start": 40.184,
+    "end": 40.284,
     "text": "the"
   },
   {
-    "start": 40.28,
-    "end": 40.54,
+    "start": 40.304,
+    "end": 40.624,
     "text": "Fifa"
   },
   {
-    "start": 40.54,
-    "end": 40.88,
+    "start": 40.664,
+    "end": 40.944,
     "text": "World"
   },
   {
-    "start": 40.88,
-    "end": 41.18,
+    "start": 40.984,
+    "end": 41.264,
     "text": "Cup,"
   },
   {
-    "start": 41.18,
-    "end": 41.74,
+    "start": 41.624,
+    "end": 41.804,
     "text": "due"
   },
   {
-    "start": 41.74,
-    "end": 41.88,
+    "start": 41.804,
+    "end": 41.904,
     "text": "to"
   },
   {
-    "start": 41.88,
-    "end": 42.08,
+    "start": 41.904,
+    "end": 42.124,
     "text": "take"
   },
   {
-    "start": 42.08,
-    "end": 42.3,
+    "start": 42.144,
+    "end": 42.404,
     "text": "place"
   },
   {
-    "start": 42.3,
-    "end": 42.5,
+    "start": 42.424,
+    "end": 42.504,
     "text": "in"
   },
   {
-    "start": 42.5,
-    "end": 42.58,
+    "start": 42.504,
+    "end": 42.604,
     "text": "the"
   },
   {
-    "start": 42.58,
-    "end": 42.74,
+    "start": 42.604,
+    "end": 42.804,
     "text": "Gulf"
   },
   {
-    "start": 42.74,
-    "end": 43.04,
+    "start": 42.844,
+    "end": 43.164,
     "text": "state"
   },
   {
-    "start": 43.04,
-    "end": 43.36,
+    "start": 43.284,
+    "end": 43.364,
     "text": "in"
   },
   {
-    "start": 43.36,
-    "end": 44.26,
+    "start": 43.404,
+    "end": 44.404,
     "text": "2034."
   },
   {
-    "start": 45.56,
-    "end": 45.86,
+    "start": 45.784,
+    "end": 45.904,
     "text": "The"
   },
   {
-    "start": 45.86,
-    "end": 46.16,
+    "start": 45.904,
+    "end": 46.264,
     "text": "general"
   },
   {
-    "start": 46.16,
-    "end": 46.78,
+    "start": 46.324,
+    "end": 46.904,
     "text": "secretary"
   },
   {
-    "start": 46.78,
-    "end": 47.06,
+    "start": 47.004,
+    "end": 47.104,
     "text": "of"
   },
   {
-    "start": 47.06,
-    "end": 47.18,
+    "start": 47.104,
+    "end": 47.204,
     "text": "the"
   },
   {
-    "start": 47.18,
-    "end": 47.62,
+    "start": 47.224,
+    "end": 47.844,
     "text": "International"
   },
   {
-    "start": 47.62,
-    "end": 48.06,
+    "start": 47.884,
+    "end": 48.164,
     "text": "Trade"
   },
   {
-    "start": 48.06,
-    "end": 48.44,
+    "start": 48.264,
+    "end": 48.544,
     "text": "Union"
   },
   {
-    "start": 48.44,
-    "end": 49.2,
+    "start": 48.604,
+    "end": 49.365,
     "text": "Confederation"
   },
   {
-    "start": 49.2,
-    "end": 49.76,
+    "start": 49.465,
+    "end": 49.725,
     "text": "said"
   },
   {
-    "start": 49.76,
-    "end": 50.34,
+    "start": 50.245,
+    "end": 50.365,
     "text": "the"
   },
   {
-    "start": 50.34,
-    "end": 50.72,
+    "start": 50.405,
+    "end": 50.805,
     "text": "“scale"
   },
   {
-    "start": 50.72,
-    "end": 51.08,
+    "start": 51.005,
+    "end": 51.125,
     "text": "and"
   },
   {
-    "start": 51.08,
-    "end": 51.62,
+    "start": 51.145,
+    "end": 51.745,
     "text": "severity”"
   },
   {
-    "start": 51.62,
-    "end": 52.08,
+    "start": 52.045,
+    "end": 52.125,
     "text": "of"
   },
   {
-    "start": 52.08,
-    "end": 52.22,
+    "start": 52.125,
+    "end": 52.245,
     "text": "the"
   },
   {
-    "start": 52.22,
-    "end": 52.5,
+    "start": 52.305,
+    "end": 52.705,
     "text": "issues"
   },
   {
-    "start": 52.5,
-    "end": 52.82,
+    "start": 52.745,
+    "end": 52.825,
     "text": "in"
   },
   {
-    "start": 52.82,
-    "end": 53.1,
+    "start": 52.885,
+    "end": 53.225,
     "text": "Saudi"
   },
   {
-    "start": 53.1,
-    "end": 53.66,
+    "start": 53.265,
+    "end": 53.725,
     "text": "Arabia"
   },
   {
-    "start": 53.66,
-    "end": 54.48,
+    "start": 54.165,
+    "end": 54.605,
     "text": "demanded"
   },
   {
-    "start": 54.48,
-    "end": 54.7,
+    "start": 54.625,
+    "end": 54.745,
     "text": "the"
   },
   {
-    "start": 54.7,
-    "end": 55.14,
+    "start": 54.765,
+    "end": 55.265,
     "text": "strongest"
   },
   {
-    "start": 55.14,
-    "end": 55.7,
+    "start": 55.345,
+    "end": 55.905,
     "text": "response."
   },
   {
-    "start": 56.5,
-    "end": 56.9,
+    "start": 56.805,
+    "end": 56.945,
     "text": "“This"
   },
   {
-    "start": 56.9,
-    "end": 57.04,
+    "start": 57.005,
+    "end": 57.105,
     "text": "is"
   },
   {
-    "start": 57.04,
-    "end": 57.18,
+    "start": 57.125,
+    "end": 57.185,
     "text": "a"
   },
   {
-    "start": 57.18,
-    "end": 57.38,
+    "start": 57.205,
+    "end": 57.505,
     "text": "call"
   },
   {
-    "start": 57.38,
-    "end": 57.7,
+    "start": 57.585,
+    "end": 57.725,
     "text": "for"
   },
   {
-    "start": 57.7,
-    "end": 58.1,
+    "start": 57.785,
+    "end": 58.265,
     "text": "immediate"
   },
   {
-    "start": 58.1,
-    "end": 58.62,
+    "start": 58.365,
+    "end": 58.725,
     "text": "action"
   },
   {
-    "start": 58.62,
-    "end": 59.16,
+    "start": 58.925,
+    "end": 59.305,
     "text": "towards"
   },
   {
-    "start": 59.16,
-    "end": 59.68,
+    "start": 59.365,
+    "end": 59.865,
     "text": "genuine,"
   },
   {
-    "start": 59.98,
-    "end": 60.5,
+    "start": 60.005,
+    "end": 60.666,
     "text": "inclusive"
   },
   {
-    "start": 60.5,
-    "end": 60.86,
+    "start": 60.786,
+    "end": 60.906,
     "text": "and"
   },
   {
-    "start": 60.86,
-    "end": 61.34,
+    "start": 60.926,
+    "end": 61.566,
     "text": "collaborative"
   },
   {
-    "start": 61.34,
-    "end": 61.9,
+    "start": 61.586,
+    "end": 62.026,
     "text": "reform,”"
   },
   {
-    "start": 62.26,
-    "end": 62.36,
+    "start": 62.266,
+    "end": 62.386,
     "text": "he"
   },
   {
-    "start": 62.36,
-    "end": 62.6,
+    "start": 62.426,
+    "end": 62.686,
     "text": "said."
   },
   {
-    "start": 63.5,
-    "end": 63.6,
+    "start": 63.486,
+    "end": 63.626,
     "text": "“We"
   },
   {
-    "start": 63.6,
-    "end": 63.94,
+    "start": 63.686,
+    "end": 64.066,
     "text": "cannot"
   },
   {
-    "start": 63.94,
-    "end": 64.48,
+    "start": 64.146,
+    "end": 64.646,
     "text": "tolerate"
   },
   {
-    "start": 64.48,
-    "end": 64.86,
+    "start": 64.726,
+    "end": 65.026,
     "text": "another"
   },
   {
-    "start": 64.86,
-    "end": 65.32,
+    "start": 65.046,
+    "end": 65.306,
     "text": "death"
   },
   {
-    "start": 65.32,
-    "end": 65.5,
+    "start": 65.426,
+    "end": 65.506,
     "text": "of"
   },
   {
-    "start": 65.5,
-    "end": 65.56,
+    "start": 65.526,
+    "end": 65.586,
     "text": "a"
   },
   {
-    "start": 65.56,
-    "end": 65.9,
+    "start": 65.606,
+    "end": 66.026,
     "text": "migrant"
   },
   {
-    "start": 65.9,
-    "end": 66.24,
+    "start": 66.046,
+    "end": 66.406,
     "text": "worker"
   },
   {
-    "start": 66.24,
-    "end": 66.48,
+    "start": 66.426,
+    "end": 66.506,
     "text": "in"
   },
   {
-    "start": 66.48,
-    "end": 66.76,
+    "start": 66.546,
+    "end": 66.906,
     "text": "Saudi"
   },
   {
-    "start": 66.76,
-    "end": 67.34,
+    "start": 66.926,
+    "end": 67.426,
     "text": "Arabia."
   },
   {
-    "start": 67.96,
-    "end": 68.18,
+    "start": 68.086,
+    "end": 68.226,
     "text": "We"
   },
   {
-    "start": 68.18,
-    "end": 68.54,
+    "start": 68.266,
+    "end": 68.646,
     "text": "cannot"
   },
   {
-    "start": 68.54,
-    "end": 68.9,
+    "start": 68.726,
+    "end": 69.046,
     "text": "remain"
   },
   {
-    "start": 68.9,
-    "end": 69.48,
+    "start": 69.126,
+    "end": 69.626,
     "text": "silent"
   },
   {
-    "start": 69.48,
-    "end": 70.04,
+    "start": 69.926,
+    "end": 70.146,
     "text": "while"
   },
   {
-    "start": 70.04,
-    "end": 70.48,
+    "start": 70.146,
+    "end": 70.606,
     "text": "migrant"
   },
   {
-    "start": 70.48,
-    "end": 71.02,
+    "start": 70.646,
+    "end": 71.167,
     "text": "workers,"
   },
   {
-    "start": 71.4,
-    "end": 71.9,
+    "start": 71.507,
+    "end": 72.027,
     "text": "especially"
   },
   {
-    "start": 71.9,
-    "end": 72.58,
+    "start": 72.047,
+    "end": 72.707,
     "text": "construction"
   },
   {
-    "start": 72.58,
-    "end": 73.04,
+    "start": 72.967,
+    "end": 73.067,
     "text": "and"
   },
   {
-    "start": 73.04,
-    "end": 73.36,
+    "start": 73.067,
+    "end": 73.527,
     "text": "domestic"
   },
   {
-    "start": 73.36,
-    "end": 74.02,
+    "start": 73.587,
+    "end": 74.067,
     "text": "workers"
   },
   {
-    "start": 74.62,
-    "end": 75.0,
+    "start": 74.607,
+    "end": 75.167,
     "text": "continue"
   },
   {
-    "start": 75.0,
-    "end": 75.28,
+    "start": 75.207,
+    "end": 75.307,
     "text": "to"
   },
   {
-    "start": 75.28,
-    "end": 75.5,
+    "start": 75.327,
+    "end": 75.587,
     "text": "face"
   },
   {
-    "start": 75.5,
-    "end": 76.02,
+    "start": 75.647,
+    "end": 76.307,
     "text": "fundamental"
   },
   {
-    "start": 76.02,
-    "end": 76.56,
+    "start": 76.367,
+    "end": 76.727,
     "text": "rights"
   },
   {
-    "start": 76.56,
-    "end": 77.26,
+    "start": 76.747,
+    "end": 77.567,
     "text": "violations.”"
   },
   {
-    "start": 77.26,
-    "end": 78.68,
+    "start": 79.027,
+    "end": 79.027,
     "text": "[…]"
   },
   {
-    "start": 78.68,
-    "end": 79.24,
+    "start": 79.027,
+    "end": 79.367,
     "text": "Human"
   },
   {
-    "start": 79.24,
-    "end": 79.6,
+    "start": 79.407,
+    "end": 79.707,
     "text": "rights"
   },
   {
-    "start": 79.6,
-    "end": 79.96,
+    "start": 79.747,
+    "end": 80.167,
     "text": "groups"
   },
   {
-    "start": 79.96,
-    "end": 80.38,
+    "start": 80.307,
+    "end": 80.427,
     "text": "and"
   },
   {
-    "start": 80.38,
-    "end": 80.64,
+    "start": 80.447,
+    "end": 80.747,
     "text": "trade"
   },
   {
-    "start": 80.64,
-    "end": 81.18,
+    "start": 80.847,
+    "end": 81.247,
     "text": "unions"
   },
   {
-    "start": 81.18,
-    "end": 81.76,
+    "start": 81.667,
+    "end": 81.827,
     "text": "have"
   },
   {
-    "start": 81.76,
-    "end": 82.24,
+    "start": 81.827,
+    "end": 82.388,
     "text": "repeatedly"
   },
   {
-    "start": 82.24,
-    "end": 82.68,
+    "start": 82.408,
+    "end": 82.808,
     "text": "warned"
   },
   {
-    "start": 82.68,
-    "end": 83.12,
+    "start": 83.028,
+    "end": 83.178,
     "text": "that"
   },
   {
-    "start": 83.12,
-    "end": 83.24,
+    "start": 83.178,
+    "end": 83.288,
     "text": "the"
   },
   {
-    "start": 83.24,
-    "end": 83.5,
+    "start": 83.288,
+    "end": 83.588,
     "text": "World"
   },
   {
-    "start": 83.5,
-    "end": 83.8,
+    "start": 83.628,
+    "end": 83.908,
     "text": "Cup,"
   },
   {
-    "start": 83.8,
-    "end": 84.3,
+    "start": 84.228,
+    "end": 84.368,
     "text": "and"
   },
   {
-    "start": 84.3,
-    "end": 84.6,
+    "start": 84.428,
+    "end": 84.648,
     "text": "other"
   },
   {
-    "start": 84.6,
-    "end": 84.94,
+    "start": 84.728,
+    "end": 85.028,
     "text": "major"
   },
   {
-    "start": 84.94,
-    "end": 85.62,
+    "start": 85.028,
+    "end": 85.628,
     "text": "projects,"
   },
   {
-    "start": 85.62,
-    "end": 86.22,
+    "start": 86.108,
+    "end": 86.308,
     "text": "could"
   },
   {
-    "start": 86.22,
-    "end": 86.4,
+    "start": 86.308,
+    "end": 86.428,
     "text": "be"
   },
   {
-    "start": 86.4,
-    "end": 86.98,
+    "start": 86.448,
+    "end": 87.008,
     "text": "tarnished"
   },
   {
-    "start": 86.98,
-    "end": 87.16,
+    "start": 87.048,
+    "end": 87.188,
     "text": "by"
   },
   {
-    "start": 87.16,
-    "end": 87.52,
+    "start": 87.208,
+    "end": 87.648,
     "text": "abusive"
   },
   {
-    "start": 87.52,
-    "end": 88.18,
+    "start": 87.648,
+    "end": 88.248,
     "text": "conditions"
   },
   {
-    "start": 88.18,
-    "end": 88.66,
+    "start": 88.348,
+    "end": 88.808,
     "text": "endured"
   },
   {
-    "start": 88.66,
-    "end": 88.98,
+    "start": 88.848,
+    "end": 89.008,
     "text": "by"
   },
   {
-    "start": 88.98,
-    "end": 89.38,
+    "start": 89.048,
+    "end": 89.468,
     "text": "migrant"
   },
   {
-    "start": 89.38,
-    "end": 89.88,
+    "start": 89.508,
+    "end": 89.988,
     "text": "workers"
   },
   {
-    "start": 89.88,
-    "end": 90.62,
+    "start": 90.568,
+    "end": 90.668,
     "text": "in"
   },
   {
-    "start": 90.62,
-    "end": 91.22,
+    "start": 90.708,
+    "end": 91.328,
     "text": "constructing"
   },
   {
-    "start": 91.22,
-    "end": 91.42,
+    "start": 91.348,
+    "end": 91.448,
     "text": "the"
   },
   {
-    "start": 91.42,
-    "end": 91.86,
+    "start": 91.488,
+    "end": 91.988,
     "text": "necessary"
   },
   {
-    "start": 91.86,
-    "end": 92.7,
+    "start": 92.048,
+    "end": 92.828,
     "text": "infrastructure."
   },
   {
-    "start": 93.32,
-    "end": 93.94,
+    "start": 93.789,
+    "end": 94.009,
     "text": "These"
   },
   {
-    "start": 93.94,
-    "end": 94.4,
+    "start": 94.049,
+    "end": 94.629,
     "text": "concerns"
   },
   {
-    "start": 94.4,
-    "end": 94.96,
+    "start": 94.709,
+    "end": 95.069,
     "text": "include"
   },
   {
-    "start": 94.96,
-    "end": 95.78,
+    "start": 95.149,
+    "end": 95.809,
     "text": "extortionate"
   },
   {
-    "start": 95.78,
-    "end": 96.14,
+    "start": 95.829,
+    "end": 96.389,
     "text": "recruitment"
   },
   {
-    "start": 96.14,
-    "end": 96.74,
+    "start": 96.449,
+    "end": 96.829,
     "text": "fees,"
   },
   {
-    "start": 97.34,
-    "end": 97.96,
+    "start": 97.329,
+    "end": 98.029,
     "text": "non-payment"
   },
   {
-    "start": 97.96,
-    "end": 98.24,
+    "start": 98.149,
+    "end": 98.229,
     "text": "of"
   },
   {
-    "start": 98.24,
-    "end": 98.64,
+    "start": 98.289,
+    "end": 98.789,
     "text": "wages,"
   },
   {
-    "start": 99.32,
-    "end": 99.48,
+    "start": 99.309,
+    "end": 99.589,
     "text": "false"
   },
   {
-    "start": 99.48,
-    "end": 100.06,
+    "start": 99.609,
+    "end": 100.329,
     "text": "contracts,"
   },
   {
-    "start": 100.74,
-    "end": 101.04,
+    "start": 100.689,
+    "end": 101.229,
     "text": "passport"
   },
   {
-    "start": 101.04,
-    "end": 102.0,
+    "start": 101.249,
+    "end": 102.029,
     "text": "confiscation"
   },
   {
-    "start": 102.0,
-    "end": 102.56,
+    "start": 102.469,
+    "end": 102.589,
     "text": "and"
   },
   {
-    "start": 102.56,
-    "end": 103.08,
+    "start": 102.629,
+    "end": 103.249,
     "text": "exposure"
   },
   {
-    "start": 103.08,
-    "end": 103.38,
+    "start": 103.289,
+    "end": 103.409,
     "text": "to"
   },
   {
-    "start": 103.38,
-    "end": 103.8,
+    "start": 103.469,
+    "end": 103.929,
     "text": "extreme"
   },
   {
-    "start": 103.8,
-    "end": 104.36,
+    "start": 103.99,
+    "end": 104.29,
     "text": "heat."
   },
   {
-    "start": 105.14,
-    "end": 105.5,
+    "start": 105.19,
+    "end": 105.67,
     "text": "Thousands"
   },
   {
-    "start": 105.5,
-    "end": 105.8,
+    "start": 105.69,
+    "end": 105.77,
     "text": "of"
   },
   {
-    "start": 105.8,
-    "end": 106.24,
+    "start": 105.83,
+    "end": 106.37,
     "text": "workers"
   },
   {
-    "start": 106.24,
-    "end": 106.54,
+    "start": 106.43,
+    "end": 106.62,
     "text": "could"
   },
   {
-    "start": 106.54,
-    "end": 106.7,
+    "start": 106.62,
+    "end": 106.73,
     "text": "be"
   },
   {
-    "start": 106.7,
-    "end": 106.88,
+    "start": 106.75,
+    "end": 107.09,
     "text": "likely"
   },
   {
-    "start": 106.88,
-    "end": 107.2,
+    "start": 107.11,
+    "end": 107.23,
     "text": "to"
   },
   {
-    "start": 107.2,
-    "end": 107.5,
+    "start": 107.23,
+    "end": 107.57,
     "text": "die"
   },
   {
-    "start": 107.5,
-    "end": 108.12,
+    "start": 108.05,
+    "end": 108.15,
     "text": "as"
   },
   {
-    "start": 108.12,
-    "end": 108.74,
+    "start": 108.19,
+    "end": 108.87,
     "text": "construction"
   },
   {
-    "start": 108.74,
-    "end": 109.44,
+    "start": 109.05,
+    "end": 109.41,
     "text": "ramps"
   },
   {
-    "start": 109.44,
-    "end": 109.6,
+    "start": 109.55,
+    "end": 109.65,
     "text": "up,"
   },
   {
-    "start": 109.6,
-    "end": 110.18,
+    "start": 110.11,
+    "end": 110.23,
     "text": "the"
   },
   {
-    "start": 110.18,
-    "end": 110.46,
+    "start": 110.25,
+    "end": 110.57,
     "text": "rights"
   },
   {
-    "start": 110.46,
-    "end": 110.86,
+    "start": 110.61,
+    "end": 110.87,
     "text": "group"
   },
   {
-    "start": 110.86,
-    "end": 111.56,
+    "start": 111.03,
+    "end": 111.71,
     "text": "FairSquare"
   },
   {
-    "start": 111.56,
-    "end": 111.94,
+    "start": 111.79,
+    "end": 111.95,
     "text": "has"
   },
   {
-    "start": 111.94,
-    "end": 112.4,
+    "start": 112.01,
+    "end": 112.43,
     "text": "claimed."
   },
   {
-    "start": 113.24,
-    "end": 113.6,
+    "start": 113.53,
+    "end": 113.65,
     "text": "The"
   },
   {
-    "start": 113.6,
-    "end": 113.92,
+    "start": 113.69,
+    "end": 114.03,
     "text": "number"
   },
   {
-    "start": 113.92,
-    "end": 114.22,
+    "start": 114.13,
+    "end": 114.21,
     "text": "of"
   },
   {
-    "start": 114.22,
-    "end": 114.54,
+    "start": 114.25,
+    "end": 114.65,
     "text": "migrant"
   },
   {
-    "start": 114.54,
-    "end": 114.9,
+    "start": 114.67,
+    "end": 115.031,
     "text": "workers"
   },
   {
-    "start": 114.9,
-    "end": 115.12,
+    "start": 115.051,
+    "end": 115.131,
     "text": "in"
   },
   {
-    "start": 115.12,
-    "end": 115.32,
+    "start": 115.151,
+    "end": 115.491,
     "text": "Saudi"
   },
   {
-    "start": 115.32,
-    "end": 115.94,
+    "start": 115.551,
+    "end": 116.051,
     "text": "Arabia"
   },
   {
-    "start": 115.94,
-    "end": 116.48,
+    "start": 116.391,
+    "end": 116.551,
     "text": "has"
   },
   {
-    "start": 116.48,
-    "end": 117.08,
+    "start": 116.611,
+    "end": 117.111,
     "text": "surged"
   },
   {
-    "start": 117.08,
-    "end": 117.24,
+    "start": 117.191,
+    "end": 117.271,
     "text": "in"
   },
   {
-    "start": 117.24,
-    "end": 117.54,
+    "start": 117.311,
+    "end": 117.651,
     "text": "recent"
   },
   {
-    "start": 117.54,
-    "end": 117.88,
+    "start": 117.651,
+    "end": 117.991,
     "text": "years"
   },
   {
-    "start": 117.88,
-    "end": 118.14,
+    "start": 118.051,
+    "end": 118.151,
     "text": "to"
   },
   {
-    "start": 118.14,
-    "end": 118.3,
+    "start": 118.171,
+    "end": 118.351,
     "text": "more"
   },
   {
-    "start": 118.3,
-    "end": 118.44,
+    "start": 118.351,
+    "end": 118.491,
     "text": "than"
   },
   {
-    "start": 118.44,
-    "end": 118.8,
+    "start": 118.511,
+    "end": 118.911,
     "text": "13"
   },
   {
-    "start": 118.8,
-    "end": 119.2,
+    "start": 118.931,
+    "end": 119.311,
     "text": "million,"
   },
   {
-    "start": 119.86,
-    "end": 120.1,
+    "start": 119.891,
+    "end": 120.211,
     "text": "driven"
   },
   {
-    "start": 120.1,
-    "end": 120.3,
+    "start": 120.231,
+    "end": 120.331,
     "text": "in"
   },
   {
-    "start": 120.3,
-    "end": 120.62,
+    "start": 120.371,
+    "end": 120.731,
     "text": "part"
   },
   {
-    "start": 120.62,
-    "end": 121.08,
+    "start": 120.971,
+    "end": 121.111,
     "text": "by"
   },
   {
-    "start": 121.08,
-    "end": 121.18,
+    "start": 121.151,
+    "end": 121.211,
     "text": "a"
   },
   {
-    "start": 121.18,
-    "end": 121.48,
+    "start": 121.231,
+    "end": 121.591,
     "text": "massive"
   },
   {
-    "start": 121.48,
-    "end": 122.14,
+    "start": 121.631,
+    "end": 122.271,
     "text": "construction"
   },
   {
-    "start": 122.14,
-    "end": 122.52,
+    "start": 122.331,
+    "end": 122.611,
     "text": "boom"
   },
   {
-    "start": 122.52,
-    "end": 123.1,
+    "start": 122.911,
+    "end": 123.171,
     "text": "linked"
   },
   {
-    "start": 123.1,
-    "end": 123.26,
+    "start": 123.171,
+    "end": 123.251,
     "text": "to"
   },
   {
-    "start": 123.26,
-    "end": 123.34,
+    "start": 123.271,
+    "end": 123.371,
     "text": "the"
   },
   {
-    "start": 123.34,
-    "end": 123.56,
+    "start": 123.371,
+    "end": 123.651,
     "text": "World"
   },
   {
-    "start": 123.56,
-    "end": 123.88,
+    "start": 123.711,
+    "end": 123.991,
     "text": "Cup"
   },
   {
-    "start": 123.88,
-    "end": 124.96,
+    "start": 125.171,
+    "end": 125.171,
     "text": "[…]."
   },
   {
-    "start": 124.96,
-    "end": 125.36,
+    "start": 125.171,
+    "end": 125.491,
     "text": "Saudi"
   },
   {
-    "start": 125.36,
-    "end": 126.1,
+    "start": 125.511,
+    "end": 126.072,
     "text": "Arabia’s"
   },
   {
-    "start": 126.1,
-    "end": 126.48,
+    "start": 126.152,
+    "end": 126.712,
     "text": "agreement"
   },
   {
-    "start": 126.48,
-    "end": 127.0,
+    "start": 126.892,
+    "end": 127.052,
     "text": "with"
   },
   {
-    "start": 127.0,
-    "end": 127.14,
+    "start": 127.052,
+    "end": 127.172,
     "text": "the"
   },
   {
-    "start": 127.14,
-    "end": 127.54,
+    "start": 127.232,
+    "end": 127.572,
     "text": "ILO"
   },
   {
-    "start": 127.54,
-    "end": 128.2,
+    "start": 128.152,
+    "end": 128.252,
     "text": "is"
   },
   {
-    "start": 128.2,
-    "end": 128.66,
+    "start": 128.292,
+    "end": 128.792,
     "text": "understood"
   },
   {
-    "start": 128.66,
-    "end": 128.9,
+    "start": 128.812,
+    "end": 128.932,
     "text": "to"
   },
   {
-    "start": 128.9,
-    "end": 129.26,
+    "start": 128.972,
+    "end": 129.352,
     "text": "include"
   },
   {
-    "start": 129.26,
-    "end": 129.82,
+    "start": 129.372,
+    "end": 129.992,
     "text": "proposals"
   },
   {
-    "start": 129.82,
-    "end": 130.12,
+    "start": 130.012,
+    "end": 130.152,
     "text": "for"
   },
   {
-    "start": 130.12,
-    "end": 130.3,
+    "start": 130.172,
+    "end": 130.352,
     "text": "new"
   },
   {
-    "start": 130.3,
-    "end": 130.68,
+    "start": 130.392,
+    "end": 130.812,
     "text": "measures"
   },
   {
-    "start": 130.68,
-    "end": 131.32,
+    "start": 131.232,
+    "end": 131.372,
     "text": "to"
   },
   {
-    "start": 131.32,
-    "end": 131.7,
+    "start": 131.372,
+    "end": 131.832,
     "text": "support"
   },
   {
-    "start": 131.7,
-    "end": 132.12,
+    "start": 131.952,
+    "end": 132.212,
     "text": "fair"
   },
   {
-    "start": 132.12,
-    "end": 132.68,
+    "start": 132.252,
+    "end": 132.892,
     "text": "recruitment"
   },
   {
-    "start": 132.68,
-    "end": 133.44,
+    "start": 133.372,
+    "end": 133.492,
     "text": "and"
   },
   {
-    "start": 133.44,
-    "end": 133.6,
+    "start": 133.512,
+    "end": 133.712,
     "text": "make"
   },
   {
-    "start": 133.6,
-    "end": 133.76,
+    "start": 133.732,
+    "end": 133.812,
     "text": "it"
   },
   {
-    "start": 133.76,
-    "end": 134.12,
+    "start": 133.912,
+    "end": 134.252,
     "text": "easier"
   },
   {
-    "start": 134.12,
-    "end": 134.34,
+    "start": 134.272,
+    "end": 134.412,
     "text": "for"
   },
   {
-    "start": 134.34,
-    "end": 134.66,
+    "start": 134.412,
+    "end": 134.772,
     "text": "workers"
   },
   {
-    "start": 134.66,
-    "end": 134.86,
+    "start": 134.772,
+    "end": 134.892,
     "text": "to"
   },
   {
-    "start": 134.86,
-    "end": 135.12,
+    "start": 134.932,
+    "end": 135.272,
     "text": "change"
   },
   {
-    "start": 135.12,
-    "end": 135.72,
+    "start": 135.332,
+    "end": 135.752,
     "text": "jobs,"
   },
   {
-    "start": 136.28,
-    "end": 136.38,
+    "start": 136.292,
+    "end": 136.412,
     "text": "the"
   },
   {
-    "start": 136.38,
-    "end": 136.84,
+    "start": 136.432,
+    "end": 136.993,
     "text": "introduction"
   },
   {
-    "start": 136.84,
-    "end": 137.22,
+    "start": 137.133,
+    "end": 137.213,
     "text": "of"
   },
   {
-    "start": 137.22,
-    "end": 137.26,
+    "start": 137.253,
+    "end": 137.313,
     "text": "a"
   },
   {
-    "start": 137.26,
-    "end": 137.5,
+    "start": 137.313,
+    "end": 137.653,
     "text": "minimum"
   },
   {
-    "start": 137.5,
-    "end": 137.9,
+    "start": 137.673,
+    "end": 138.073,
     "text": "wage"
   },
   {
-    "start": 137.9,
-    "end": 138.54,
+    "start": 138.473,
+    "end": 138.593,
     "text": "and"
   },
   {
-    "start": 138.54,
-    "end": 138.68,
+    "start": 138.593,
+    "end": 138.733,
     "text": "the"
   },
   {
-    "start": 138.68,
-    "end": 139.12,
+    "start": 138.733,
+    "end": 139.213,
     "text": "inclusion"
   },
   {
-    "start": 139.12,
-    "end": 139.28,
+    "start": 139.233,
+    "end": 139.313,
     "text": "of"
   },
   {
-    "start": 139.28,
-    "end": 139.64,
+    "start": 139.353,
+    "end": 139.773,
     "text": "migrant"
   },
   {
-    "start": 139.64,
-    "end": 140.22,
+    "start": 139.833,
+    "end": 140.333,
     "text": "workers"
   },
   {
-    "start": 140.22,
-    "end": 140.82,
+    "start": 140.773,
+    "end": 140.853,
     "text": "on"
   },
   {
-    "start": 140.82,
-    "end": 141.22,
+    "start": 140.913,
+    "end": 141.353,
     "text": "workers’"
   },
   {
-    "start": 141.22,
-    "end": 141.9,
+    "start": 141.393,
+    "end": 142.113,
     "text": "representative"
   },
   {
-    "start": 141.9,
-    "end": 142.62,
+    "start": 142.153,
+    "end": 142.733,
     "text": "committees."
   },
   {
-    "start": 143.28,
-    "end": 143.48,
+    "start": 143.293,
+    "end": 143.573,
     "text": "Trade"
   },
   {
-    "start": 143.48,
-    "end": 143.9,
+    "start": 143.633,
+    "end": 144.033,
     "text": "unions"
   },
   {
-    "start": 143.9,
-    "end": 144.48,
+    "start": 144.273,
+    "end": 144.573,
     "text": "remain"
   },
   {
-    "start": 144.48,
-    "end": 145.04,
+    "start": 144.633,
+    "end": 145.173,
     "text": "prohibited"
   },
   {
-    "start": 145.04,
-    "end": 145.46,
+    "start": 145.393,
+    "end": 145.473,
     "text": "in"
   },
   {
-    "start": 145.46,
-    "end": 145.56,
+    "start": 145.493,
+    "end": 145.593,
     "text": "the"
   },
   {
-    "start": 145.56,
-    "end": 145.96,
+    "start": 145.593,
+    "end": 146.053,
     "text": "country."
   },
   {
-    "start": 146.74,
-    "end": 147.5,
+    "start": 147.393,
+    "end": 147.533,
     "text": "The"
   },
   {
-    "start": 147.5,
-    "end": 147.86,
+    "start": 147.573,
+    "end": 148.034,
     "text": "agreement"
   },
   {
-    "start": 147.86,
-    "end": 148.3,
+    "start": 148.114,
+    "end": 148.414,
     "text": "also"
   },
   {
-    "start": 148.3,
-    "end": 148.62,
+    "start": 148.494,
+    "end": 148.774,
     "text": "sets"
   },
   {
-    "start": 148.62,
-    "end": 148.92,
+    "start": 148.834,
+    "end": 148.974,
     "text": "out"
   },
   {
-    "start": 148.92,
-    "end": 149.32,
+    "start": 149.014,
+    "end": 149.574,
     "text": "commitments"
   },
   {
-    "start": 149.32,
-    "end": 149.72,
+    "start": 149.634,
+    "end": 149.754,
     "text": "to"
   },
   {
-    "start": 149.72,
-    "end": 150.1,
+    "start": 149.814,
+    "end": 150.254,
     "text": "improve"
   },
   {
-    "start": 150.1,
-    "end": 150.36,
+    "start": 150.294,
+    "end": 150.394,
     "text": "the"
   },
   {
-    "start": 150.36,
-    "end": 150.86,
+    "start": 150.394,
+    "end": 151.154,
     "text": "compensation"
   },
   {
-    "start": 150.86,
-    "end": 151.62,
+    "start": 151.254,
+    "end": 151.654,
     "text": "system"
   },
   {
-    "start": 151.62,
-    "end": 152.4,
+    "start": 152.294,
+    "end": 152.454,
     "text": "for"
   },
   {
-    "start": 152.4,
-    "end": 152.78,
+    "start": 152.474,
+    "end": 152.894,
     "text": "workers"
   },
   {
-    "start": 152.78,
-    "end": 153.0,
+    "start": 152.914,
+    "end": 153.034,
     "text": "who"
   },
   {
-    "start": 153.0,
-    "end": 153.14,
+    "start": 153.094,
+    "end": 153.214,
     "text": "are"
   },
   {
-    "start": 153.14,
-    "end": 153.48,
+    "start": 153.254,
+    "end": 153.634,
     "text": "injured"
   },
   {
-    "start": 153.48,
-    "end": 153.84,
+    "start": 153.794,
+    "end": 153.894,
     "text": "or"
   },
   {
-    "start": 153.84,
-    "end": 154.24,
+    "start": 153.934,
+    "end": 154.314,
     "text": "killed."
   },
   {
-    "start": 154.94,
-    "end": 155.26,
+    "start": 155.194,
+    "end": 155.274,
     "text": "In"
   },
   {
-    "start": 155.26,
-    "end": 155.38,
+    "start": 155.294,
+    "end": 155.414,
     "text": "the"
   },
   {
-    "start": 155.38,
-    "end": 155.58,
+    "start": 155.434,
+    "end": 155.714,
     "text": "longer"
   },
   {
-    "start": 155.58,
-    "end": 156.06,
+    "start": 155.734,
+    "end": 156.014,
     "text": "term,"
   },
   {
-    "start": 156.32,
-    "end": 156.36,
+    "start": 156.334,
+    "end": 156.414,
     "text": "it"
   },
   {
-    "start": 156.36,
-    "end": 156.7,
+    "start": 156.434,
+    "end": 156.914,
     "text": "promises"
   },
   {
-    "start": 156.7,
-    "end": 157.02,
+    "start": 156.954,
+    "end": 157.074,
     "text": "to"
   },
   {
-    "start": 157.02,
-    "end": 157.4,
+    "start": 157.094,
+    "end": 157.614,
     "text": "strengthen"
   },
   {
-    "start": 157.4,
-    "end": 158.08,
+    "start": 157.654,
+    "end": 158.314,
     "text": "protections"
   },
   {
-    "start": 158.08,
-    "end": 158.42,
+    "start": 158.314,
+    "end": 158.454,
     "text": "for"
   },
   {
-    "start": 158.42,
-    "end": 158.72,
+    "start": 158.454,
+    "end": 158.875,
     "text": "domestic"
   },
   {
-    "start": 158.72,
-    "end": 159.3,
+    "start": 158.915,
+    "end": 159.435,
     "text": "workers,"
   },
   {
-    "start": 159.3,
-    "end": 159.98,
+    "start": 159.895,
+    "end": 160.015,
     "text": "who"
   },
   {
-    "start": 159.98,
-    "end": 160.12,
+    "start": 160.015,
+    "end": 160.155,
     "text": "have"
   },
   {
-    "start": 160.12,
-    "end": 160.24,
+    "start": 160.155,
+    "end": 160.315,
     "text": "been"
   },
   {
-    "start": 160.24,
-    "end": 160.84,
+    "start": 160.335,
+    "end": 160.995,
     "text": "excluded"
   },
   {
-    "start": 160.84,
-    "end": 161.22,
+    "start": 161.075,
+    "end": 161.255,
     "text": "from"
   },
   {
-    "start": 161.22,
-    "end": 161.46,
+    "start": 161.335,
+    "end": 161.515,
     "text": "key"
   },
   {
-    "start": 161.46,
-    "end": 161.86,
+    "start": 161.555,
+    "end": 162.035,
     "text": "provisions"
   },
   {
-    "start": 161.86,
-    "end": 162.12,
+    "start": 162.055,
+    "end": 162.135,
     "text": "of"
   },
   {
-    "start": 162.12,
-    "end": 162.22,
+    "start": 162.155,
+    "end": 162.255,
     "text": "the"
   },
   {
-    "start": 162.22,
-    "end": 162.46,
+    "start": 162.275,
+    "end": 162.555,
     "text": "labour"
   },
   {
-    "start": 162.46,
-    "end": 162.82,
+    "start": 162.575,
+    "end": 162.835,
     "text": "law."
   },
   {
-    "start": 163.68,
-    "end": 164.1,
+    "start": 164.035,
+    "end": 164.155,
     "text": "The"
   },
   {
-    "start": 164.1,
-    "end": 164.34,
+    "start": 164.155,
+    "end": 164.455,
     "text": "planned"
   },
   {
-    "start": 164.34,
-    "end": 164.98,
+    "start": 164.455,
+    "end": 164.995,
     "text": "reforms"
   },
   {
-    "start": 164.98,
-    "end": 165.36,
+    "start": 165.275,
+    "end": 165.455,
     "text": "have"
   },
   {
-    "start": 165.36,
-    "end": 165.7,
+    "start": 165.495,
+    "end": 165.855,
     "text": "failed"
   },
   {
-    "start": 165.7,
-    "end": 165.94,
+    "start": 165.875,
+    "end": 165.975,
     "text": "to"
   },
   {
-    "start": 165.94,
-    "end": 166.36,
+    "start": 165.995,
+    "end": 166.495,
     "text": "satisfy"
   },
   {
-    "start": 166.36,
-    "end": 166.7,
+    "start": 166.575,
+    "end": 166.855,
     "text": "trade"
   },
   {
-    "start": 166.7,
-    "end": 167.14,
+    "start": 166.955,
+    "end": 167.255,
     "text": "union"
   },
   {
-    "start": 167.14,
-    "end": 167.64,
+    "start": 167.295,
+    "end": 167.855,
     "text": "delegates."
   },
   {
-    "start": 167.64,
-    "end": 168.6,
+    "start": 168.795,
+    "end": 168.795,
     "text": "[…]"
   },
   {
-    "start": 168.6,
-    "end": 168.92,
+    "start": 168.795,
+    "end": 169.115,
     "text": "Fifa"
   },
   {
-    "start": 168.92,
-    "end": 169.54,
+    "start": 169.175,
+    "end": 169.535,
     "text": "says"
   },
   {
-    "start": 169.54,
-    "end": 169.66,
+    "start": 169.575,
+    "end": 169.696,
     "text": "the"
   },
   {
-    "start": 169.66,
-    "end": 169.9,
+    "start": 169.696,
+    "end": 169.996,
     "text": "human"
   },
   {
-    "start": 169.9,
-    "end": 170.16,
+    "start": 170.036,
+    "end": 170.316,
     "text": "rights"
   },
   {
-    "start": 170.16,
-    "end": 170.8,
+    "start": 170.356,
+    "end": 170.816,
     "text": "policy"
   },
   {
-    "start": 170.8,
-    "end": 171.56,
+    "start": 171.156,
+    "end": 171.696,
     "text": "submitted"
   },
   {
-    "start": 171.56,
-    "end": 171.9,
+    "start": 171.856,
+    "end": 171.956,
     "text": "as"
   },
   {
-    "start": 171.9,
-    "end": 172.12,
+    "start": 171.996,
+    "end": 172.236,
     "text": "part"
   },
   {
-    "start": 172.12,
-    "end": 172.32,
+    "start": 172.256,
+    "end": 172.356,
     "text": "of"
   },
   {
-    "start": 172.32,
-    "end": 172.58,
+    "start": 172.356,
+    "end": 172.676,
     "text": "Saudi"
   },
   {
-    "start": 172.58,
-    "end": 173.24,
+    "start": 172.716,
+    "end": 173.196,
     "text": "Arabia’s"
   },
   {
-    "start": 173.24,
-    "end": 173.34,
+    "start": 173.216,
+    "end": 173.476,
     "text": "bid"
   },
   {
-    "start": 173.34,
-    "end": 173.62,
+    "start": 173.516,
+    "end": 173.636,
     "text": "for"
   },
   {
-    "start": 173.62,
-    "end": 173.7,
+    "start": 173.636,
+    "end": 173.756,
     "text": "the"
   },
   {
-    "start": 173.7,
-    "end": 173.9,
+    "start": 173.756,
+    "end": 173.996,
     "text": "World"
   },
   {
-    "start": 173.9,
-    "end": 174.22,
+    "start": 174.036,
+    "end": 174.316,
     "text": "Cup"
   },
   {
-    "start": 174.22,
-    "end": 175.08,
+    "start": 174.896,
+    "end": 175.276,
     "text": "commits"
   },
   {
-    "start": 175.08,
-    "end": 175.4,
+    "start": 175.336,
+    "end": 175.456,
     "text": "the"
   },
   {
-    "start": 175.4,
-    "end": 175.84,
+    "start": 175.456,
+    "end": 175.936,
     "text": "country"
   },
   {
-    "start": 175.84,
-    "end": 176.3,
+    "start": 176.216,
+    "end": 176.356,
     "text": "to"
   },
   {
-    "start": 176.3,
-    "end": 176.9,
+    "start": 176.396,
+    "end": 176.856,
     "text": "embedding"
   },
   {
-    "start": 176.9,
-    "end": 177.2,
+    "start": 177.016,
+    "end": 177.296,
     "text": "ILO"
   },
   {
-    "start": 177.2,
-    "end": 177.98,
+    "start": 177.356,
+    "end": 177.976,
     "text": "standards"
   },
   {
-    "start": 177.98,
-    "end": 178.4,
+    "start": 178.356,
+    "end": 178.456,
     "text": "as"
   },
   {
-    "start": 178.4,
-    "end": 178.64,
+    "start": 178.516,
+    "end": 178.736,
     "text": "part"
   },
   {
-    "start": 178.64,
-    "end": 178.8,
+    "start": 178.756,
+    "end": 178.836,
     "text": "of"
   },
   {
-    "start": 178.8,
-    "end": 178.88,
+    "start": 178.836,
+    "end": 178.936,
     "text": "the"
   },
   {
-    "start": 178.88,
-    "end": 179.64,
+    "start": 178.936,
+    "end": 179.776,
     "text": "2034"
   },
   {
-    "start": 179.64,
-    "end": 180.54,
+    "start": 179.816,
+    "end": 180.436,
     "text": "process."
   },
   {
-    "start": 180.88,
-    "end": 181.28,
+    "start": 181.217,
+    "end": 181.297,
     "text": "In"
   },
   {
-    "start": 181.28,
-    "end": 181.38,
+    "start": 181.337,
+    "end": 181.397,
     "text": "a"
   },
   {
-    "start": 181.38,
-    "end": 181.64,
+    "start": 181.417,
+    "end": 181.737,
     "text": "letter"
   },
   {
-    "start": 181.64,
-    "end": 181.88,
+    "start": 181.797,
+    "end": 181.917,
     "text": "to"
   },
   {
-    "start": 181.88,
-    "end": 182.16,
+    "start": 181.937,
+    "end": 182.277,
     "text": "Human"
   },
   {
-    "start": 182.16,
-    "end": 182.42,
+    "start": 182.297,
+    "end": 182.597,
     "text": "Rights"
   },
   {
-    "start": 182.42,
-    "end": 182.7,
+    "start": 182.597,
+    "end": 182.857,
     "text": "Watch"
   },
   {
-    "start": 182.7,
-    "end": 182.94,
+    "start": 182.877,
+    "end": 182.957,
     "text": "in"
   },
   {
-    "start": 182.94,
-    "end": 183.32,
+    "start": 183.037,
+    "end": 183.397,
     "text": "April,"
   },
   {
-    "start": 183.96,
-    "end": 184.04,
+    "start": 183.957,
+    "end": 184.077,
     "text": "the"
   },
   {
-    "start": 184.04,
-    "end": 184.36,
+    "start": 184.097,
+    "end": 184.617,
     "text": "secretary"
   },
   {
-    "start": 184.36,
-    "end": 184.92,
+    "start": 184.617,
+    "end": 185.037,
     "text": "general"
   },
   {
-    "start": 184.92,
-    "end": 185.24,
+    "start": 185.217,
+    "end": 185.297,
     "text": "of"
   },
   {
-    "start": 185.24,
-    "end": 185.6,
+    "start": 185.337,
+    "end": 185.757,
     "text": "Fifa"
   },
   {
-    "start": 185.6,
-    "end": 186.26,
+    "start": 186.137,
+    "end": 186.387,
     "text": "wrote"
   },
   {
-    "start": 186.26,
-    "end": 186.26,
+    "start": 186.387,
+    "end": 186.567,
     "text": "that"
   },
   {
-    "start": 186.26,
-    "end": 186.62,
+    "start": 186.567,
+    "end": 186.677,
     "text": "“the"
   },
   {
-    "start": 186.62,
-    "end": 186.86,
+    "start": 186.677,
+    "end": 186.937,
     "text": "work"
   },
   {
-    "start": 186.86,
-    "end": 187.08,
+    "start": 186.997,
+    "end": 187.117,
     "text": "to"
   },
   {
-    "start": 187.08,
-    "end": 187.52,
+    "start": 187.197,
+    "end": 187.637,
     "text": "implement"
   },
   {
-    "start": 187.52,
-    "end": 187.72,
+    "start": 187.657,
+    "end": 187.757,
     "text": "the"
   },
   {
-    "start": 187.72,
-    "end": 187.98,
+    "start": 187.777,
+    "end": 188.097,
     "text": "measures"
   },
   {
-    "start": 187.98,
-    "end": 188.54,
+    "start": 188.217,
+    "end": 188.777,
     "text": "outlined"
   },
   {
-    "start": 188.54,
-    "end": 188.94,
+    "start": 188.877,
+    "end": 188.977,
     "text": "in"
   },
   {
-    "start": 188.94,
-    "end": 189.06,
+    "start": 188.997,
+    "end": 189.097,
     "text": "the"
   },
   {
-    "start": 189.06,
-    "end": 189.2,
+    "start": 189.117,
+    "end": 189.297,
     "text": "bid"
   },
   {
-    "start": 189.2,
-    "end": 189.8,
+    "start": 189.337,
+    "end": 189.897,
     "text": "strategy"
   },
   {
-    "start": 189.8,
-    "end": 190.38,
+    "start": 190.297,
+    "end": 190.457,
     "text": "has"
   },
   {
-    "start": 190.38,
-    "end": 190.98,
+    "start": 190.497,
+    "end": 191.077,
     "text": "started"
   },
   {
-    "start": 190.98,
-    "end": 191.68,
+    "start": 191.638,
+    "end": 191.758,
     "text": "and"
   },
   {
-    "start": 191.68,
-    "end": 191.84,
+    "start": 191.778,
+    "end": 191.878,
     "text": "is"
   },
   {
-    "start": 191.84,
-    "end": 191.92,
+    "start": 191.898,
+    "end": 191.958,
     "text": "a"
   },
   {
-    "start": 191.92,
-    "end": 192.4,
+    "start": 191.958,
+    "end": 192.518,
     "text": "priority"
   },
   {
-    "start": 192.4,
-    "end": 192.64,
+    "start": 192.558,
+    "end": 192.698,
     "text": "for"
   },
   {
-    "start": 192.64,
-    "end": 192.98,
+    "start": 192.698,
+    "end": 193.078,
     "text": "Fifa”."
   },
   {
-    "start": 193.73,
-    "end": 194.16,
+    "start": 194.098,
+    "end": 194.218,
     "text": "The"
   },
   {
-    "start": 194.16,
-    "end": 194.44,
+    "start": 194.238,
+    "end": 194.518,
     "text": "trade"
   },
   {
-    "start": 194.44,
-    "end": 194.8,
+    "start": 194.618,
+    "end": 194.878,
     "text": "union"
   },
   {
-    "start": 194.8,
-    "end": 195.32,
+    "start": 194.938,
+    "end": 195.458,
     "text": "complaint"
   },
   {
-    "start": 195.32,
-    "end": 195.98,
+    "start": 195.958,
+    "end": 196.058,
     "text": "is"
   },
   {
-    "start": 195.98,
-    "end": 196.44,
+    "start": 196.078,
+    "end": 196.558,
     "text": "understood"
   },
   {
-    "start": 196.44,
-    "end": 196.66,
+    "start": 196.598,
+    "end": 196.698,
     "text": "to"
   },
   {
-    "start": 196.66,
-    "end": 197.04,
+    "start": 196.758,
+    "end": 197.318,
     "text": "acknowledge"
   },
   {
-    "start": 197.04,
-    "end": 197.68,
+    "start": 197.598,
+    "end": 197.758,
     "text": "that"
   },
   {
-    "start": 197.68,
-    "end": 197.92,
+    "start": 197.758,
+    "end": 197.938,
     "text": "this"
   },
   {
-    "start": 197.92,
-    "end": 198.32,
+    "start": 197.978,
+    "end": 198.538,
     "text": "dialogue"
   },
   {
-    "start": 198.32,
-    "end": 198.72,
+    "start": 198.558,
+    "end": 198.778,
     "text": "has"
   },
   {
-    "start": 198.72,
-    "end": 199.18,
+    "start": 198.858,
+    "end": 199.198,
     "text": "begun."
   },
   {
-    "start": 200.76,
-    "end": 202.0,
+    "start": 202.559,
+    "end": 202.559,
     "text": "[…]"
   },
   {
-    "start": 202.58,
-    "end": 202.78,
+    "start": 202.559,
+    "end": 202.879,
     "text": "June"
   },
   {
-    "start": 202.78,
-    "end": 203.84,
+    "start": 203.099,
+    "end": 204.139,
     "text": "2025"
-  },
-  {
-    "start": 203.84,
-    "end": 203.84,
-    "text": "126/140"
   }
 ]

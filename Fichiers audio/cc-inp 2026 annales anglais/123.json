@@ -1,2332 +1,2327 @@
 [
   {
-    "start": 0.0,
-    "end": 2.88,
+    "start": 2.66,
+    "end": 2.92,
     "text": "WE’RE"
   },
   {
-    "start": 2.88,
-    "end": 3.18,
+    "start": 2.92,
+    "end": 3.3,
     "text": "KILLING"
   },
   {
-    "start": 3.18,
-    "end": 3.5,
+    "start": 3.44,
+    "end": 3.54,
     "text": "OUR"
   },
   {
-    "start": 3.5,
-    "end": 4.12,
+    "start": 3.64,
+    "end": 4.22,
     "text": "INTERNAL"
   },
   {
-    "start": 4.12,
-    "end": 4.92,
+    "start": 4.32,
+    "end": 5.06,
     "text": "ECOSYSTEM"
   },
   {
-    "start": 6.08,
-    "end": 6.32,
+    "start": 6.2,
+    "end": 6.42,
     "text": "Each"
   },
   {
-    "start": 6.32,
-    "end": 6.74,
+    "start": 6.46,
+    "end": 6.8,
     "text": "human"
   },
   {
-    "start": 6.74,
-    "end": 7.1,
+    "start": 6.86,
+    "end": 7.18,
     "text": "body"
   },
   {
-    "start": 7.1,
-    "end": 7.48,
+    "start": 7.4,
+    "end": 7.5,
     "text": "is"
   },
   {
-    "start": 7.48,
-    "end": 7.74,
+    "start": 7.54,
+    "end": 7.84,
     "text": "home"
   },
   {
-    "start": 7.74,
-    "end": 8.02,
+    "start": 7.92,
+    "end": 8.04,
     "text": "to"
   },
   {
-    "start": 8.02,
-    "end": 8.18,
+    "start": 8.08,
+    "end": 8.22,
     "text": "its"
   },
   {
-    "start": 8.18,
-    "end": 8.46,
+    "start": 8.32,
+    "end": 8.48,
     "text": "own"
   },
   {
-    "start": 8.46,
-    "end": 8.8,
+    "start": 8.52,
+    "end": 8.94,
     "text": "miniature"
   },
   {
-    "start": 8.8,
-    "end": 9.62,
+    "start": 9.0,
+    "end": 9.74,
     "text": "ecosystem,"
   },
   {
-    "start": 10.38,
-    "end": 10.5,
+    "start": 10.36,
+    "end": 10.58,
     "text": "made"
   },
   {
-    "start": 10.5,
-    "end": 10.72,
+    "start": 10.64,
+    "end": 10.74,
     "text": "up"
   },
   {
-    "start": 10.72,
+    "start": 10.8,
     "end": 10.88,
     "text": "of"
   },
   {
-    "start": 10.88,
-    "end": 11.24,
+    "start": 10.94,
+    "end": 11.42,
     "text": "trillions"
   },
   {
-    "start": 11.24,
+    "start": 11.44,
     "end": 11.52,
     "text": "of"
   },
   {
-    "start": 11.52,
-    "end": 12.1,
+    "start": 11.54,
+    "end": 12.2,
     "text": "bacteria,"
   },
   {
-    "start": 12.1,
+    "start": 12.66,
     "end": 12.76,
     "text": "as"
   },
   {
-    "start": 12.76,
-    "end": 12.88,
+    "start": 12.78,
+    "end": 12.96,
     "text": "well"
   },
   {
-    "start": 12.88,
-    "end": 13.0,
+    "start": 12.96,
+    "end": 13.04,
     "text": "as"
   },
   {
-    "start": 13.0,
-    "end": 13.28,
+    "start": 13.06,
+    "end": 13.42,
     "text": "smaller"
   },
   {
-    "start": 13.28,
-    "end": 13.9,
+    "start": 13.42,
+    "end": 14.04,
     "text": "communities"
   },
   {
-    "start": 13.9,
-    "end": 14.24,
+    "start": 14.14,
+    "end": 14.22,
     "text": "of"
   },
   {
-    "start": 14.24,
-    "end": 14.56,
+    "start": 14.28,
+    "end": 14.68,
     "text": "fungi"
   },
   {
-    "start": 14.56,
-    "end": 14.94,
+    "start": 14.821,
+    "end": 14.961,
     "text": "and"
   },
   {
-    "start": 14.94,
-    "end": 15.38,
+    "start": 14.981,
+    "end": 15.621,
     "text": "viruses."
   },
   {
-    "start": 16.16,
-    "end": 16.48,
+    "start": 16.341,
+    "end": 16.501,
     "text": "They"
   },
   {
-    "start": 16.48,
-    "end": 16.68,
+    "start": 16.541,
+    "end": 16.721,
     "text": "live"
   },
   {
-    "start": 16.68,
-    "end": 16.8,
+    "start": 16.721,
+    "end": 16.821,
     "text": "in"
   },
   {
-    "start": 16.8,
-    "end": 16.86,
+    "start": 16.821,
+    "end": 16.881,
     "text": "a"
   },
   {
-    "start": 16.86,
-    "end": 17.36,
+    "start": 16.881,
+    "end": 17.441,
     "text": "community"
   },
   {
-    "start": 17.36,
-    "end": 17.78,
+    "start": 17.721,
+    "end": 17.801,
     "text": "in"
   },
   {
-    "start": 17.78,
-    "end": 17.9,
+    "start": 17.821,
+    "end": 17.941,
     "text": "the"
   },
   {
-    "start": 17.9,
-    "end": 18.14,
+    "start": 17.941,
+    "end": 18.201,
     "text": "same"
   },
   {
-    "start": 18.14,
-    "end": 18.38,
+    "start": 18.241,
+    "end": 18.421,
     "text": "way"
   },
   {
-    "start": 18.38,
-    "end": 18.78,
+    "start": 18.561,
+    "end": 18.981,
     "text": "animals,"
   },
   {
-    "start": 19.26,
-    "end": 19.28,
+    "start": 19.101,
+    "end": 19.461,
     "text": "trees,"
   },
   {
-    "start": 19.58,
-    "end": 19.78,
+    "start": 19.541,
+    "end": 19.861,
     "text": "water"
   },
   {
-    "start": 19.78,
-    "end": 19.98,
+    "start": 19.881,
+    "end": 20.001,
     "text": "and"
   },
   {
-    "start": 19.98,
-    "end": 20.24,
+    "start": 20.021,
+    "end": 20.361,
     "text": "rocks"
   },
   {
-    "start": 20.24,
-    "end": 20.54,
+    "start": 20.461,
+    "end": 20.661,
     "text": "live"
   },
   {
-    "start": 20.54,
-    "end": 20.9,
+    "start": 20.661,
+    "end": 21.061,
     "text": "together"
   },
   {
-    "start": 20.9,
-    "end": 21.18,
+    "start": 21.101,
+    "end": 21.181,
     "text": "in"
   },
   {
-    "start": 21.18,
-    "end": 21.28,
+    "start": 21.201,
+    "end": 21.261,
     "text": "a"
   },
   {
-    "start": 21.28,
-    "end": 21.56,
+    "start": 21.301,
+    "end": 21.781,
     "text": "forest."
   },
   {
-    "start": 22.46,
-    "end": 22.84,
+    "start": 22.681,
+    "end": 22.921,
     "text": "These"
   },
   {
-    "start": 22.84,
-    "end": 23.44,
+    "start": 23.021,
+    "end": 23.641,
     "text": "microscopic"
   },
   {
-    "start": 23.44,
-    "end": 24.0,
+    "start": 23.681,
+    "end": 24.121,
     "text": "worlds"
   },
   {
-    "start": 24.0,
-    "end": 24.58,
+    "start": 24.521,
+    "end": 24.641,
     "text": "are"
   },
   {
-    "start": 24.58,
-    "end": 24.82,
+    "start": 24.641,
+    "end": 24.901,
     "text": "known"
   },
   {
-    "start": 24.82,
-    "end": 25.04,
+    "start": 24.961,
+    "end": 25.071,
     "text": "as"
   },
   {
-    "start": 25.04,
-    "end": 25.16,
+    "start": 25.071,
+    "end": 25.161,
     "text": "the"
   },
   {
-    "start": 25.16,
-    "end": 25.44,
+    "start": 25.181,
+    "end": 25.501,
     "text": "human"
   },
   {
-    "start": 25.44,
-    "end": 26.48,
+    "start": 25.601,
+    "end": 26.441,
     "text": "microbiome."
   },
   {
-    "start": 27.62,
-    "end": 28.02,
+    "start": 27.601,
+    "end": 28.101,
     "text": "Picturing"
   },
   {
-    "start": 28.02,
-    "end": 28.58,
+    "start": 28.141,
+    "end": 28.821,
     "text": "microbes"
   },
   {
-    "start": 28.58,
-    "end": 29.04,
+    "start": 28.961,
+    "end": 29.141,
     "text": "all"
   },
   {
-    "start": 29.04,
-    "end": 29.34,
+    "start": 29.181,
+    "end": 29.381,
     "text": "over"
   },
   {
-    "start": 29.34,
-    "end": 29.52,
+    "start": 29.461,
+    "end": 29.561,
     "text": "our"
   },
   {
-    "start": 29.52,
-    "end": 29.88,
+    "start": 29.581,
+    "end": 30.001,
     "text": "bodies"
   },
   {
-    "start": 29.88,
-    "end": 30.6,
+    "start": 30.461,
+    "end": 30.701,
     "text": "might"
   },
   {
-    "start": 30.6,
-    "end": 31.08,
+    "start": 30.761,
+    "end": 31.101,
     "text": "sound"
   },
   {
-    "start": 31.08,
-    "end": 31.72,
+    "start": 31.221,
+    "end": 31.821,
     "text": "unnerving,"
   },
   {
-    "start": 32.28,
-    "end": 32.46,
+    "start": 32.361,
+    "end": 32.501,
     "text": "but"
   },
   {
-    "start": 32.46,
-    "end": 32.76,
+    "start": 32.521,
+    "end": 32.741,
     "text": "these"
   },
   {
-    "start": 32.76,
-    "end": 33.26,
+    "start": 32.881,
+    "end": 33.681,
     "text": "ecosystems"
   },
   {
-    "start": 33.26,
-    "end": 33.94,
+    "start": 33.761,
+    "end": 34.001,
     "text": "help"
   },
   {
-    "start": 33.94,
-    "end": 34.14,
+    "start": 34.061,
+    "end": 34.161,
     "text": "us"
   },
   {
-    "start": 34.14,
-    "end": 34.34,
+    "start": 34.181,
+    "end": 34.401,
     "text": "stay"
   },
   {
-    "start": 34.34,
-    "end": 34.76,
+    "start": 34.421,
+    "end": 34.841,
     "text": "healthy."
   },
   {
-    "start": 35.46,
-    "end": 35.66,
+    "start": 35.601,
+    "end": 35.681,
     "text": "In"
   },
   {
-    "start": 35.66,
-    "end": 35.78,
+    "start": 35.681,
+    "end": 35.801,
     "text": "the"
   },
   {
-    "start": 35.78,
-    "end": 35.98,
+    "start": 35.821,
+    "end": 36.061,
     "text": "same"
   },
   {
-    "start": 35.98,
-    "end": 36.26,
+    "start": 36.101,
+    "end": 36.301,
     "text": "way"
   },
   {
-    "start": 36.26,
-    "end": 36.52,
+    "start": 36.441,
+    "end": 36.521,
     "text": "as"
   },
   {
-    "start": 36.52,
-    "end": 36.66,
+    "start": 36.561,
+    "end": 36.661,
     "text": "we"
   },
   {
-    "start": 36.66,
-    "end": 36.84,
+    "start": 36.701,
+    "end": 36.901,
     "text": "need"
   },
   {
-    "start": 36.84,
-    "end": 37.0,
+    "start": 36.921,
+    "end": 37.021,
     "text": "to"
   },
   {
-    "start": 37.0,
-    "end": 37.34,
+    "start": 37.021,
+    "end": 37.441,
     "text": "preserve"
   },
   {
-    "start": 37.34,
-    "end": 37.8,
+    "start": 37.541,
+    "end": 38.261,
     "text": "ecosystems"
   },
   {
-    "start": 37.8,
-    "end": 38.38,
+    "start": 38.321,
+    "end": 38.401,
     "text": "in"
   },
   {
-    "start": 38.38,
-    "end": 38.84,
+    "start": 38.481,
+    "end": 38.961,
     "text": "nature,"
   },
   {
-    "start": 39.36,
-    "end": 39.56,
+    "start": 39.461,
+    "end": 39.581,
     "text": "we"
   },
   {
-    "start": 39.56,
-    "end": 39.9,
+    "start": 39.681,
+    "end": 39.961,
     "text": "also"
   },
   {
-    "start": 39.9,
-    "end": 40.16,
+    "start": 40.021,
+    "end": 40.261,
     "text": "need"
   },
   {
-    "start": 40.16,
-    "end": 40.4,
+    "start": 40.301,
+    "end": 40.421,
     "text": "to"
   },
   {
-    "start": 40.4,
-    "end": 40.7,
+    "start": 40.421,
+    "end": 40.801,
     "text": "preserve"
   },
   {
-    "start": 40.7,
-    "end": 40.9,
+    "start": 40.801,
+    "end": 40.941,
     "text": "them"
   },
   {
-    "start": 40.9,
-    "end": 41.02,
+    "start": 40.961,
+    "end": 41.061,
     "text": "in"
   },
   {
-    "start": 41.02,
-    "end": 41.16,
+    "start": 41.101,
+    "end": 41.221,
     "text": "our"
   },
   {
-    "start": 41.16,
-    "end": 41.5,
+    "start": 41.221,
+    "end": 41.541,
     "text": "body."
   },
   {
-    "start": 42.26,
-    "end": 42.52,
+    "start": 42.401,
+    "end": 42.541,
     "text": "But"
   },
   {
-    "start": 42.52,
-    "end": 42.72,
+    "start": 42.561,
+    "end": 42.721,
     "text": "it’s"
   },
   {
-    "start": 42.72,
-    "end": 42.86,
+    "start": 42.741,
+    "end": 42.901,
     "text": "not"
   },
   {
-    "start": 42.86,
-    "end": 43.22,
+    "start": 43.101,
+    "end": 43.281,
     "text": "all"
   },
   {
-    "start": 43.22,
-    "end": 43.58,
+    "start": 43.401,
+    "end": 43.661,
     "text": "about"
   },
   {
-    "start": 43.58,
-    "end": 43.78,
+    "start": 43.681,
+    "end": 43.801,
     "text": "the"
   },
   {
-    "start": 43.78,
-    "end": 44.0,
+    "start": 43.801,
+    "end": 44.122,
     "text": "gut."
   },
   {
-    "start": 45.12,
-    "end": 45.66,
+    "start": 45.102,
+    "end": 45.682,
     "text": "Microbes"
   },
   {
-    "start": 45.66,
-    "end": 45.86,
+    "start": 45.802,
+    "end": 45.882,
     "text": "in"
   },
   {
-    "start": 45.86,
-    "end": 45.98,
+    "start": 45.902,
+    "end": 46.002,
     "text": "the"
   },
   {
-    "start": 45.98,
-    "end": 46.34,
+    "start": 46.002,
+    "end": 46.482,
     "text": "vagina"
   },
   {
-    "start": 46.34,
-    "end": 46.78,
+    "start": 46.642,
+    "end": 46.862,
     "text": "keep"
   },
   {
-    "start": 46.78,
-    "end": 46.98,
+    "start": 46.902,
+    "end": 47.002,
     "text": "it"
   },
   {
-    "start": 46.98,
-    "end": 47.32,
+    "start": 47.022,
+    "end": 47.462,
     "text": "acidic"
   },
   {
-    "start": 47.32,
-    "end": 47.82,
+    "start": 47.762,
+    "end": 47.862,
     "text": "and"
   },
   {
-    "start": 47.82,
-    "end": 48.12,
+    "start": 47.882,
+    "end": 48.302,
     "text": "protect"
   },
   {
-    "start": 48.12,
-    "end": 48.42,
+    "start": 48.362,
+    "end": 48.462,
     "text": "it"
   },
   {
-    "start": 48.42,
-    "end": 48.6,
+    "start": 48.502,
+    "end": 48.642,
     "text": "from"
   },
   {
-    "start": 48.6,
-    "end": 49.02,
+    "start": 48.682,
+    "end": 49.142,
     "text": "invading"
   },
   {
-    "start": 49.02,
-    "end": 49.7,
+    "start": 49.142,
+    "end": 49.762,
     "text": "bacteria,"
   },
   {
-    "start": 50.12,
-    "end": 50.32,
+    "start": 50.182,
+    "end": 50.382,
     "text": "while"
   },
   {
-    "start": 50.32,
-    "end": 50.52,
+    "start": 50.382,
+    "end": 50.622,
     "text": "those"
   },
   {
-    "start": 50.52,
-    "end": 50.68,
+    "start": 50.642,
+    "end": 50.722,
     "text": "on"
   },
   {
-    "start": 50.68,
-    "end": 50.82,
+    "start": 50.722,
+    "end": 50.842,
     "text": "the"
   },
   {
-    "start": 50.82,
-    "end": 51.16,
+    "start": 50.862,
+    "end": 51.142,
     "text": "skin"
   },
   {
-    "start": 51.16,
-    "end": 51.64,
+    "start": 51.562,
+    "end": 51.682,
     "text": "are"
   },
   {
-    "start": 51.64,
-    "end": 52.12,
+    "start": 51.682,
+    "end": 52.442,
     "text": "specialists"
   },
   {
-    "start": 52.12,
-    "end": 52.68,
+    "start": 52.562,
+    "end": 52.662,
     "text": "in"
   },
   {
-    "start": 52.68,
-    "end": 53.02,
+    "start": 52.722,
+    "end": 53.062,
     "text": "wound"
   },
   {
-    "start": 53.02,
-    "end": 53.48,
+    "start": 53.102,
+    "end": 53.562,
     "text": "healing."
   },
   {
-    "start": 54.16,
-    "end": 54.54,
+    "start": 54.402,
+    "end": 54.582,
     "text": "More"
   },
   {
-    "start": 54.54,
-    "end": 54.7,
+    "start": 54.582,
+    "end": 54.722,
     "text": "than"
   },
   {
-    "start": 54.7,
-    "end": 55.24,
+    "start": 54.842,
+    "end": 55.342,
     "text": "100"
   },
   {
-    "start": 55.24,
-    "end": 55.74,
+    "start": 55.382,
+    "end": 56.002,
     "text": "species"
   },
   {
-    "start": 55.74,
-    "end": 56.2,
+    "start": 56.122,
+    "end": 56.202,
     "text": "of"
   },
   {
-    "start": 56.2,
-    "end": 56.56,
+    "start": 56.262,
+    "end": 56.682,
     "text": "fungi"
   },
   {
-    "start": 56.56,
-    "end": 56.96,
+    "start": 56.842,
+    "end": 57.022,
     "text": "live"
   },
   {
-    "start": 56.96,
-    "end": 57.1,
+    "start": 57.022,
+    "end": 57.102,
     "text": "on"
   },
   {
-    "start": 57.1,
-    "end": 57.18,
+    "start": 57.122,
+    "end": 57.222,
     "text": "the"
   },
   {
-    "start": 57.18,
-    "end": 57.44,
+    "start": 57.242,
+    "end": 57.502,
     "text": "feet"
   },
   {
-    "start": 57.44,
-    "end": 57.86,
+    "start": 57.622,
+    "end": 57.982,
     "text": "alone"
   },
   {
-    "start": 57.86,
-    "end": 58.42,
+    "start": 58.482,
+    "end": 58.482,
     "text": "–"
   },
   {
-    "start": 58.42,
-    "end": 58.64,
+    "start": 58.482,
+    "end": 58.702,
     "text": "every"
   },
   {
-    "start": 58.64,
-    "end": 59.14,
+    "start": 58.702,
+    "end": 59.202,
     "text": "community"
   },
   {
-    "start": 59.14,
-    "end": 59.32,
+    "start": 59.242,
+    "end": 59.342,
     "text": "is"
   },
   {
-    "start": 59.32,
-    "end": 59.68,
+    "start": 59.342,
+    "end": 59.822,
     "text": "different."
   },
   {
-    "start": 60.58,
-    "end": 60.78,
+    "start": 60.682,
+    "end": 60.802,
     "text": "The"
   },
   {
-    "start": 60.78,
-    "end": 60.98,
+    "start": 60.802,
+    "end": 61.002,
     "text": "New"
   },
   {
-    "start": 60.98,
-    "end": 61.38,
+    "start": 61.082,
+    "end": 61.502,
     "text": "Science"
   },
   {
-    "start": 61.38,
-    "end": 61.64,
+    "start": 61.542,
+    "end": 61.642,
     "text": "of"
   },
   {
-    "start": 61.64,
-    "end": 61.72,
+    "start": 61.642,
+    "end": 61.742,
     "text": "the"
   },
   {
-    "start": 61.72,
-    "end": 62.62,
+    "start": 61.762,
+    "end": 62.622,
     "text": "Microbiome,"
   },
   {
-    "start": 62.62,
-    "end": 63.36,
+    "start": 63.022,
+    "end": 63.602,
     "text": "describes"
   },
   {
-    "start": 63.36,
-    "end": 63.7,
+    "start": 63.622,
+    "end": 63.742,
     "text": "the"
   },
   {
-    "start": 63.7,
-    "end": 63.88,
+    "start": 63.742,
+    "end": 64.022,
     "text": "loss"
   },
   {
-    "start": 63.88,
-    "end": 64.12,
+    "start": 64.062,
+    "end": 64.142,
     "text": "of"
   },
   {
-    "start": 64.12,
-    "end": 64.76,
+    "start": 64.182,
+    "end": 64.762,
     "text": "microbial"
   },
   {
-    "start": 64.76,
-    "end": 65.18,
+    "start": 64.802,
+    "end": 65.682,
     "text": "biodiversity"
   },
   {
-    "start": 65.18,
-    "end": 66.08,
+    "start": 65.842,
+    "end": 66.302,
     "text": "inside"
   },
   {
-    "start": 66.08,
-    "end": 66.42,
+    "start": 66.342,
+    "end": 66.462,
     "text": "our"
   },
   {
-    "start": 66.42,
-    "end": 66.78,
+    "start": 66.482,
+    "end": 66.922,
     "text": "bodies"
   },
   {
-    "start": 66.78,
-    "end": 67.6,
+    "start": 67.542,
+    "end": 67.642,
     "text": "as"
   },
   {
-    "start": 67.6,
-    "end": 67.76,
+    "start": 67.682,
+    "end": 67.762,
     "text": "an"
   },
   {
-    "start": 67.76,
-    "end": 68.3,
+    "start": 67.802,
+    "end": 68.322,
     "text": "“internal"
   },
   {
-    "start": 68.3,
-    "end": 68.78,
+    "start": 68.422,
+    "end": 68.882,
     "text": "climate"
   },
   {
-    "start": 68.78,
-    "end": 69.58,
+    "start": 68.962,
+    "end": 69.522,
     "text": "crisis”."
   },
   {
-    "start": 70.38,
-    "end": 71.02,
+    "start": 70.402,
+    "end": 71.182,
     "text": "Microbiomes"
   },
   {
-    "start": 71.02,
-    "end": 71.4,
+    "start": 71.322,
+    "end": 71.442,
     "text": "are"
   },
   {
-    "start": 71.4,
-    "end": 71.64,
+    "start": 71.442,
+    "end": 71.682,
     "text": "being"
   },
   {
-    "start": 71.64,
-    "end": 72.12,
+    "start": 71.702,
+    "end": 72.322,
     "text": "destroyed"
   },
   {
-    "start": 72.12,
-    "end": 72.5,
+    "start": 72.402,
+    "end": 72.522,
     "text": "by"
   },
   {
-    "start": 72.5,
-    "end": 72.62,
+    "start": 72.542,
+    "end": 72.662,
     "text": "the"
   },
   {
-    "start": 72.62,
-    "end": 73.04,
+    "start": 72.662,
+    "end": 73.162,
     "text": "misuse"
   },
   {
-    "start": 73.04,
-    "end": 73.34,
+    "start": 73.182,
+    "end": 73.262,
     "text": "of"
   },
   {
-    "start": 73.34,
-    "end": 73.58,
+    "start": 73.302,
+    "end": 73.883,
     "text": "medicines"
   },
   {
-    "start": 73.58,
-    "end": 74.34,
+    "start": 74.323,
+    "end": 74.323,
     "text": "–"
   },
   {
-    "start": 74.34,
-    "end": 74.92,
+    "start": 74.323,
+    "end": 75.023,
     "text": "particularly"
   },
   {
-    "start": 74.92,
-    "end": 75.82,
+    "start": 75.123,
+    "end": 76.023,
     "text": "antibiotics"
   },
   {
-    "start": 75.82,
-    "end": 76.44,
+    "start": 76.563,
+    "end": 76.563,
     "text": "–"
   },
   {
-    "start": 76.44,
-    "end": 76.66,
+    "start": 76.563,
+    "end": 76.723,
     "text": "by"
   },
   {
-    "start": 76.66,
-    "end": 77.74,
+    "start": 76.863,
+    "end": 77.663,
     "text": "ultra-processed"
   },
   {
-    "start": 77.74,
-    "end": 78.14,
+    "start": 77.703,
+    "end": 78.143,
     "text": "foods"
   },
   {
-    "start": 78.14,
-    "end": 78.56,
+    "start": 78.503,
+    "end": 78.613,
     "text": "and"
   },
   {
-    "start": 78.56,
-    "end": 78.7,
+    "start": 78.613,
+    "end": 78.743,
     "text": "by"
   },
   {
-    "start": 78.7,
-    "end": 78.84,
+    "start": 78.763,
+    "end": 78.863,
     "text": "the"
   },
   {
-    "start": 78.84,
-    "end": 79.02,
+    "start": 78.883,
+    "end": 79.123,
     "text": "loss"
   },
   {
-    "start": 79.02,
-    "end": 79.2,
+    "start": 79.123,
+    "end": 79.203,
     "text": "of"
   },
   {
-    "start": 79.2,
-    "end": 79.64,
+    "start": 79.263,
+    "end": 79.783,
     "text": "contact"
   },
   {
-    "start": 79.64,
-    "end": 79.9,
+    "start": 79.803,
+    "end": 79.943,
     "text": "with"
   },
   {
-    "start": 79.9,
-    "end": 80.02,
+    "start": 79.963,
+    "end": 80.043,
     "text": "a"
   },
   {
-    "start": 80.02,
-    "end": 80.36,
+    "start": 80.063,
+    "end": 80.463,
     "text": "healthy"
   },
   {
-    "start": 80.36,
-    "end": 80.76,
+    "start": 80.523,
+    "end": 80.883,
     "text": "natural"
   },
   {
-    "start": 80.76,
-    "end": 81.54,
+    "start": 80.923,
+    "end": 81.603,
     "text": "environment."
   },
   {
-    "start": 82.38,
-    "end": 82.76,
+    "start": 82.703,
+    "end": 82.783,
     "text": "A"
   },
   {
-    "start": 82.76,
-    "end": 83.04,
+    "start": 82.783,
+    "end": 83.123,
     "text": "growing"
   },
   {
-    "start": 83.04,
-    "end": 83.38,
+    "start": 83.143,
+    "end": 83.463,
     "text": "body"
   },
   {
-    "start": 83.38,
-    "end": 83.54,
+    "start": 83.483,
+    "end": 83.563,
     "text": "of"
   },
   {
-    "start": 83.54,
-    "end": 84.0,
+    "start": 83.603,
+    "end": 84.223,
     "text": "research"
   },
   {
-    "start": 84.0,
-    "end": 84.66,
+    "start": 84.603,
+    "end": 84.703,
     "text": "is"
   },
   {
-    "start": 84.66,
-    "end": 85.02,
+    "start": 84.763,
+    "end": 85.183,
     "text": "linking"
   },
   {
-    "start": 85.02,
-    "end": 85.44,
+    "start": 85.283,
+    "end": 85.483,
     "text": "two"
   },
   {
-    "start": 85.44,
-    "end": 85.74,
+    "start": 85.523,
+    "end": 85.883,
     "text": "layers"
   },
   {
-    "start": 85.74,
-    "end": 86.08,
+    "start": 86.003,
+    "end": 86.083,
     "text": "of"
   },
   {
-    "start": 86.08,
-    "end": 86.78,
+    "start": 86.123,
+    "end": 87.063,
     "text": "biodiversity."
   },
   {
-    "start": 87.54,
-    "end": 87.78,
+    "start": 87.643,
+    "end": 87.843,
     "text": "There"
   },
   {
-    "start": 87.78,
-    "end": 87.94,
+    "start": 87.863,
+    "end": 87.943,
     "text": "is"
   },
   {
-    "start": 87.94,
-    "end": 88.06,
+    "start": 87.963,
+    "end": 88.083,
     "text": "the"
   },
   {
-    "start": 88.06,
-    "end": 88.32,
+    "start": 88.163,
+    "end": 88.443,
     "text": "outer"
   },
   {
-    "start": 88.32,
-    "end": 88.64,
+    "start": 88.443,
+    "end": 88.703,
     "text": "layer"
   },
   {
-    "start": 88.64,
-    "end": 88.94,
+    "start": 88.883,
+    "end": 88.963,
     "text": "of"
   },
   {
-    "start": 88.94,
-    "end": 89.56,
+    "start": 89.003,
+    "end": 89.963,
     "text": "biodiversity"
   },
   {
-    "start": 90.32,
-    "end": 90.66,
+    "start": 90.423,
+    "end": 90.783,
     "text": "(soil,"
   },
   {
-    "start": 91.0,
-    "end": 91.24,
+    "start": 90.943,
+    "end": 91.323,
     "text": "water,"
   },
   {
-    "start": 91.52,
-    "end": 91.66,
+    "start": 91.443,
+    "end": 91.883,
     "text": "plants,"
   },
   {
-    "start": 92.02,
-    "end": 92.18,
+    "start": 91.983,
+    "end": 92.323,
     "text": "animals,"
   },
   {
-    "start": 92.18,
-    "end": 92.7,
+    "start": 92.363,
+    "end": 92.543,
     "text": "etc),"
   },
   {
-    "start": 93.5,
-    "end": 93.58,
+    "start": 93.483,
+    "end": 93.603,
     "text": "and"
   },
   {
-    "start": 93.58,
-    "end": 93.74,
+    "start": 93.603,
+    "end": 93.763,
     "text": "then"
   },
   {
-    "start": 93.74,
-    "end": 93.88,
+    "start": 93.763,
+    "end": 93.943,
     "text": "there"
   },
   {
-    "start": 93.88,
-    "end": 94.04,
+    "start": 93.943,
+    "end": 94.043,
     "text": "is"
   },
   {
-    "start": 94.04,
-    "end": 94.14,
+    "start": 94.043,
+    "end": 94.163,
     "text": "the"
   },
   {
-    "start": 94.14,
-    "end": 94.36,
+    "start": 94.243,
+    "end": 94.443,
     "text": "inner"
   },
   {
-    "start": 94.36,
-    "end": 94.72,
+    "start": 94.463,
+    "end": 94.763,
     "text": "layer:"
   },
   {
-    "start": 95.14,
-    "end": 95.22,
+    "start": 95.143,
+    "end": 95.243,
     "text": "the"
   },
   {
-    "start": 95.22,
-    "end": 95.74,
+    "start": 95.263,
+    "end": 96.123,
     "text": "biodiversity"
   },
   {
-    "start": 95.74,
-    "end": 96.28,
+    "start": 96.163,
+    "end": 96.323,
     "text": "that"
   },
   {
-    "start": 96.28,
-    "end": 96.46,
+    "start": 96.343,
+    "end": 96.583,
     "text": "lives"
   },
   {
-    "start": 96.46,
-    "end": 96.92,
+    "start": 96.643,
+    "end": 96.963,
     "text": "within"
   },
   {
-    "start": 96.92,
-    "end": 97.3,
+    "start": 97.203,
+    "end": 97.343,
     "text": "and"
   },
   {
-    "start": 97.3,
-    "end": 97.6,
+    "start": 97.383,
+    "end": 97.703,
     "text": "upon"
   },
   {
-    "start": 97.6,
-    "end": 98.06,
+    "start": 97.963,
+    "end": 98.083,
     "text": "the"
   },
   {
-    "start": 98.06,
-    "end": 98.3,
+    "start": 98.083,
+    "end": 98.403,
     "text": "human"
   },
   {
-    "start": 98.3,
-    "end": 98.72,
+    "start": 98.423,
+    "end": 98.743,
     "text": "body."
   },
   {
-    "start": 100.52,
-    "end": 101.2,
+    "start": 100.403,
+    "end": 101.263,
     "text": "Urbanisation"
   },
   {
-    "start": 101.2,
-    "end": 101.94,
+    "start": 101.503,
+    "end": 102.003,
     "text": "isolates"
   },
   {
-    "start": 101.94,
-    "end": 102.28,
+    "start": 102.023,
+    "end": 102.343,
     "text": "people"
   },
   {
-    "start": 102.28,
-    "end": 102.5,
+    "start": 102.383,
+    "end": 102.543,
     "text": "from"
   },
   {
-    "start": 102.5,
-    "end": 102.94,
+    "start": 102.583,
+    "end": 103.044,
     "text": "nature,"
   },
   {
-    "start": 103.62,
-    "end": 103.86,
+    "start": 103.564,
+    "end": 104.164,
     "text": "reducing"
   },
   {
-    "start": 103.86,
-    "end": 104.42,
+    "start": 104.244,
+    "end": 104.524,
     "text": "time"
   },
   {
-    "start": 104.42,
-    "end": 104.88,
+    "start": 104.564,
+    "end": 104.904,
     "text": "spent"
   },
   {
-    "start": 104.88,
-    "end": 105.06,
+    "start": 104.984,
+    "end": 105.064,
     "text": "in"
   },
   {
-    "start": 105.06,
-    "end": 105.38,
+    "start": 105.104,
+    "end": 105.484,
     "text": "natural"
   },
   {
-    "start": 105.38,
-    "end": 106.0,
+    "start": 105.524,
+    "end": 106.104,
     "text": "spaces,"
   },
   {
-    "start": 106.58,
-    "end": 107.06,
+    "start": 106.584,
+    "end": 107.164,
     "text": "inhaling,"
   },
   {
-    "start": 107.36,
-    "end": 107.66,
+    "start": 107.344,
+    "end": 107.864,
     "text": "touching"
   },
   {
-    "start": 107.66,
-    "end": 108.18,
+    "start": 108.064,
+    "end": 108.184,
     "text": "and"
   },
   {
-    "start": 108.18,
-    "end": 108.7,
+    "start": 108.204,
+    "end": 108.824,
     "text": "ingesting"
   },
   {
-    "start": 108.7,
-    "end": 109.7,
+    "start": 109.224,
+    "end": 109.824,
     "text": "beneficial"
   },
   {
-    "start": 109.7,
-    "end": 111.3,
+    "start": 110.044,
+    "end": 111.224,
     "text": "microorganisms."
   },
   {
-    "start": 111.98,
-    "end": 112.46,
+    "start": 112.124,
+    "end": 112.564,
     "text": "Planners"
   },
   {
-    "start": 112.46,
-    "end": 112.72,
+    "start": 112.644,
+    "end": 112.764,
     "text": "are"
   },
   {
-    "start": 112.72,
-    "end": 113.28,
+    "start": 112.784,
+    "end": 113.364,
     "text": "exploring"
   },
   {
-    "start": 113.28,
-    "end": 113.56,
+    "start": 113.444,
+    "end": 113.604,
     "text": "how"
   },
   {
-    "start": 113.56,
-    "end": 114.0,
+    "start": 113.704,
+    "end": 114.144,
     "text": "cities"
   },
   {
-    "start": 114.0,
-    "end": 114.3,
+    "start": 114.184,
+    "end": 114.344,
     "text": "can"
   },
   {
-    "start": 114.3,
-    "end": 114.54,
+    "start": 114.364,
+    "end": 114.584,
     "text": "help"
   },
   {
-    "start": 114.54,
-    "end": 114.9,
+    "start": 114.684,
+    "end": 115.204,
     "text": "reconnect"
   },
   {
-    "start": 114.9,
-    "end": 115.52,
+    "start": 115.244,
+    "end": 115.584,
     "text": "people"
   },
   {
-    "start": 115.52,
-    "end": 115.7,
+    "start": 115.584,
+    "end": 115.724,
     "text": "with"
   },
   {
-    "start": 115.7,
-    "end": 116.1,
+    "start": 115.744,
+    "end": 116.184,
     "text": "nature"
   },
   {
-    "start": 116.1,
-    "end": 116.74,
+    "start": 116.884,
+    "end": 116.884,
     "text": "–"
   },
   {
-    "start": 116.74,
-    "end": 117.1,
+    "start": 116.884,
+    "end": 117.204,
     "text": "bringing"
   },
   {
-    "start": 117.1,
-    "end": 117.6,
+    "start": 117.244,
+    "end": 117.724,
     "text": "flowers,"
   },
   {
-    "start": 118.26,
-    "end": 118.54,
+    "start": 118.244,
+    "end": 118.624,
     "text": "healthy"
   },
   {
-    "start": 118.54,
-    "end": 118.88,
+    "start": 118.664,
+    "end": 118.984,
     "text": "water"
   },
   {
-    "start": 118.88,
-    "end": 119.26,
+    "start": 118.984,
+    "end": 119.384,
     "text": "bodies"
   },
   {
-    "start": 119.26,
-    "end": 119.6,
+    "start": 119.484,
+    "end": 119.604,
     "text": "and"
   },
   {
-    "start": 119.6,
-    "end": 119.86,
+    "start": 119.744,
+    "end": 119.904,
     "text": "old"
   },
   {
-    "start": 119.86,
-    "end": 120.16,
+    "start": 119.964,
+    "end": 120.344,
     "text": "trees"
   },
   {
-    "start": 120.16,
-    "end": 120.62,
+    "start": 120.464,
+    "end": 120.684,
     "text": "into"
   },
   {
-    "start": 120.62,
-    "end": 120.8,
+    "start": 120.724,
+    "end": 120.844,
     "text": "our"
   },
   {
-    "start": 120.8,
-    "end": 121.28,
+    "start": 120.844,
+    "end": 121.324,
     "text": "cities."
   },
   {
-    "start": 122.18,
-    "end": 122.82,
+    "start": 122.544,
+    "end": 123.044,
     "text": "Finland"
   },
   {
-    "start": 122.82,
-    "end": 123.3,
+    "start": 123.244,
+    "end": 123.344,
     "text": "is"
   },
   {
-    "start": 123.3,
-    "end": 123.62,
+    "start": 123.384,
+    "end": 123.724,
     "text": "leading"
   },
   {
-    "start": 123.62,
-    "end": 123.8,
+    "start": 123.724,
+    "end": 123.824,
     "text": "the"
   },
   {
-    "start": 123.8,
-    "end": 124.0,
+    "start": 123.824,
+    "end": 124.024,
     "text": "way"
   },
   {
-    "start": 124.0,
-    "end": 124.14,
+    "start": 124.064,
+    "end": 124.164,
     "text": "on"
   },
   {
-    "start": 124.14,
-    "end": 124.4,
+    "start": 124.204,
+    "end": 124.444,
     "text": "this"
   },
   {
-    "start": 124.4,
-    "end": 125.02,
+    "start": 124.924,
+    "end": 125.084,
     "text": "with"
   },
   {
-    "start": 125.02,
-    "end": 125.14,
+    "start": 125.084,
+    "end": 125.164,
     "text": "an"
   },
   {
-    "start": 125.14,
-    "end": 125.56,
+    "start": 125.204,
+    "end": 125.704,
     "text": "impressive"
   },
   {
-    "start": 125.56,
-    "end": 126.12,
+    "start": 125.724,
+    "end": 126.264,
     "text": "programme"
   },
   {
-    "start": 126.12,
-    "end": 126.4,
+    "start": 126.304,
+    "end": 126.444,
     "text": "to"
   },
   {
-    "start": 126.4,
-    "end": 126.7,
+    "start": 126.464,
+    "end": 126.784,
     "text": "boost"
   },
   {
-    "start": 126.7,
-    "end": 127.1,
+    "start": 126.844,
+    "end": 127.184,
     "text": "nature"
   },
   {
-    "start": 127.1,
-    "end": 127.52,
+    "start": 127.204,
+    "end": 127.704,
     "text": "contact"
   },
   {
-    "start": 127.52,
-    "end": 127.9,
+    "start": 127.804,
+    "end": 127.904,
     "text": "in"
   },
   {
-    "start": 127.9,
-    "end": 128.24,
+    "start": 127.944,
+    "end": 128.844,
     "text": "kindergartens."
   },
   {
-    "start": 129.0,
-    "end": 129.8,
+    "start": 129.624,
+    "end": 129.924,
     "text": "Across"
   },
   {
-    "start": 129.8,
-    "end": 130.04,
+    "start": 129.944,
+    "end": 130.064,
     "text": "the"
   },
   {
-    "start": 130.04,
-    "end": 130.44,
+    "start": 130.064,
+    "end": 130.504,
     "text": "country,"
   },
   {
-    "start": 130.44,
-    "end": 131.24,
+    "start": 130.924,
+    "end": 131.584,
     "text": "43"
   },
   {
-    "start": 131.24,
-    "end": 132.06,
+    "start": 131.644,
+    "end": 132.104,
     "text": "daycare"
   },
   {
-    "start": 132.06,
-    "end": 132.6,
+    "start": 132.124,
+    "end": 132.665,
     "text": "centres"
   },
   {
-    "start": 132.6,
-    "end": 133.14,
+    "start": 133.045,
+    "end": 133.205,
     "text": "have"
   },
   {
-    "start": 133.14,
-    "end": 133.36,
+    "start": 133.205,
+    "end": 133.405,
     "text": "been"
   },
   {
-    "start": 133.36,
-    "end": 133.82,
+    "start": 133.425,
+    "end": 133.905,
     "text": "awarded"
   },
   {
-    "start": 133.82,
-    "end": 134.08,
+    "start": 134.045,
+    "end": 134.105,
     "text": "a"
   },
   {
-    "start": 134.08,
-    "end": 134.46,
+    "start": 134.145,
+    "end": 134.565,
     "text": "total"
   },
   {
-    "start": 134.46,
-    "end": 134.78,
+    "start": 134.685,
+    "end": 134.785,
     "text": "of"
   },
   {
-    "start": 134.78,
-    "end": 135.78,
+    "start": 134.885,
+    "end": 135.945,
     "text": "€1m"
   },
   {
-    "start": 135.78,
-    "end": 136.5,
+    "start": 136.385,
+    "end": 136.525,
     "text": "to"
   },
   {
-    "start": 136.5,
-    "end": 137.14,
+    "start": 136.585,
+    "end": 137.165,
     "text": "rewild"
   },
   {
-    "start": 137.14,
-    "end": 137.38,
+    "start": 137.225,
+    "end": 137.425,
     "text": "their"
   },
   {
-    "start": 137.38,
-    "end": 137.76,
+    "start": 137.445,
+    "end": 137.905,
     "text": "yards"
   },
   {
-    "start": 137.76,
-    "end": 138.48,
+    "start": 138.405,
+    "end": 138.525,
     "text": "and"
   },
   {
-    "start": 138.48,
-    "end": 138.84,
+    "start": 138.565,
+    "end": 139.005,
     "text": "increase"
   },
   {
-    "start": 138.84,
-    "end": 139.58,
+    "start": 139.085,
+    "end": 139.565,
     "text": "children’s"
   },
   {
-    "start": 139.58,
-    "end": 140.1,
+    "start": 139.605,
+    "end": 140.245,
     "text": "exposure"
   },
   {
-    "start": 140.1,
-    "end": 140.66,
+    "start": 140.585,
+    "end": 140.705,
     "text": "to"
   },
   {
-    "start": 140.66,
-    "end": 141.16,
+    "start": 140.725,
+    "end": 141.405,
     "text": "microscopic"
   },
   {
-    "start": 141.16,
-    "end": 142.1,
+    "start": 141.465,
+    "end": 142.345,
     "text": "biodiversity."
   },
   {
-    "start": 142.84,
-    "end": 143.18,
+    "start": 143.085,
+    "end": 143.165,
     "text": "An"
   },
   {
-    "start": 143.18,
-    "end": 143.52,
+    "start": 143.225,
+    "end": 143.665,
     "text": "amazing"
   },
   {
-    "start": 143.52,
-    "end": 144.0,
+    "start": 143.725,
+    "end": 144.105,
     "text": "study"
   },
   {
-    "start": 144.0,
-    "end": 144.5,
+    "start": 144.285,
+    "end": 144.625,
     "text": "showed"
   },
   {
-    "start": 144.5,
-    "end": 144.76,
+    "start": 144.665,
+    "end": 144.825,
     "text": "that"
   },
   {
-    "start": 144.76,
-    "end": 144.98,
+    "start": 144.845,
+    "end": 145.105,
     "text": "just"
   },
   {
-    "start": 144.98,
-    "end": 145.34,
+    "start": 145.245,
+    "end": 145.385,
     "text": "one"
   },
   {
-    "start": 145.34,
-    "end": 145.66,
+    "start": 145.425,
+    "end": 145.765,
     "text": "month"
   },
   {
-    "start": 145.66,
-    "end": 145.98,
+    "start": 145.905,
+    "end": 146.005,
     "text": "of"
   },
   {
-    "start": 145.98,
-    "end": 146.26,
+    "start": 146.045,
+    "end": 146.405,
     "text": "growing"
   },
   {
-    "start": 146.26,
-    "end": 146.76,
+    "start": 146.445,
+    "end": 146.885,
     "text": "plants"
   },
   {
-    "start": 146.76,
-    "end": 147.52,
+    "start": 147.005,
+    "end": 147.485,
     "text": "boosted"
   },
   {
-    "start": 147.52,
-    "end": 147.74,
+    "start": 147.565,
+    "end": 147.825,
     "text": "skin"
   },
   {
-    "start": 147.74,
-    "end": 148.32,
+    "start": 147.865,
+    "end": 148.505,
     "text": "bacteria"
   },
   {
-    "start": 148.32,
-    "end": 148.96,
+    "start": 148.885,
+    "end": 149.005,
     "text": "and"
   },
   {
-    "start": 148.96,
-    "end": 149.06,
+    "start": 149.005,
+    "end": 149.105,
     "text": "the"
   },
   {
-    "start": 149.06,
-    "end": 149.5,
+    "start": 149.105,
+    "end": 149.445,
     "text": "body’s"
   },
   {
-    "start": 149.5,
-    "end": 149.76,
+    "start": 149.525,
+    "end": 149.905,
     "text": "immune"
   },
   {
-    "start": 149.76,
-    "end": 150.4,
+    "start": 149.945,
+    "end": 150.485,
     "text": "response."
   },
   {
-    "start": 151.06,
-    "end": 151.14,
+    "start": 151.085,
+    "end": 151.165,
     "text": "It"
   },
   {
-    "start": 151.14,
-    "end": 151.26,
+    "start": 151.185,
+    "end": 151.305,
     "text": "was"
   },
   {
-    "start": 151.26,
-    "end": 151.42,
+    "start": 151.325,
+    "end": 151.505,
     "text": "not"
   },
   {
-    "start": 151.42,
-    "end": 151.62,
+    "start": 151.525,
+    "end": 151.665,
     "text": "the"
   },
   {
-    "start": 151.62,
-    "end": 151.88,
+    "start": 151.725,
+    "end": 151.905,
     "text": "act"
   },
   {
-    "start": 151.88,
-    "end": 152.04,
+    "start": 151.945,
+    "end": 152.025,
     "text": "of"
   },
   {
-    "start": 152.04,
-    "end": 152.4,
+    "start": 152.065,
+    "end": 152.545,
     "text": "gardening"
   },
   {
-    "start": 152.4,
-    "end": 152.66,
+    "start": 152.565,
+    "end": 152.705,
     "text": "that"
   },
   {
-    "start": 152.66,
-    "end": 152.8,
+    "start": 152.705,
+    "end": 152.845,
     "text": "was"
   },
   {
-    "start": 152.8,
-    "end": 153.34,
+    "start": 152.865,
+    "end": 153.445,
     "text": "important,"
   },
   {
-    "start": 153.34,
-    "end": 154.0,
+    "start": 153.905,
+    "end": 154.065,
     "text": "but"
   },
   {
-    "start": 154.0,
-    "end": 154.46,
+    "start": 154.105,
+    "end": 154.625,
     "text": "contact"
   },
   {
-    "start": 154.46,
-    "end": 154.82,
+    "start": 154.685,
+    "end": 154.845,
     "text": "with"
   },
   {
-    "start": 154.82,
-    "end": 155.26,
+    "start": 154.885,
+    "end": 155.305,
     "text": "healthy,"
   },
   {
-    "start": 155.26,
-    "end": 155.98,
+    "start": 155.405,
+    "end": 156.145,
     "text": "biodiverse"
   },
   {
-    "start": 155.98,
-    "end": 156.8,
+    "start": 156.205,
+    "end": 156.725,
     "text": "soils."
   },
   {
-    "start": 157.46,
-    "end": 157.76,
+    "start": 157.625,
+    "end": 157.965,
     "text": "Another"
   },
   {
-    "start": 157.76,
-    "end": 158.3,
+    "start": 157.965,
+    "end": 158.305,
     "text": "study"
   },
   {
-    "start": 158.3,
-    "end": 158.76,
+    "start": 158.645,
+    "end": 158.845,
     "text": "found"
   },
   {
-    "start": 158.76,
-    "end": 158.94,
+    "start": 158.845,
+    "end": 158.985,
     "text": "that"
   },
   {
-    "start": 158.94,
-    "end": 159.24,
+    "start": 159.025,
+    "end": 159.305,
     "text": "having"
   },
   {
-    "start": 159.24,
-    "end": 159.58,
+    "start": 159.345,
+    "end": 159.745,
     "text": "pets"
   },
   {
-    "start": 159.58,
-    "end": 160.22,
+    "start": 160.125,
+    "end": 160.295,
     "text": "could"
   },
   {
-    "start": 160.22,
-    "end": 160.38,
+    "start": 160.295,
+    "end": 160.405,
     "text": "be"
   },
   {
-    "start": 160.38,
-    "end": 160.56,
+    "start": 160.425,
+    "end": 160.625,
     "text": "good"
   },
   {
-    "start": 160.56,
-    "end": 160.74,
+    "start": 160.645,
+    "end": 160.785,
     "text": "for"
   },
   {
-    "start": 160.74,
-    "end": 161.0,
+    "start": 160.805,
+    "end": 161.125,
     "text": "human"
   },
   {
-    "start": 161.0,
-    "end": 161.6,
+    "start": 161.165,
+    "end": 161.485,
     "text": "health."
   },
   {
-    "start": 162.84,
-    "end": 163.28,
+    "start": 162.986,
+    "end": 163.486,
     "text": "Humans"
   },
   {
-    "start": 163.28,
-    "end": 163.66,
+    "start": 163.626,
+    "end": 163.716,
     "text": "are"
   },
   {
-    "start": 163.66,
-    "end": 163.88,
+    "start": 163.716,
+    "end": 163.966,
     "text": "part"
   },
   {
-    "start": 163.88,
-    "end": 164.08,
+    "start": 164.006,
+    "end": 164.086,
     "text": "of"
   },
   {
-    "start": 164.08,
-    "end": 164.48,
+    "start": 164.146,
+    "end": 164.586,
     "text": "nature"
   },
   {
-    "start": 164.48,
-    "end": 165.08,
+    "start": 165.006,
+    "end": 165.126,
     "text": "and"
   },
   {
-    "start": 165.08,
-    "end": 165.44,
+    "start": 165.186,
+    "end": 165.586,
     "text": "covered"
   },
   {
-    "start": 165.44,
-    "end": 165.76,
+    "start": 165.706,
+    "end": 165.786,
     "text": "in"
   },
   {
-    "start": 165.76,
-    "end": 166.1,
+    "start": 165.846,
+    "end": 166.306,
     "text": "millions"
   },
   {
-    "start": 166.1,
-    "end": 166.4,
+    "start": 166.346,
+    "end": 166.426,
     "text": "of"
   },
   {
-    "start": 166.4,
-    "end": 166.84,
+    "start": 166.446,
+    "end": 166.946,
     "text": "beneficial"
   },
   {
-    "start": 166.84,
-    "end": 167.44,
+    "start": 166.966,
+    "end": 167.566,
     "text": "bacteria"
   },
   {
-    "start": 167.44,
-    "end": 168.08,
+    "start": 167.986,
+    "end": 168.126,
     "text": "that"
   },
   {
-    "start": 168.08,
-    "end": 168.3,
+    "start": 168.166,
+    "end": 168.386,
     "text": "should"
   },
   {
-    "start": 168.3,
-    "end": 168.48,
+    "start": 168.386,
+    "end": 168.506,
     "text": "be"
   },
   {
-    "start": 168.48,
-    "end": 169.02,
+    "start": 168.586,
+    "end": 169.026,
     "text": "shared."
   },
   {
-    "start": 169.68,
-    "end": 170.08,
+    "start": 169.826,
+    "end": 170.186,
     "text": "People"
   },
   {
-    "start": 170.08,
-    "end": 170.36,
+    "start": 170.246,
+    "end": 170.406,
     "text": "with"
   },
   {
-    "start": 170.36,
-    "end": 170.7,
+    "start": 170.446,
+    "end": 170.826,
     "text": "larger"
   },
   {
-    "start": 170.7,
-    "end": 171.16,
+    "start": 170.886,
+    "end": 171.246,
     "text": "social"
   },
   {
-    "start": 171.16,
-    "end": 171.7,
+    "start": 171.306,
+    "end": 171.886,
     "text": "networks"
   },
   {
-    "start": 171.7,
-    "end": 172.44,
+    "start": 172.326,
+    "end": 172.546,
     "text": "tend"
   },
   {
-    "start": 172.44,
-    "end": 172.64,
+    "start": 172.546,
+    "end": 172.646,
     "text": "to"
   },
   {
-    "start": 172.64,
-    "end": 172.76,
+    "start": 172.666,
+    "end": 172.806,
     "text": "have"
   },
   {
-    "start": 172.76,
-    "end": 173.0,
+    "start": 172.866,
+    "end": 173.086,
     "text": "more"
   },
   {
-    "start": 173.0,
-    "end": 173.5,
+    "start": 173.126,
+    "end": 173.666,
     "text": "diverse"
   },
   {
-    "start": 173.5,
-    "end": 173.9,
+    "start": 173.746,
+    "end": 174.006,
     "text": "gut"
   },
   {
-    "start": 173.9,
-    "end": 175.02,
+    "start": 174.106,
+    "end": 175.046,
     "text": "microbiomes."
   },
   {
-    "start": 175.46,
-    "end": 175.6,
+    "start": 175.506,
+    "end": 175.646,
     "text": "For"
   },
   {
-    "start": 175.6,
-    "end": 176.08,
+    "start": 175.686,
+    "end": 176.206,
     "text": "example,"
   },
   {
-    "start": 176.72,
-    "end": 177.18,
+    "start": 176.686,
+    "end": 177.366,
     "text": "teenagers"
   },
   {
-    "start": 177.18,
-    "end": 177.6,
+    "start": 177.506,
+    "end": 177.686,
     "text": "have"
   },
   {
-    "start": 177.6,
-    "end": 177.82,
+    "start": 177.706,
+    "end": 177.886,
     "text": "more"
   },
   {
-    "start": 177.82,
-    "end": 178.24,
+    "start": 177.906,
+    "end": 178.406,
     "text": "diverse"
   },
   {
-    "start": 178.24,
-    "end": 178.64,
+    "start": 178.546,
+    "end": 178.666,
     "text": "and"
   },
   {
-    "start": 178.64,
-    "end": 179.08,
+    "start": 178.706,
+    "end": 179.246,
     "text": "resilient"
   },
   {
-    "start": 179.08,
-    "end": 180.22,
+    "start": 179.326,
+    "end": 180.226,
     "text": "microbiomes,"
   },
   {
-    "start": 180.22,
-    "end": 180.86,
+    "start": 180.806,
+    "end": 180.926,
     "text": "and"
   },
   {
-    "start": 180.86,
-    "end": 181.42,
+    "start": 180.966,
+    "end": 181.506,
     "text": "similarly,"
   },
   {
-    "start": 181.42,
-    "end": 181.9,
+    "start": 181.786,
+    "end": 181.946,
     "text": "when"
   },
   {
-    "start": 181.9,
-    "end": 182.08,
+    "start": 181.986,
+    "end": 182.066,
     "text": "an"
   },
   {
-    "start": 182.08,
-    "end": 182.32,
+    "start": 182.166,
+    "end": 182.526,
     "text": "elderly"
   },
   {
-    "start": 182.32,
-    "end": 182.88,
+    "start": 182.566,
+    "end": 182.966,
     "text": "person"
   },
   {
-    "start": 182.88,
-    "end": 183.16,
+    "start": 183.026,
+    "end": 183.246,
     "text": "goes"
   },
   {
-    "start": 183.16,
-    "end": 183.42,
+    "start": 183.266,
+    "end": 183.486,
     "text": "into"
   },
   {
-    "start": 183.42,
-    "end": 183.58,
+    "start": 183.526,
+    "end": 183.586,
     "text": "a"
   },
   {
-    "start": 183.58,
-    "end": 183.8,
+    "start": 183.606,
+    "end": 183.886,
     "text": "care"
   },
   {
-    "start": 183.8,
-    "end": 184.2,
+    "start": 183.886,
+    "end": 184.186,
     "text": "home,"
   },
   {
-    "start": 184.54,
-    "end": 184.8,
+    "start": 184.626,
+    "end": 184.846,
     "text": "their"
   },
   {
-    "start": 184.8,
-    "end": 185.48,
+    "start": 184.886,
+    "end": 185.546,
     "text": "microbiome"
   },
   {
-    "start": 185.48,
-    "end": 186.08,
+    "start": 185.546,
+    "end": 186.166,
     "text": "diversity"
   },
   {
-    "start": 186.08,
-    "end": 186.76,
+    "start": 186.306,
+    "end": 186.966,
     "text": "increases."
   },
   {
-    "start": 188.14,
-    "end": 188.76,
+    "start": 188.286,
+    "end": 188.866,
     "text": "Meaningfully"
   },
   {
-    "start": 188.76,
-    "end": 189.16,
+    "start": 188.866,
+    "end": 189.446,
     "text": "connecting"
   },
   {
-    "start": 189.16,
-    "end": 189.62,
+    "start": 189.526,
+    "end": 189.686,
     "text": "with"
   },
   {
-    "start": 189.62,
-    "end": 189.86,
+    "start": 189.746,
+    "end": 189.946,
     "text": "other"
   },
   {
-    "start": 189.86,
-    "end": 190.26,
+    "start": 189.966,
+    "end": 190.346,
     "text": "people"
   },
   {
-    "start": 190.26,
-    "end": 190.86,
+    "start": 190.826,
+    "end": 190.927,
     "text": "is"
   },
   {
-    "start": 190.86,
-    "end": 191.36,
+    "start": 190.967,
+    "end": 191.487,
     "text": "important"
   },
   {
-    "start": 191.36,
-    "end": 191.64,
+    "start": 191.547,
+    "end": 191.687,
     "text": "for"
   },
   {
-    "start": 191.64,
-    "end": 191.86,
+    "start": 191.767,
+    "end": 191.927,
     "text": "all"
   },
   {
-    "start": 191.86,
-    "end": 192.16,
+    "start": 191.947,
+    "end": 192.267,
     "text": "measures"
   },
   {
-    "start": 192.16,
-    "end": 192.38,
+    "start": 192.287,
+    "end": 192.367,
     "text": "of"
   },
   {
-    "start": 192.38,
-    "end": 192.48,
+    "start": 192.427,
+    "end": 192.527,
     "text": "our"
   },
   {
-    "start": 192.48,
-    "end": 192.8,
+    "start": 192.527,
+    "end": 192.827,
     "text": "health,"
   },
   {
-    "start": 193.14,
-    "end": 193.24,
+    "start": 193.147,
+    "end": 193.327,
     "text": "not"
   },
   {
-    "start": 193.24,
-    "end": 193.6,
+    "start": 193.367,
+    "end": 193.627,
     "text": "just"
   },
   {
-    "start": 193.6,
-    "end": 193.74,
+    "start": 193.647,
+    "end": 193.767,
     "text": "the"
   },
   {
-    "start": 193.74,
-    "end": 194.5,
+    "start": 193.767,
+    "end": 194.467,
     "text": "microbiome."
   },
   {
-    "start": 195.52,
-    "end": 195.74,
+    "start": 195.527,
+    "end": 195.747,
     "text": "Each"
   },
   {
-    "start": 195.74,
-    "end": 196.0,
+    "start": 195.767,
+    "end": 196.067,
     "text": "house,"
   },
   {
-    "start": 196.2,
-    "end": 196.4,
+    "start": 196.247,
+    "end": 196.467,
     "text": "each"
   },
   {
-    "start": 196.4,
-    "end": 196.7,
+    "start": 196.507,
+    "end": 196.767,
     "text": "room,"
   },
   {
-    "start": 196.7,
-    "end": 197.14,
+    "start": 197.027,
+    "end": 197.187,
     "text": "has"
   },
   {
-    "start": 197.14,
-    "end": 197.32,
+    "start": 197.227,
+    "end": 197.367,
     "text": "its"
   },
   {
-    "start": 197.32,
-    "end": 197.52,
+    "start": 197.447,
+    "end": 197.587,
     "text": "own"
   },
   {
-    "start": 197.52,
-    "end": 198.4,
+    "start": 197.627,
+    "end": 198.367,
     "text": "microbiome,"
   },
   {
-    "start": 198.94,
-    "end": 199.14,
+    "start": 198.987,
+    "end": 199.287,
     "text": "eating"
   },
   {
-    "start": 199.14,
-    "end": 199.38,
+    "start": 199.287,
+    "end": 199.427,
     "text": "with"
   },
   {
-    "start": 199.38,
-    "end": 199.38,
+    "start": 199.427,
+    "end": 199.557,
     "text": "other"
   },
   {
-    "start": 199.38,
-    "end": 199.78,
+    "start": 199.557,
+    "end": 199.847,
     "text": "people"
   },
   {
-    "start": 199.78,
-    "end": 200.24,
+    "start": 200.167,
+    "end": 200.267,
     "text": "as"
   },
   {
-    "start": 200.24,
-    "end": 200.34,
+    "start": 200.307,
+    "end": 200.367,
     "text": "a"
   },
   {
-    "start": 200.34,
-    "end": 200.48,
+    "start": 200.367,
+    "end": 200.547,
     "text": "way"
   },
   {
-    "start": 200.48,
-    "end": 200.68,
+    "start": 200.587,
+    "end": 200.707,
     "text": "to"
   },
   {
-    "start": 200.68,
-    "end": 200.98,
+    "start": 200.747,
+    "end": 201.047,
     "text": "share"
   },
   {
-    "start": 200.98,
-    "end": 202.04,
+    "start": 201.207,
+    "end": 202.067,
     "text": "microbiomes."
   },
   {
-    "start": 202.56,
-    "end": 202.72,
+    "start": 202.627,
+    "end": 202.747,
     "text": "The"
   },
   {
-    "start": 202.72,
-    "end": 202.98,
+    "start": 202.747,
+    "end": 203.047,
     "text": "mouth"
   },
   {
-    "start": 202.98,
-    "end": 203.42,
+    "start": 203.367,
+    "end": 203.467,
     "text": "is"
   },
   {
-    "start": 203.42,
-    "end": 203.74,
+    "start": 203.487,
+    "end": 203.847,
     "text": "believed"
   },
   {
-    "start": 203.74,
-    "end": 204.0,
+    "start": 203.867,
+    "end": 203.987,
     "text": "to"
   },
   {
-    "start": 204.0,
-    "end": 204.08,
+    "start": 203.987,
+    "end": 204.127,
     "text": "be"
   },
   {
-    "start": 204.08,
-    "end": 204.3,
+    "start": 204.227,
+    "end": 204.347,
     "text": "the"
   },
   {
-    "start": 204.3,
-    "end": 204.52,
+    "start": 204.367,
+    "end": 204.587,
     "text": "most"
   },
   {
-    "start": 204.52,
-    "end": 205.02,
+    "start": 204.607,
+    "end": 205.127,
     "text": "diverse"
   },
   {
-    "start": 205.02,
-    "end": 205.48,
+    "start": 205.207,
+    "end": 205.567,
     "text": "bodily"
   },
   {
-    "start": 205.48,
-    "end": 206.32,
+    "start": 205.727,
+    "end": 206.427,
     "text": "ecosystem."
   },
   {
-    "start": 207.0,
-    "end": 207.36,
+    "start": 207.147,
+    "end": 207.387,
     "text": "Some"
   },
   {
-    "start": 207.36,
-    "end": 207.8,
+    "start": 207.567,
+    "end": 207.887,
     "text": "eighty"
   },
   {
-    "start": 207.8,
-    "end": 208.22,
+    "start": 207.947,
+    "end": 208.307,
     "text": "million"
   },
   {
-    "start": 208.22,
-    "end": 208.96,
+    "start": 208.367,
+    "end": 209.007,
     "text": "bacteria"
   },
   {
-    "start": 208.96,
-    "end": 209.46,
+    "start": 209.427,
+    "end": 209.527,
     "text": "are"
   },
   {
-    "start": 209.46,
-    "end": 209.98,
+    "start": 209.547,
+    "end": 210.267,
     "text": "transferred"
   },
   {
-    "start": 209.98,
-    "end": 210.56,
+    "start": 210.487,
+    "end": 210.587,
     "text": "in"
   },
   {
-    "start": 210.56,
-    "end": 210.68,
+    "start": 212.367,
+    "end": 212.427,
     "text": "a"
   },
   {
-    "start": 210.68,
-    "end": 211.02,
+    "start": 213.087,
+    "end": 213.367,
     "text": "kiss."
   },
   {
-    "start": 213.24,
-    "end": 213.78,
+    "start": 213.547,
+    "end": 213.967,
     "text": "November"
   },
   {
-    "start": 213.78,
-    "end": 214.86,
+    "start": 214.067,
+    "end": 215.107,
     "text": "2025"
-  },
-  {
-    "start": 214.86,
-    "end": 214.86,
-    "text": "130/140"
   }
 ]
