@@ -97,4 +97,11 @@ python generate_sync_pdf.py 42.mp3 annales.pdf --language en
 
 ## Licence et contributions
 
-Le code de Diclo est distribué sous licence MIT. Pour signaler un problème ou proposer une amélioration, [ouvrez une issue](https://github.com/CermP/Diclo/issues).
+Le **code source** de Diclo (interface web, scripts Python et illustrations SVG) est distribué sous licence MIT.
+
+Cette licence **ne couvre pas les textes ni les enregistrements audio** des bibliothèques ([webapp/audio/](webapp/audio/) et [Fichiers audio/](Fichiers%20audio/)) :
+
+- **Discours, Littérature et Actualité** : textes et enregistrements issus du domaine public (NASA, NARA, VOA Learning English, Project Gutenberg) ou sous licence CC0 (LibriVox), avec mention de la source et de la licence dans chaque fichier `meta.json`.
+- **Annales CC-INP** : les textes, articles et enregistrements restent la propriété exclusive de leurs auteurs, éditeurs de presse et organismes respectifs et sont exclus de la licence MIT. Tout ayant droit souhaitant le retrait d’un contenu peut le signaler en ouvrant une issue.
+
+Pour signaler un problème ou proposer une amélioration, [ouvrez une issue](https://github.com/CermP/Diclo/issues).
