@@ -1,0 +1,1372 @@
+[
+  {
+    "start": 0.36,
+    "end": 0.64,
+    "text": "Alice"
+  },
+  {
+    "start": 0.68,
+    "end": 0.84,
+    "text": "was"
+  },
+  {
+    "start": 0.9,
+    "end": 1.28,
+    "text": "beginning"
+  },
+  {
+    "start": 1.3,
+    "end": 1.38,
+    "text": "to"
+  },
+  {
+    "start": 1.38,
+    "end": 1.56,
+    "text": "get"
+  },
+  {
+    "start": 1.74,
+    "end": 2.14,
+    "text": "very"
+  },
+  {
+    "start": 2.18,
+    "end": 2.6,
+    "text": "tired"
+  },
+  {
+    "start": 2.62,
+    "end": 2.7,
+    "text": "of"
+  },
+  {
+    "start": 2.74,
+    "end": 3.02,
+    "text": "sitting"
+  },
+  {
+    "start": 3.02,
+    "end": 3.16,
+    "text": "by"
+  },
+  {
+    "start": 3.18,
+    "end": 3.32,
+    "text": "her"
+  },
+  {
+    "start": 3.34,
+    "end": 3.64,
+    "text": "sister"
+  },
+  {
+    "start": 3.7,
+    "end": 3.78,
+    "text": "on"
+  },
+  {
+    "start": 3.8,
+    "end": 3.92,
+    "text": "the"
+  },
+  {
+    "start": 3.92,
+    "end": 4.18,
+    "text": "bank,"
+  },
+  {
+    "start": 4.22,
+    "end": 4.34,
+    "text": "and"
+  },
+  {
+    "start": 4.34,
+    "end": 4.42,
+    "text": "of"
+  },
+  {
+    "start": 4.44,
+    "end": 4.72,
+    "text": "having"
+  },
+  {
+    "start": 4.76,
+    "end": 5.12,
+    "text": "nothing"
+  },
+  {
+    "start": 5.16,
+    "end": 5.28,
+    "text": "to"
+  },
+  {
+    "start": 5.28,
+    "end": 5.46,
+    "text": "do:"
+  },
+  {
+    "start": 6.241,
+    "end": 6.401,
+    "text": "once"
+  },
+  {
+    "start": 6.421,
+    "end": 6.521,
+    "text": "or"
+  },
+  {
+    "start": 6.521,
+    "end": 6.861,
+    "text": "twice"
+  },
+  {
+    "start": 6.901,
+    "end": 7.031,
+    "text": "she"
+  },
+  {
+    "start": 7.031,
+    "end": 7.111,
+    "text": "had"
+  },
+  {
+    "start": 7.111,
+    "end": 7.381,
+    "text": "peeped"
+  },
+  {
+    "start": 7.381,
+    "end": 7.561,
+    "text": "into"
+  },
+  {
+    "start": 7.581,
+    "end": 7.681,
+    "text": "the"
+  },
+  {
+    "start": 7.681,
+    "end": 7.881,
+    "text": "book"
+  },
+  {
+    "start": 7.921,
+    "end": 8.041,
+    "text": "her"
+  },
+  {
+    "start": 8.041,
+    "end": 8.341,
+    "text": "sister"
+  },
+  {
+    "start": 8.361,
+    "end": 8.521,
+    "text": "was"
+  },
+  {
+    "start": 8.541,
+    "end": 8.861,
+    "text": "reading,"
+  },
+  {
+    "start": 9.221,
+    "end": 9.361,
+    "text": "but"
+  },
+  {
+    "start": 9.361,
+    "end": 9.441,
+    "text": "it"
+  },
+  {
+    "start": 9.441,
+    "end": 9.601,
+    "text": "had"
+  },
+  {
+    "start": 9.641,
+    "end": 9.761,
+    "text": "no"
+  },
+  {
+    "start": 9.801,
+    "end": 10.181,
+    "text": "pictures"
+  },
+  {
+    "start": 10.201,
+    "end": 10.281,
+    "text": "or"
+  },
+  {
+    "start": 10.301,
+    "end": 10.981,
+    "text": "conversations"
+  },
+  {
+    "start": 11.001,
+    "end": 11.101,
+    "text": "in"
+  },
+  {
+    "start": 11.141,
+    "end": 11.221,
+    "text": "it,"
+  },
+  {
+    "start": 11.701,
+    "end": 11.821,
+    "text": "“and"
+  },
+  {
+    "start": 11.841,
+    "end": 12.011,
+    "text": "what"
+  },
+  {
+    "start": 12.011,
+    "end": 12.081,
+    "text": "is"
+  },
+  {
+    "start": 12.121,
+    "end": 12.261,
+    "text": "the"
+  },
+  {
+    "start": 12.321,
+    "end": 12.481,
+    "text": "use"
+  },
+  {
+    "start": 12.501,
+    "end": 12.581,
+    "text": "of"
+  },
+  {
+    "start": 12.621,
+    "end": 12.681,
+    "text": "a"
+  },
+  {
+    "start": 12.761,
+    "end": 13.001,
+    "text": "book,”"
+  },
+  {
+    "start": 13.241,
+    "end": 13.481,
+    "text": "thought"
+  },
+  {
+    "start": 13.521,
+    "end": 13.731,
+    "text": "Alice"
+  },
+  {
+    "start": 13.731,
+    "end": 14.041,
+    "text": "“without"
+  },
+  {
+    "start": 14.121,
+    "end": 14.481,
+    "text": "pictures"
+  },
+  {
+    "start": 14.521,
+    "end": 14.601,
+    "text": "or"
+  },
+  {
+    "start": 14.621,
+    "end": 15.361,
+    "text": "conversations?”"
+  },
+  {
+    "start": 16.521,
+    "end": 16.661,
+    "text": "So"
+  },
+  {
+    "start": 16.701,
+    "end": 16.842,
+    "text": "she"
+  },
+  {
+    "start": 16.862,
+    "end": 17.022,
+    "text": "was"
+  },
+  {
+    "start": 17.062,
+    "end": 17.662,
+    "text": "considering"
+  },
+  {
+    "start": 17.682,
+    "end": 17.762,
+    "text": "in"
+  },
+  {
+    "start": 17.782,
+    "end": 17.942,
+    "text": "her"
+  },
+  {
+    "start": 18.002,
+    "end": 18.122,
+    "text": "own"
+  },
+  {
+    "start": 18.162,
+    "end": 18.422,
+    "text": "mind"
+  },
+  {
+    "start": 18.782,
+    "end": 18.882,
+    "text": "(as"
+  },
+  {
+    "start": 18.902,
+    "end": 19.102,
+    "text": "well"
+  },
+  {
+    "start": 19.122,
+    "end": 19.202,
+    "text": "as"
+  },
+  {
+    "start": 19.222,
+    "end": 19.362,
+    "text": "she"
+  },
+  {
+    "start": 19.422,
+    "end": 19.682,
+    "text": "could,"
+  },
+  {
+    "start": 19.722,
+    "end": 19.842,
+    "text": "for"
+  },
+  {
+    "start": 19.842,
+    "end": 19.962,
+    "text": "the"
+  },
+  {
+    "start": 19.962,
+    "end": 20.162,
+    "text": "hot"
+  },
+  {
+    "start": 20.182,
+    "end": 20.362,
+    "text": "day"
+  },
+  {
+    "start": 20.402,
+    "end": 20.552,
+    "text": "made"
+  },
+  {
+    "start": 20.552,
+    "end": 20.662,
+    "text": "her"
+  },
+  {
+    "start": 20.662,
+    "end": 20.862,
+    "text": "feel"
+  },
+  {
+    "start": 20.882,
+    "end": 21.122,
+    "text": "very"
+  },
+  {
+    "start": 21.182,
+    "end": 21.542,
+    "text": "sleepy"
+  },
+  {
+    "start": 21.562,
+    "end": 21.662,
+    "text": "and"
+  },
+  {
+    "start": 21.682,
+    "end": 22.082,
+    "text": "stupid),"
+  },
+  {
+    "start": 22.622,
+    "end": 22.882,
+    "text": "whether"
+  },
+  {
+    "start": 22.902,
+    "end": 23.022,
+    "text": "the"
+  },
+  {
+    "start": 23.022,
+    "end": 23.362,
+    "text": "pleasure"
+  },
+  {
+    "start": 23.382,
+    "end": 23.462,
+    "text": "of"
+  },
+  {
+    "start": 23.502,
+    "end": 23.802,
+    "text": "making"
+  },
+  {
+    "start": 23.842,
+    "end": 23.902,
+    "text": "a"
+  },
+  {
+    "start": 23.922,
+    "end": 24.522,
+    "text": "daisy-chain"
+  },
+  {
+    "start": 24.662,
+    "end": 24.842,
+    "text": "would"
+  },
+  {
+    "start": 24.842,
+    "end": 24.932,
+    "text": "be"
+  },
+  {
+    "start": 24.932,
+    "end": 25.122,
+    "text": "worth"
+  },
+  {
+    "start": 25.142,
+    "end": 25.242,
+    "text": "the"
+  },
+  {
+    "start": 25.242,
+    "end": 25.542,
+    "text": "trouble"
+  },
+  {
+    "start": 25.562,
+    "end": 25.642,
+    "text": "of"
+  },
+  {
+    "start": 25.662,
+    "end": 25.942,
+    "text": "getting"
+  },
+  {
+    "start": 25.962,
+    "end": 26.062,
+    "text": "up"
+  },
+  {
+    "start": 26.102,
+    "end": 26.202,
+    "text": "and"
+  },
+  {
+    "start": 26.202,
+    "end": 26.482,
+    "text": "picking"
+  },
+  {
+    "start": 26.502,
+    "end": 26.602,
+    "text": "the"
+  },
+  {
+    "start": 26.602,
+    "end": 27.042,
+    "text": "daisies,"
+  },
+  {
+    "start": 27.582,
+    "end": 27.742,
+    "text": "when"
+  },
+  {
+    "start": 27.802,
+    "end": 28.263,
+    "text": "suddenly"
+  },
+  {
+    "start": 28.683,
+    "end": 28.743,
+    "text": "a"
+  },
+  {
+    "start": 28.783,
+    "end": 29.043,
+    "text": "White"
+  },
+  {
+    "start": 29.083,
+    "end": 29.383,
+    "text": "Rabbit"
+  },
+  {
+    "start": 29.383,
+    "end": 29.523,
+    "text": "with"
+  },
+  {
+    "start": 29.563,
+    "end": 29.803,
+    "text": "pink"
+  },
+  {
+    "start": 29.963,
+    "end": 30.143,
+    "text": "eyes"
+  },
+  {
+    "start": 30.183,
+    "end": 30.363,
+    "text": "ran"
+  },
+  {
+    "start": 30.403,
+    "end": 30.683,
+    "text": "close"
+  },
+  {
+    "start": 30.703,
+    "end": 30.883,
+    "text": "by"
+  },
+  {
+    "start": 30.923,
+    "end": 31.083,
+    "text": "her."
+  },
+  {
+    "start": 32.283,
+    "end": 32.443,
+    "text": "There"
+  },
+  {
+    "start": 32.443,
+    "end": 32.563,
+    "text": "was"
+  },
+  {
+    "start": 32.603,
+    "end": 32.883,
+    "text": "nothing"
+  },
+  {
+    "start": 32.923,
+    "end": 33.063,
+    "text": "so"
+  },
+  {
+    "start": 33.223,
+    "end": 33.583,
+    "text": "very"
+  },
+  {
+    "start": 33.663,
+    "end": 34.203,
+    "text": "remarkable"
+  },
+  {
+    "start": 34.243,
+    "end": 34.323,
+    "text": "in"
+  },
+  {
+    "start": 34.343,
+    "end": 34.623,
+    "text": "that;"
+  },
+  {
+    "start": 35.083,
+    "end": 35.263,
+    "text": "nor"
+  },
+  {
+    "start": 35.263,
+    "end": 35.423,
+    "text": "did"
+  },
+  {
+    "start": 35.463,
+    "end": 35.723,
+    "text": "Alice"
+  },
+  {
+    "start": 35.723,
+    "end": 35.903,
+    "text": "think"
+  },
+  {
+    "start": 35.923,
+    "end": 36.003,
+    "text": "it"
+  },
+  {
+    "start": 36.023,
+    "end": 36.163,
+    "text": "so"
+  },
+  {
+    "start": 36.243,
+    "end": 36.483,
+    "text": "very"
+  },
+  {
+    "start": 36.523,
+    "end": 36.723,
+    "text": "much"
+  },
+  {
+    "start": 36.743,
+    "end": 36.863,
+    "text": "out"
+  },
+  {
+    "start": 36.863,
+    "end": 36.963,
+    "text": "of"
+  },
+  {
+    "start": 36.963,
+    "end": 37.063,
+    "text": "the"
+  },
+  {
+    "start": 37.063,
+    "end": 37.243,
+    "text": "way"
+  },
+  {
+    "start": 37.303,
+    "end": 37.423,
+    "text": "to"
+  },
+  {
+    "start": 37.423,
+    "end": 37.583,
+    "text": "hear"
+  },
+  {
+    "start": 37.583,
+    "end": 37.683,
+    "text": "the"
+  },
+  {
+    "start": 37.703,
+    "end": 37.983,
+    "text": "Rabbit"
+  },
+  {
+    "start": 37.983,
+    "end": 38.163,
+    "text": "say"
+  },
+  {
+    "start": 38.183,
+    "end": 38.283,
+    "text": "to"
+  },
+  {
+    "start": 38.343,
+    "end": 38.683,
+    "text": "itself,"
+  },
+  {
+    "start": 39.264,
+    "end": 39.364,
+    "text": "“Oh"
+  },
+  {
+    "start": 39.384,
+    "end": 39.604,
+    "text": "dear!"
+  },
+  {
+    "start": 39.964,
+    "end": 40.064,
+    "text": "Oh"
+  },
+  {
+    "start": 40.064,
+    "end": 40.264,
+    "text": "dear!"
+  },
+  {
+    "start": 40.504,
+    "end": 40.564,
+    "text": "I"
+  },
+  {
+    "start": 40.564,
+    "end": 40.754,
+    "text": "shall"
+  },
+  {
+    "start": 40.754,
+    "end": 40.844,
+    "text": "be"
+  },
+  {
+    "start": 40.864,
+    "end": 41.144,
+    "text": "late!”"
+  },
+  {
+    "start": 41.944,
+    "end": 42.064,
+    "text": "(when"
+  },
+  {
+    "start": 42.064,
+    "end": 42.184,
+    "text": "she"
+  },
+  {
+    "start": 42.204,
+    "end": 42.424,
+    "text": "thought"
+  },
+  {
+    "start": 42.444,
+    "end": 42.524,
+    "text": "it"
+  },
+  {
+    "start": 42.564,
+    "end": 42.764,
+    "text": "over"
+  },
+  {
+    "start": 42.864,
+    "end": 43.324,
+    "text": "afterwards,"
+  },
+  {
+    "start": 43.344,
+    "end": 43.424,
+    "text": "it"
+  },
+  {
+    "start": 43.444,
+    "end": 43.784,
+    "text": "occurred"
+  },
+  {
+    "start": 43.784,
+    "end": 43.864,
+    "text": "to"
+  },
+  {
+    "start": 43.884,
+    "end": 44.024,
+    "text": "her"
+  },
+  {
+    "start": 44.044,
+    "end": 44.184,
+    "text": "that"
+  },
+  {
+    "start": 44.404,
+    "end": 44.524,
+    "text": "she"
+  },
+  {
+    "start": 44.564,
+    "end": 44.744,
+    "text": "ought"
+  },
+  {
+    "start": 44.764,
+    "end": 44.884,
+    "text": "to"
+  },
+  {
+    "start": 44.904,
+    "end": 45.064,
+    "text": "have"
+  },
+  {
+    "start": 45.064,
+    "end": 45.364,
+    "text": "wondered"
+  },
+  {
+    "start": 45.404,
+    "end": 45.504,
+    "text": "at"
+  },
+  {
+    "start": 45.524,
+    "end": 45.744,
+    "text": "this,"
+  },
+  {
+    "start": 45.804,
+    "end": 45.964,
+    "text": "but"
+  },
+  {
+    "start": 46.024,
+    "end": 46.124,
+    "text": "at"
+  },
+  {
+    "start": 46.124,
+    "end": 46.244,
+    "text": "the"
+  },
+  {
+    "start": 46.264,
+    "end": 46.584,
+    "text": "time"
+  },
+  {
+    "start": 46.604,
+    "end": 46.704,
+    "text": "it"
+  },
+  {
+    "start": 46.704,
+    "end": 46.844,
+    "text": "all"
+  },
+  {
+    "start": 46.844,
+    "end": 47.064,
+    "text": "seemed"
+  },
+  {
+    "start": 47.064,
+    "end": 47.284,
+    "text": "quite"
+  },
+  {
+    "start": 47.284,
+    "end": 47.724,
+    "text": "natural);"
+  },
+  {
+    "start": 48.564,
+    "end": 48.684,
+    "text": "but"
+  },
+  {
+    "start": 48.704,
+    "end": 48.844,
+    "text": "when"
+  },
+  {
+    "start": 48.864,
+    "end": 48.984,
+    "text": "the"
+  },
+  {
+    "start": 49.004,
+    "end": 49.344,
+    "text": "Rabbit"
+  },
+  {
+    "start": 49.444,
+    "end": 49.784,
+    "text": "actually"
+  },
+  {
+    "start": 49.844,
+    "end": 50.084,
+    "text": "took"
+  },
+  {
+    "start": 50.245,
+    "end": 50.305,
+    "text": "a"
+  },
+  {
+    "start": 50.465,
+    "end": 50.765,
+    "text": "watch"
+  },
+  {
+    "start": 50.945,
+    "end": 51.085,
+    "text": "out"
+  },
+  {
+    "start": 51.105,
+    "end": 51.185,
+    "text": "of"
+  },
+  {
+    "start": 51.205,
+    "end": 51.345,
+    "text": "its"
+  },
+  {
+    "start": 51.405,
+    "end": 52.365,
+    "text": "waistcoat-pocket,"
+  },
+  {
+    "start": 52.885,
+    "end": 52.985,
+    "text": "and"
+  },
+  {
+    "start": 52.985,
+    "end": 53.285,
+    "text": "looked"
+  },
+  {
+    "start": 53.345,
+    "end": 53.445,
+    "text": "at"
+  },
+  {
+    "start": 53.505,
+    "end": 53.585,
+    "text": "it,"
+  },
+  {
+    "start": 53.925,
+    "end": 54.025,
+    "text": "and"
+  },
+  {
+    "start": 54.025,
+    "end": 54.165,
+    "text": "then"
+  },
+  {
+    "start": 54.205,
+    "end": 54.525,
+    "text": "hurried"
+  },
+  {
+    "start": 54.685,
+    "end": 54.785,
+    "text": "on,"
+  },
+  {
+    "start": 55.365,
+    "end": 55.645,
+    "text": "Alice"
+  },
+  {
+    "start": 55.665,
+    "end": 56.005,
+    "text": "started"
+  },
+  {
+    "start": 56.025,
+    "end": 56.145,
+    "text": "to"
+  },
+  {
+    "start": 56.185,
+    "end": 56.325,
+    "text": "her"
+  },
+  {
+    "start": 56.345,
+    "end": 56.565,
+    "text": "feet,"
+  },
+  {
+    "start": 56.645,
+    "end": 56.785,
+    "text": "for"
+  },
+  {
+    "start": 56.805,
+    "end": 56.885,
+    "text": "it"
+  },
+  {
+    "start": 56.905,
+    "end": 57.245,
+    "text": "flashed"
+  },
+  {
+    "start": 57.265,
+    "end": 57.585,
+    "text": "across"
+  },
+  {
+    "start": 57.605,
+    "end": 57.745,
+    "text": "her"
+  },
+  {
+    "start": 57.745,
+    "end": 58.045,
+    "text": "mind"
+  },
+  {
+    "start": 58.345,
+    "end": 58.485,
+    "text": "that"
+  },
+  {
+    "start": 58.485,
+    "end": 58.615,
+    "text": "she"
+  },
+  {
+    "start": 58.615,
+    "end": 58.725,
+    "text": "had"
+  },
+  {
+    "start": 58.745,
+    "end": 58.965,
+    "text": "never"
+  },
+  {
+    "start": 59.005,
+    "end": 59.365,
+    "text": "before"
+  },
+  {
+    "start": 59.405,
+    "end": 59.625,
+    "text": "seen"
+  },
+  {
+    "start": 59.665,
+    "end": 59.725,
+    "text": "a"
+  },
+  {
+    "start": 59.765,
+    "end": 60.065,
+    "text": "rabbit"
+  },
+  {
+    "start": 60.065,
+    "end": 60.205,
+    "text": "with"
+  },
+  {
+    "start": 60.265,
+    "end": 60.485,
+    "text": "either"
+  },
+  {
+    "start": 60.505,
+    "end": 60.565,
+    "text": "a"
+  },
+  {
+    "start": 60.585,
+    "end": 61.366,
+    "text": "waistcoat-pocket,"
+  },
+  {
+    "start": 61.486,
+    "end": 61.586,
+    "text": "or"
+  },
+  {
+    "start": 61.666,
+    "end": 61.726,
+    "text": "a"
+  },
+  {
+    "start": 61.746,
+    "end": 62.006,
+    "text": "watch"
+  },
+  {
+    "start": 62.026,
+    "end": 62.146,
+    "text": "to"
+  },
+  {
+    "start": 62.146,
+    "end": 62.366,
+    "text": "take"
+  },
+  {
+    "start": 62.426,
+    "end": 62.546,
+    "text": "out"
+  },
+  {
+    "start": 62.566,
+    "end": 62.646,
+    "text": "of"
+  },
+  {
+    "start": 62.706,
+    "end": 62.806,
+    "text": "it,"
+  },
+  {
+    "start": 63.246,
+    "end": 63.366,
+    "text": "and"
+  },
+  {
+    "start": 63.426,
+    "end": 63.746,
+    "text": "burning"
+  },
+  {
+    "start": 63.746,
+    "end": 63.886,
+    "text": "with"
+  },
+  {
+    "start": 63.926,
+    "end": 64.646,
+    "text": "curiosity,"
+  },
+  {
+    "start": 64.966,
+    "end": 65.086,
+    "text": "she"
+  },
+  {
+    "start": 65.126,
+    "end": 65.326,
+    "text": "ran"
+  },
+  {
+    "start": 65.366,
+    "end": 65.666,
+    "text": "across"
+  },
+  {
+    "start": 65.666,
+    "end": 65.786,
+    "text": "the"
+  },
+  {
+    "start": 65.786,
+    "end": 66.046,
+    "text": "field"
+  },
+  {
+    "start": 66.146,
+    "end": 66.406,
+    "text": "after"
+  },
+  {
+    "start": 66.446,
+    "end": 66.526,
+    "text": "it,"
+  },
+  {
+    "start": 66.906,
+    "end": 67.006,
+    "text": "and"
+  },
+  {
+    "start": 67.026,
+    "end": 67.606,
+    "text": "fortunately"
+  },
+  {
+    "start": 67.886,
+    "end": 68.046,
+    "text": "was"
+  },
+  {
+    "start": 68.146,
+    "end": 68.386,
+    "text": "just"
+  },
+  {
+    "start": 68.426,
+    "end": 68.506,
+    "text": "in"
+  },
+  {
+    "start": 68.546,
+    "end": 68.786,
+    "text": "time"
+  },
+  {
+    "start": 68.806,
+    "end": 68.886,
+    "text": "to"
+  },
+  {
+    "start": 68.906,
+    "end": 69.046,
+    "text": "see"
+  },
+  {
+    "start": 69.066,
+    "end": 69.146,
+    "text": "it"
+  },
+  {
+    "start": 69.186,
+    "end": 69.406,
+    "text": "pop"
+  },
+  {
+    "start": 69.466,
+    "end": 69.646,
+    "text": "down"
+  },
+  {
+    "start": 69.666,
+    "end": 69.726,
+    "text": "a"
+  },
+  {
+    "start": 69.746,
+    "end": 70.026,
+    "text": "large"
+  },
+  {
+    "start": 70.046,
+    "end": 70.546,
+    "text": "rabbit-hole"
+  },
+  {
+    "start": 70.626,
+    "end": 70.806,
+    "text": "under"
+  },
+  {
+    "start": 70.826,
+    "end": 70.926,
+    "text": "the"
+  },
+  {
+    "start": 70.946,
+    "end": 71.206,
+    "text": "hedge."
+  },
+  {
+    "start": 72.186,
+    "end": 72.266,
+    "text": "In"
+  },
+  {
+    "start": 72.306,
+    "end": 72.647,
+    "text": "another"
+  },
+  {
+    "start": 72.667,
+    "end": 72.987,
+    "text": "moment"
+  },
+  {
+    "start": 73.087,
+    "end": 73.327,
+    "text": "down"
+  },
+  {
+    "start": 73.327,
+    "end": 73.507,
+    "text": "went"
+  },
+  {
+    "start": 73.587,
+    "end": 73.827,
+    "text": "Alice"
+  },
+  {
+    "start": 73.927,
+    "end": 74.187,
+    "text": "after"
+  },
+  {
+    "start": 74.247,
+    "end": 74.327,
+    "text": "it,"
+  },
+  {
+    "start": 74.647,
+    "end": 74.867,
+    "text": "never"
+  },
+  {
+    "start": 74.987,
+    "end": 75.147,
+    "text": "once"
+  },
+  {
+    "start": 75.207,
+    "end": 75.727,
+    "text": "considering"
+  },
+  {
+    "start": 75.827,
+    "end": 76.067,
+    "text": "how"
+  },
+  {
+    "start": 76.107,
+    "end": 76.187,
+    "text": "in"
+  },
+  {
+    "start": 76.207,
+    "end": 76.307,
+    "text": "the"
+  },
+  {
+    "start": 76.307,
+    "end": 76.567,
+    "text": "world"
+  },
+  {
+    "start": 76.627,
+    "end": 76.747,
+    "text": "she"
+  },
+  {
+    "start": 76.767,
+    "end": 76.907,
+    "text": "was"
+  },
+  {
+    "start": 76.927,
+    "end": 77.027,
+    "text": "to"
+  },
+  {
+    "start": 77.027,
+    "end": 77.167,
+    "text": "get"
+  },
+  {
+    "start": 77.227,
+    "end": 77.347,
+    "text": "out"
+  },
+  {
+    "start": 77.367,
+    "end": 77.607,
+    "text": "again."
+  }
+]

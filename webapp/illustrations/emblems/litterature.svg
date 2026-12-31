@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <title>Littérature et classiques</title>
+  <path d="M12 6.8C9.8 5 6.7 4.6 4 5.3v12.8c2.7-.7 5.8-.3 8 1.5"/>
+  <path d="M12 6.8C14.2 5 17.3 4.6 20 5.3v12.8c-2.7-.7-5.8-.3-8 1.5"/>
+  <line x1="12" y1="6.8" x2="12" y2="19.6"/>
+</svg>

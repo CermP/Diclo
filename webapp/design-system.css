@@ -28,6 +28,7 @@
     --accent: #3456d1; --accent-dim: #e3e7f5; --accent-glow: transparent;
     --green: #416045; --green-dim: #e1e9de; --amber: #82551d; --amber-dim: #f0e5d3;
     --red: #a63c35; --red-dim: #f5e2df; --purple: #3456d1; --purple-dim: #e3e7f5;
+    --illo-signal: #ef7b45; --illo-signal-strong: #d84727; --illo-signal-dim: #fae6dc;
     --button-text: #fff;
 }
 [data-theme="dark"] {
@@ -38,10 +39,16 @@
     --accent: #a5b6ff; --accent-dim: #343d5c; --accent-glow: transparent;
     --green: #b0cbb3; --green-dim: #344438; --amber: #daba83; --amber-dim: #453d30;
     --red: #edaba4; --red-dim: #4a3433; --purple: #a5b6ff; --purple-dim: #343d5c;
+    --illo-signal: #ef7b45; --illo-signal-strong: #ef7b45; --illo-signal-dim: #3d2820;
     --button-text: #20211f;
 }
+html.theme-switching *, html.theme-switching *::before, html.theme-switching *::after { transition: none !important; }
 *, *::before, *::after { box-sizing: border-box; }
-html { font-size: 16px; scroll-behavior: smooth; scroll-padding-top: var(--space-8); }
+html { font-size: 16px; scroll-behavior: smooth; scroll-padding-top: var(--space-8); scrollbar-gutter: stable; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-tertiary); }
 body { margin: 0; background: var(--bg); color: var(--text-primary); font-family: var(--font-ui); font-weight: 400; font-size: var(--text-base); line-height: 1.55; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, p { margin: 0; }
 a { color: inherit; text-decoration: none; }
@@ -53,9 +60,17 @@ button:disabled { cursor: not-allowed; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .skip-link { position: fixed; top: var(--space-2); left: var(--space-4); padding: var(--space-3) var(--space-4); background: var(--bg-raised); z-index: 10000; transform: translateY(-200%); }
 .skip-link:focus { transform: translateY(0); }
-.brand { display: inline-flex; align-items: center; gap: var(--space-3); font-family: var(--font-ui); font-size: 1.75rem; font-weight: 600; letter-spacing: -.055em; min-height: 44px; }
+.brand { display: inline-flex; align-items: center; gap: var(--space-3); font-family: var(--font-ui); font-size: 1.75rem; font-weight: 600; letter-spacing: -.055em; min-height: 44px; color: var(--text-primary); }
+.brand:hover { color: var(--text-primary); }
 .brand-dot { color: var(--accent); }
-.logo-slot { display: inline-block; width: 28px; height: 28px; background: url("diclo.svg") center / contain no-repeat; flex: 0 0 auto; }
+.logo-slot { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; flex: 0 0 auto; }
+.diclo-mark { width: 100%; height: 100%; display: block; }
+.diclo-mark-bg { fill: var(--accent); }
+.diclo-mark-bar, .diclo-mark-d { fill: none; stroke: var(--button-text); stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .28s cubic-bezier(.22, 1, .36, 1); }
+.diclo-mark-bar { transform-box: fill-box; transform-origin: center; }
+.brand:hover .diclo-mark-bar--1 { transform: scaleY(1.32); }
+.brand:hover .diclo-mark-bar--2 { transform: scaleY(.82); }
+.tab-emblem { width: 16px; height: 16px; flex: 0 0 auto; display: inline-block; }
 .eyebrow { font-family: var(--font-mono); font-size: var(--text-xs); letter-spacing: .065em; line-height: 1.6; color: var(--text-secondary); }
 .button { display: inline-flex; align-items: center; justify-content: space-between; gap: var(--space-8); background: var(--accent); color: var(--button-text); min-height: 52px; padding: var(--space-3) var(--space-6); font-size: var(--text-sm); font-weight: 500; border: 1px solid transparent; border-radius: var(--radius); transition: opacity .18s, transform .18s; }
 .button:hover { opacity: .88; }

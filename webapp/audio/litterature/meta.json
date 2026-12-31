@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "pride-and-prejudice",
+    "title": "Pride and Prejudice (Opening)",
+    "speaker": "Jane Austen (lu par Karen Savage)",
+    "accent": "UK",
+    "source": "LibriVox · Project Gutenberg",
+    "license": "Domaine public (CC0)",
+    "year": 1813
+  },
+  {
+    "slug": "sherlock-holmes",
+    "title": "A Scandal in Bohemia (Opening)",
+    "speaker": "Arthur Conan Doyle (lu par David Clarke)",
+    "accent": "UK",
+    "source": "LibriVox · Project Gutenberg",
+    "license": "Domaine public (CC0)",
+    "year": 1891
+  },
+  {
+    "slug": "great-gatsby",
+    "title": "The Great Gatsby (Opening)",
+    "speaker": "F. Scott Fitzgerald (lu par Kara Shallenberg)",
+    "accent": "US",
+    "source": "LibriVox · Project Gutenberg",
+    "license": "Domaine public (CC0)",
+    "year": 1925
+  },
+  {
+    "slug": "tale-of-two-cities",
+    "title": "A Tale of Two Cities (Opening)",
+    "speaker": "Charles Dickens (lu par Paul Adams)",
+    "accent": "UK",
+    "source": "LibriVox · Project Gutenberg",
+    "license": "Domaine public (CC0)",
+    "year": 1859
+  },
+  {
+    "slug": "frankenstein",
+    "title": "Frankenstein (Letter 1)",
+    "speaker": "Mary Shelley (lu par Cori Samuel)",
+    "accent": "UK",
+    "source": "LibriVox · Project Gutenberg",
+    "license": "Domaine public (CC0)",
+    "year": 1818
+  },
+  {
+    "slug": "jekyll-and-hyde",
+    "title": "Dr. Jekyll and Mr. Hyde (Opening)",
+    "speaker": "Robert Louis Stevenson (lu par David Barnes)",
+    "accent": "UK",
+    "source": "LibriVox · Project Gutenberg",
+    "license": "Domaine public (CC0)",
+    "year": 1886
+  },
+  {
+    "slug": "alice-wonderland",
+    "title": "Alice's Adventures in Wonderland (Opening)",
+    "speaker": "Lewis Carroll (lu par Kristen McQuillin)",
+    "accent": "US",
+    "source": "LibriVox · Project Gutenberg",
+    "license": "Domaine public (CC0)",
+    "year": 1865
+  },
+  {
+    "slug": "dorian-gray",
+    "title": "The Picture of Dorian Gray (Opening)",
+    "speaker": "Oscar Wilde (lu par John Gonzalez)",
+    "accent": "US",
+    "source": "LibriVox · Project Gutenberg",
+    "license": "Domaine public (CC0)",
+    "year": 1890
+  }
+]

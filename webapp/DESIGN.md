@@ -12,12 +12,14 @@ Les tokens communs sont dans `design-system.css` : ivoire, encre, cobalt ; thèm
 
 ## Emplacements des assets
 
-- `data-asset-slot="logo"` : zone réservée au symbole, à côté du nom provisoire. Remplacer le contenu de `.logo-slot` par le SVG du logo final, retirer la bordure en pointillés et prévoir le favicon.
-- `data-asset-slot="hero-illustration"` : composition principale, cadre approximativement carré sur ordinateur et 4:3 sur mobile. Supprimer les légendes provisoires après intégration.
-- `data-asset-slot="tool-illustration"` : illustration du découpage, cadre 5:4 sur ordinateur et 4:3 sur mobile.
-- `data-asset-slot="library-illustration"` : petit visuel de l’atelier, cadre 5:3 sur ordinateur et recadrage compact sur mobile.
+- `data-asset-slot="logo"` : monogramme sonore inline `.diclo-mark` (lié aux tokens `--accent` et `--button-text` pour l’adaptation clair/sombre) ; `diclo.svg` sert de favicon adaptatif et d’icône externe.
+- `data-asset-slot="hero-illustration"` : composition SVG géométrique animée « La voix prend forme » (`illustrations/hero.svg`, `600×600`, micro-interactive).
+- `data-asset-slot="tool-illustration"` : composition SVG géométrique animée « Faire place à la répétition » (`illustrations/pauses.svg`, `600×480`, micro-interactive).
+- `data-asset-slot="library-illustration"` : composition SVG géométrique animée « Le petit rituel » (`illustrations/rituel.svg`, `500×300`, micro-interactive).
+- `illustrations/emblems/` : emblèmes vectoriels `24×24` (`cc-inp`, `discours`, `litterature`, `actualite`, `import`) pour les onglets et cartes de bibliothèques.
+- `illustrations/og-image.png` : carte de partage social Open Graph / Twitter (`1200×630` PNG).
 
-Prévoir des images sans texte intégré, avec un sujet qui tolère ces recadrages. Utiliser `object-fit: cover` pour une composition pleine et `contain` pour un objet détouré ; ajouter les textes alternatifs pertinents et les dimensions intrinsèques.
+Les styles et animations dédiés sont regroupés dans `illustrations.css`, avec arrêt complet sous `prefers-reduced-motion: reduce`. Le guide détaillé est dans `Illustrations-Diclo.md`.
 
 ## Déploiement
 

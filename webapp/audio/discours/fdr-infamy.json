@@ -1,0 +1,927 @@
+[
+  {
+    "start": 0.34,
+    "end": 0.98,
+    "text": "Yesterday,"
+  },
+  {
+    "start": 2.7,
+    "end": 3.34,
+    "text": "December"
+  },
+  {
+    "start": 3.5,
+    "end": 3.8,
+    "text": "7,"
+  },
+  {
+    "start": 5.2,
+    "end": 6.581,
+    "text": "1941"
+  },
+  {
+    "start": 8.921,
+    "end": 8.921,
+    "text": "—"
+  },
+  {
+    "start": 8.921,
+    "end": 8.981,
+    "text": "a"
+  },
+  {
+    "start": 9.101,
+    "end": 9.381,
+    "text": "date"
+  },
+  {
+    "start": 9.441,
+    "end": 9.641,
+    "text": "which"
+  },
+  {
+    "start": 9.661,
+    "end": 9.921,
+    "text": "will"
+  },
+  {
+    "start": 10.001,
+    "end": 10.321,
+    "text": "live"
+  },
+  {
+    "start": 11.641,
+    "end": 11.741,
+    "text": "in"
+  },
+  {
+    "start": 11.981,
+    "end": 12.461,
+    "text": "infamy"
+  },
+  {
+    "start": 14.221,
+    "end": 14.221,
+    "text": "—"
+  },
+  {
+    "start": 14.221,
+    "end": 14.321,
+    "text": "the"
+  },
+  {
+    "start": 14.341,
+    "end": 14.701,
+    "text": "United"
+  },
+  {
+    "start": 14.761,
+    "end": 15.141,
+    "text": "States"
+  },
+  {
+    "start": 15.181,
+    "end": 15.261,
+    "text": "of"
+  },
+  {
+    "start": 15.321,
+    "end": 15.781,
+    "text": "America"
+  },
+  {
+    "start": 16.961,
+    "end": 17.101,
+    "text": "was"
+  },
+  {
+    "start": 17.201,
+    "end": 17.681,
+    "text": "suddenly"
+  },
+  {
+    "start": 17.721,
+    "end": 17.841,
+    "text": "and"
+  },
+  {
+    "start": 17.861,
+    "end": 18.701,
+    "text": "deliberately"
+  },
+  {
+    "start": 18.761,
+    "end": 19.262,
+    "text": "attacked"
+  },
+  {
+    "start": 20.462,
+    "end": 20.642,
+    "text": "by"
+  },
+  {
+    "start": 20.762,
+    "end": 21.102,
+    "text": "naval"
+  },
+  {
+    "start": 21.142,
+    "end": 21.242,
+    "text": "and"
+  },
+  {
+    "start": 21.302,
+    "end": 21.462,
+    "text": "air"
+  },
+  {
+    "start": 21.642,
+    "end": 22.182,
+    "text": "forces"
+  },
+  {
+    "start": 22.742,
+    "end": 22.822,
+    "text": "of"
+  },
+  {
+    "start": 22.862,
+    "end": 22.962,
+    "text": "the"
+  },
+  {
+    "start": 23.082,
+    "end": 23.622,
+    "text": "Empire"
+  },
+  {
+    "start": 24.042,
+    "end": 24.122,
+    "text": "of"
+  },
+  {
+    "start": 24.182,
+    "end": 24.642,
+    "text": "Japan."
+  },
+  {
+    "start": 26.662,
+    "end": 26.762,
+    "text": "The"
+  },
+  {
+    "start": 26.802,
+    "end": 27.162,
+    "text": "United"
+  },
+  {
+    "start": 27.202,
+    "end": 27.602,
+    "text": "States"
+  },
+  {
+    "start": 27.642,
+    "end": 27.802,
+    "text": "was"
+  },
+  {
+    "start": 27.862,
+    "end": 27.942,
+    "text": "at"
+  },
+  {
+    "start": 28.002,
+    "end": 28.342,
+    "text": "peace"
+  },
+  {
+    "start": 29.022,
+    "end": 29.182,
+    "text": "with"
+  },
+  {
+    "start": 29.202,
+    "end": 29.402,
+    "text": "that"
+  },
+  {
+    "start": 29.462,
+    "end": 29.822,
+    "text": "nation"
+  },
+  {
+    "start": 31.682,
+    "end": 31.842,
+    "text": "and,"
+  },
+  {
+    "start": 32.523,
+    "end": 32.603,
+    "text": "at"
+  },
+  {
+    "start": 32.643,
+    "end": 32.783,
+    "text": "the"
+  },
+  {
+    "start": 32.843,
+    "end": 33.703,
+    "text": "solicitation"
+  },
+  {
+    "start": 34.223,
+    "end": 34.303,
+    "text": "of"
+  },
+  {
+    "start": 34.403,
+    "end": 34.943,
+    "text": "Japan,"
+  },
+  {
+    "start": 36.183,
+    "end": 36.343,
+    "text": "was"
+  },
+  {
+    "start": 36.463,
+    "end": 36.863,
+    "text": "still"
+  },
+  {
+    "start": 37.063,
+    "end": 37.143,
+    "text": "in"
+  },
+  {
+    "start": 37.243,
+    "end": 38.063,
+    "text": "conversation"
+  },
+  {
+    "start": 39.043,
+    "end": 39.203,
+    "text": "with"
+  },
+  {
+    "start": 39.243,
+    "end": 39.403,
+    "text": "its"
+  },
+  {
+    "start": 39.463,
+    "end": 39.983,
+    "text": "government"
+  },
+  {
+    "start": 40.623,
+    "end": 40.763,
+    "text": "and"
+  },
+  {
+    "start": 40.843,
+    "end": 41.023,
+    "text": "its"
+  },
+  {
+    "start": 41.163,
+    "end": 41.563,
+    "text": "Emperor"
+  },
+  {
+    "start": 42.783,
+    "end": 43.183,
+    "text": "looking"
+  },
+  {
+    "start": 43.303,
+    "end": 43.683,
+    "text": "toward"
+  },
+  {
+    "start": 43.743,
+    "end": 43.863,
+    "text": "the"
+  },
+  {
+    "start": 43.923,
+    "end": 44.463,
+    "text": "maintenance"
+  },
+  {
+    "start": 44.663,
+    "end": 44.743,
+    "text": "of"
+  },
+  {
+    "start": 44.904,
+    "end": 45.244,
+    "text": "peace"
+  },
+  {
+    "start": 45.584,
+    "end": 45.664,
+    "text": "in"
+  },
+  {
+    "start": 45.684,
+    "end": 45.804,
+    "text": "the"
+  },
+  {
+    "start": 45.824,
+    "end": 46.224,
+    "text": "Pacific."
+  },
+  {
+    "start": 47.964,
+    "end": 48.364,
+    "text": "Indeed,"
+  },
+  {
+    "start": 49.364,
+    "end": 49.524,
+    "text": "one"
+  },
+  {
+    "start": 49.564,
+    "end": 49.884,
+    "text": "hour"
+  },
+  {
+    "start": 50.224,
+    "end": 50.604,
+    "text": "after"
+  },
+  {
+    "start": 52.004,
+    "end": 52.704,
+    "text": "Japanese"
+  },
+  {
+    "start": 53.084,
+    "end": 53.224,
+    "text": "air"
+  },
+  {
+    "start": 53.324,
+    "end": 54.004,
+    "text": "squadrons"
+  },
+  {
+    "start": 54.064,
+    "end": 54.204,
+    "text": "had"
+  },
+  {
+    "start": 54.244,
+    "end": 54.724,
+    "text": "commenced"
+  },
+  {
+    "start": 54.824,
+    "end": 55.244,
+    "text": "bombing"
+  },
+  {
+    "start": 56.144,
+    "end": 56.224,
+    "text": "in"
+  },
+  {
+    "start": 56.244,
+    "end": 56.344,
+    "text": "the"
+  },
+  {
+    "start": 56.364,
+    "end": 56.844,
+    "text": "American"
+  },
+  {
+    "start": 57.084,
+    "end": 57.324,
+    "text": "island"
+  },
+  {
+    "start": 57.645,
+    "end": 57.725,
+    "text": "of"
+  },
+  {
+    "start": 57.805,
+    "end": 58.285,
+    "text": "Oahu,"
+  },
+  {
+    "start": 59.665,
+    "end": 59.785,
+    "text": "the"
+  },
+  {
+    "start": 59.825,
+    "end": 60.425,
+    "text": "Japanese"
+  },
+  {
+    "start": 60.525,
+    "end": 61.285,
+    "text": "Ambassador"
+  },
+  {
+    "start": 61.485,
+    "end": 61.605,
+    "text": "to"
+  },
+  {
+    "start": 61.685,
+    "end": 61.785,
+    "text": "the"
+  },
+  {
+    "start": 61.825,
+    "end": 62.205,
+    "text": "United"
+  },
+  {
+    "start": 62.245,
+    "end": 62.705,
+    "text": "States"
+  },
+  {
+    "start": 63.685,
+    "end": 63.825,
+    "text": "and"
+  },
+  {
+    "start": 63.925,
+    "end": 64.125,
+    "text": "his"
+  },
+  {
+    "start": 64.245,
+    "end": 64.745,
+    "text": "colleague"
+  },
+  {
+    "start": 66.045,
+    "end": 66.585,
+    "text": "delivered"
+  },
+  {
+    "start": 67.225,
+    "end": 67.365,
+    "text": "to"
+  },
+  {
+    "start": 67.665,
+    "end": 67.765,
+    "text": "our"
+  },
+  {
+    "start": 67.925,
+    "end": 68.565,
+    "text": "Secretary"
+  },
+  {
+    "start": 68.625,
+    "end": 68.705,
+    "text": "of"
+  },
+  {
+    "start": 68.805,
+    "end": 69.185,
+    "text": "State"
+  },
+  {
+    "start": 70.345,
+    "end": 70.405,
+    "text": "a"
+  },
+  {
+    "start": 70.566,
+    "end": 71.006,
+    "text": "formal"
+  },
+  {
+    "start": 71.086,
+    "end": 71.626,
+    "text": "reply"
+  },
+  {
+    "start": 72.466,
+    "end": 72.626,
+    "text": "to"
+  },
+  {
+    "start": 72.726,
+    "end": 72.786,
+    "text": "a"
+  },
+  {
+    "start": 72.886,
+    "end": 73.266,
+    "text": "recent"
+  },
+  {
+    "start": 73.406,
+    "end": 73.886,
+    "text": "American"
+  },
+  {
+    "start": 74.106,
+    "end": 74.486,
+    "text": "message."
+  },
+  {
+    "start": 76.246,
+    "end": 76.346,
+    "text": "And"
+  },
+  {
+    "start": 76.406,
+    "end": 76.746,
+    "text": "while"
+  },
+  {
+    "start": 76.826,
+    "end": 77.046,
+    "text": "this"
+  },
+  {
+    "start": 77.166,
+    "end": 77.706,
+    "text": "reply"
+  },
+  {
+    "start": 77.926,
+    "end": 78.386,
+    "text": "stated"
+  },
+  {
+    "start": 79.626,
+    "end": 79.786,
+    "text": "that"
+  },
+  {
+    "start": 79.846,
+    "end": 79.926,
+    "text": "it"
+  },
+  {
+    "start": 79.986,
+    "end": 80.326,
+    "text": "seemed"
+  },
+  {
+    "start": 80.466,
+    "end": 80.926,
+    "text": "useless"
+  },
+  {
+    "start": 80.966,
+    "end": 81.086,
+    "text": "to"
+  },
+  {
+    "start": 81.126,
+    "end": 81.826,
+    "text": "continue"
+  },
+  {
+    "start": 81.946,
+    "end": 82.086,
+    "text": "the"
+  },
+  {
+    "start": 82.126,
+    "end": 82.826,
+    "text": "existing"
+  },
+  {
+    "start": 82.946,
+    "end": 83.547,
+    "text": "diplomatic"
+  },
+  {
+    "start": 83.867,
+    "end": 84.727,
+    "text": "negotiations,"
+  },
+  {
+    "start": 85.967,
+    "end": 86.047,
+    "text": "it"
+  },
+  {
+    "start": 86.127,
+    "end": 86.847,
+    "text": "contained"
+  },
+  {
+    "start": 87.087,
+    "end": 87.287,
+    "text": "no"
+  },
+  {
+    "start": 87.547,
+    "end": 87.887,
+    "text": "threat"
+  },
+  {
+    "start": 89.267,
+    "end": 89.367,
+    "text": "or"
+  },
+  {
+    "start": 89.547,
+    "end": 89.847,
+    "text": "hint"
+  },
+  {
+    "start": 90.887,
+    "end": 90.967,
+    "text": "of"
+  },
+  {
+    "start": 91.087,
+    "end": 91.507,
+    "text": "war"
+  },
+  {
+    "start": 92.147,
+    "end": 92.247,
+    "text": "or"
+  },
+  {
+    "start": 92.267,
+    "end": 92.347,
+    "text": "of"
+  },
+  {
+    "start": 92.467,
+    "end": 92.647,
+    "text": "armed"
+  },
+  {
+    "start": 92.687,
+    "end": 93.067,
+    "text": "attack."
+  },
+  {
+    "start": 95.347,
+    "end": 95.427,
+    "text": "It"
+  },
+  {
+    "start": 95.467,
+    "end": 95.707,
+    "text": "will"
+  },
+  {
+    "start": 95.787,
+    "end": 95.987,
+    "text": "be"
+  },
+  {
+    "start": 96.148,
+    "end": 96.848,
+    "text": "recorded"
+  },
+  {
+    "start": 97.908,
+    "end": 98.108,
+    "text": "that"
+  },
+  {
+    "start": 98.108,
+    "end": 98.228,
+    "text": "the"
+  },
+  {
+    "start": 98.308,
+    "end": 98.908,
+    "text": "distance"
+  },
+  {
+    "start": 99.128,
+    "end": 99.208,
+    "text": "of"
+  },
+  {
+    "start": 99.308,
+    "end": 99.848,
+    "text": "Hawaii"
+  },
+  {
+    "start": 100.228,
+    "end": 100.508,
+    "text": "from"
+  },
+  {
+    "start": 100.628,
+    "end": 101.188,
+    "text": "Japan"
+  },
+  {
+    "start": 102.448,
+    "end": 102.748,
+    "text": "makes"
+  },
+  {
+    "start": 102.808,
+    "end": 102.888,
+    "text": "it"
+  },
+  {
+    "start": 103.008,
+    "end": 103.448,
+    "text": "obvious"
+  },
+  {
+    "start": 103.668,
+    "end": 103.848,
+    "text": "that"
+  },
+  {
+    "start": 103.848,
+    "end": 103.968,
+    "text": "the"
+  },
+  {
+    "start": 104.008,
+    "end": 104.388,
+    "text": "attack"
+  },
+  {
+    "start": 104.488,
+    "end": 104.628,
+    "text": "was"
+  },
+  {
+    "start": 104.728,
+    "end": 105.448,
+    "text": "deliberately"
+  },
+  {
+    "start": 105.548,
+    "end": 106.008,
+    "text": "planned"
+  },
+  {
+    "start": 107.148,
+    "end": 107.488,
+    "text": "many"
+  },
+  {
+    "start": 107.608,
+    "end": 108.148,
+    "text": "days"
+  },
+  {
+    "start": 108.508,
+    "end": 108.608,
+    "text": "or"
+  },
+  {
+    "start": 108.828,
+    "end": 109.109,
+    "text": "even"
+  },
+  {
+    "start": 109.489,
+    "end": 109.909,
+    "text": "weeks"
+  },
+  {
+    "start": 110.309,
+    "end": 110.629,
+    "text": "ago."
+  },
+  {
+    "start": 112.389,
+    "end": 112.749,
+    "text": "During"
+  },
+  {
+    "start": 112.769,
+    "end": 112.889,
+    "text": "the"
+  },
+  {
+    "start": 112.909,
+    "end": 113.449,
+    "text": "intervening"
+  },
+  {
+    "start": 113.569,
+    "end": 113.969,
+    "text": "time"
+  },
+  {
+    "start": 115.189,
+    "end": 115.309,
+    "text": "the"
+  },
+  {
+    "start": 115.349,
+    "end": 115.949,
+    "text": "Japanese"
+  },
+  {
+    "start": 116.089,
+    "end": 116.589,
+    "text": "Government"
+  },
+  {
+    "start": 117.609,
+    "end": 117.789,
+    "text": "has"
+  },
+  {
+    "start": 117.869,
+    "end": 118.609,
+    "text": "deliberately"
+  },
+  {
+    "start": 118.709,
+    "end": 119.089,
+    "text": "sought"
+  },
+  {
+    "start": 119.689,
+    "end": 119.829,
+    "text": "to"
+  },
+  {
+    "start": 119.889,
+    "end": 120.389,
+    "text": "deceive"
+  },
+  {
+    "start": 120.469,
+    "end": 120.569,
+    "text": "the"
+  },
+  {
+    "start": 120.609,
+    "end": 120.989,
+    "text": "United"
+  },
+  {
+    "start": 121.089,
+    "end": 121.529,
+    "text": "States"
+  },
+  {
+    "start": 122.21,
+    "end": 122.37,
+    "text": "by"
+  },
+  {
+    "start": 122.55,
+    "end": 122.91,
+    "text": "false"
+  },
+  {
+    "start": 122.99,
+    "end": 123.55,
+    "text": "statements"
+  },
+  {
+    "start": 124.09,
+    "end": 124.21,
+    "text": "and"
+  },
+  {
+    "start": 124.31,
+    "end": 125.01,
+    "text": "expressions"
+  },
+  {
+    "start": 125.19,
+    "end": 125.27,
+    "text": "of"
+  },
+  {
+    "start": 125.45,
+    "end": 125.71,
+    "text": "hope"
+  },
+  {
+    "start": 126.33,
+    "end": 126.53,
+    "text": "for"
+  },
+  {
+    "start": 126.63,
+    "end": 127.25,
+    "text": "continued"
+  },
+  {
+    "start": 127.35,
+    "end": 127.65,
+    "text": "peace."
+  }
+]

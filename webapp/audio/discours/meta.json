@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "jfk-moon",
+    "title": "We Choose to Go to the Moon",
+    "speaker": "John F. Kennedy",
+    "accent": "US",
+    "source": "Wikimedia Commons · NASA",
+    "license": "Domaine public (US Gov)",
+    "year": 1962
+  },
+  {
+    "slug": "jfk-inaugural",
+    "title": "Inaugural Address (“Ask Not”)",
+    "speaker": "John F. Kennedy",
+    "accent": "US",
+    "source": "Internet Archive · NARA",
+    "license": "Domaine public (US Gov)",
+    "year": 1961
+  },
+  {
+    "slug": "fdr-infamy",
+    "title": "A Date Which Will Live in Infamy",
+    "speaker": "Franklin D. Roosevelt",
+    "accent": "US",
+    "source": "Internet Archive · NARA",
+    "license": "Domaine public (US Gov)",
+    "year": 1941
+  },
+  {
+    "slug": "eisenhower-farewell",
+    "title": "Farewell Address (Military-Industrial Complex)",
+    "speaker": "Dwight D. Eisenhower",
+    "accent": "US",
+    "source": "Internet Archive · NARA",
+    "license": "Domaine public (US Gov)",
+    "year": 1961
+  },
+  {
+    "slug": "reagan-challenger",
+    "title": "Address on the Space Shuttle Challenger",
+    "speaker": "Ronald Reagan",
+    "accent": "US",
+    "source": "Internet Archive · NASA",
+    "license": "Domaine public (US Gov)",
+    "year": 1986
+  },
+  {
+    "slug": "reagan-berlin",
+    "title": "Remarks at the Brandenburg Gate (“Tear Down This Wall”)",
+    "speaker": "Ronald Reagan",
+    "accent": "US",
+    "source": "Wikimedia Commons · NARA",
+    "license": "Domaine public (US Gov)",
+    "year": 1987
+  },
+  {
+    "slug": "lincoln-gettysburg",
+    "title": "The Gettysburg Address",
+    "speaker": "Abraham Lincoln (lu par John Greenman)",
+    "accent": "US",
+    "source": "LibriVox",
+    "license": "Domaine public (CC0)",
+    "year": 1863
+  },
+  {
+    "slug": "clinton-inaugural",
+    "title": "First Inaugural Address (“American Renewal”)",
+    "speaker": "Bill Clinton",
+    "accent": "US",
+    "source": "Wikimedia Commons · NARA",
+    "license": "Domaine public (US Gov)",
+    "year": 1993
+  }
+]

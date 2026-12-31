@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <title>CC-INP</title>
+  <line x1="6.5" y1="4.5" x2="17.5" y2="4.5"/>
+  <line x1="4" y1="8" x2="20" y2="8"/>
+  <line x1="7" y1="11" x2="7" y2="16.5"/>
+  <line x1="10.33" y1="11" x2="10.33" y2="16.5"/>
+  <line x1="13.67" y1="11" x2="13.67" y2="16.5"/>
+  <line x1="17" y1="11" x2="17" y2="16.5"/>
+  <line x1="4" y1="19.5" x2="20" y2="19.5"/>
+</svg>

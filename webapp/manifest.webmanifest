@@ -1,0 +1,32 @@
+{
+  "name": "Diclo — Entraînement oral anglais",
+  "short_name": "Diclo",
+  "description": "Écoutez, répétez et comparez votre voix. 4 bibliothèques anglaises synchronisées mot à mot et découpage audio.",
+  "lang": "fr",
+  "start_url": "./app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f0e8",
+  "theme_color": "#3456d1",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

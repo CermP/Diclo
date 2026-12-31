@@ -1,0 +1,479 @@
+/* ============================================================
+   Diclo — Illustrations vectorielles géométriques (Premium Tech)
+   Palette : Cobalt (--accent) + Corail/Vermillon (--illo-signal)
+   ============================================================ */
+
+.diclo-illo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    color: var(--text-primary);
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+[data-interactive-illo] {
+    cursor: pointer;
+    background: var(--bg-raised);
+}
+
+[data-interactive-illo]:hover {
+    border-color: var(--border-strong);
+}
+
+[data-interactive-illo]:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+/* ============================================================
+   1. HERO — La voix prend forme
+   Vrai sinus double (5px) + segments opposés épais (9.5px) à bouts ronds
+   ============================================================ */
+.hero-datum {
+    fill: none;
+    stroke: var(--border);
+    stroke-width: 1.5;
+}
+
+.hero-ripple {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 3;
+    stroke-opacity: 0;
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+.hero-bars line {
+    stroke: var(--accent-dim);
+    stroke-opacity: 0.9;
+    stroke-width: 11;
+    stroke-linecap: round;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: hero-bar-breathe 4.6s ease-in-out infinite;
+    transition: opacity 0.35s ease;
+}
+
+.hero-bars line:nth-child(2n) { animation-delay: -0.75s; }
+.hero-bars line:nth-child(3n) { animation-delay: -1.6s; }
+.hero-bars line:nth-child(4n) { animation-delay: -2.4s; }
+.hero-bars line:nth-child(5n) { animation-delay: -3.2s; }
+
+.hero-wave-cobalt {
+    fill: none;
+    stroke: var(--accent);
+    stroke-opacity: 0.9;
+    stroke-width: 7.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: stroke-width 0.35s ease;
+}
+
+.hero-wave-coral {
+    fill: none;
+    stroke: var(--illo-signal);
+    stroke-opacity: 0.9;
+    stroke-width: 7.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: stroke-width 0.35s ease;
+}
+
+.hero-flow--on-cobalt {
+    fill: none;
+    stroke: var(--illo-signal-strong);
+    stroke-width: 13.5;
+    stroke-linecap: round;
+    stroke-dasharray: 14 200;
+    animation: hero-travel-fwd 4.2s ease-in-out infinite alternate;
+    transition: stroke-width 0.35s ease;
+}
+
+.hero-flow--on-coral {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 13.5;
+    stroke-linecap: round;
+    stroke-dasharray: 14 200;
+    animation: hero-travel-rev 4.2s ease-in-out infinite alternate;
+    transition: stroke-width 0.35s ease;
+}
+
+[data-interactive-illo="hero"]:hover .hero-wave-cobalt,
+[data-interactive-illo="hero"]:hover .hero-wave-coral {
+    stroke-width: 8.5;
+}
+
+[data-interactive-illo="hero"]:hover .hero-flow--on-cobalt,
+[data-interactive-illo="hero"]:hover .hero-flow--on-coral {
+    stroke-width: 15;
+}
+
+[data-interactive-illo="hero"].is-pulsing .hero-ripple {
+    animation: illo-click-ripple 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes hero-bar-breathe {
+    0%, 100% { transform: scaleY(0.8); }
+    50% { transform: scaleY(1.18); }
+}
+
+@keyframes hero-travel-fwd {
+    from { stroke-dashoffset: -6; }
+    to { stroke-dashoffset: -80; }
+}
+
+@keyframes hero-travel-rev {
+    from { stroke-dashoffset: -80; }
+    to { stroke-dashoffset: -6; }
+}
+
+@keyframes illo-click-ripple {
+    0% { transform: scale(0.45); stroke-opacity: 0.72; }
+    100% { transform: scale(1.42); stroke-opacity: 0; }
+}
+
+/* ============================================================
+   2. PAUSES — Faire place à la répétition
+   Découpage fluide sans saut au hover + espaces sans voix aérés
+   ============================================================ */
+.pauses-stage {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pauses-raw-bar {
+    stroke: var(--text-secondary);
+    stroke-opacity: 0.45;
+    stroke-width: 10;
+    stroke-linecap: round;
+}
+
+.pauses-cut {
+    fill: none;
+    stroke: var(--illo-signal);
+    stroke-width: 3.5;
+    stroke-linecap: round;
+    transform-box: fill-box;
+    transform-origin: top center;
+    animation: pauses-cut-slice 6.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.pauses-arrow {
+    fill: none;
+    stroke: var(--border-strong);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: pauses-arrow-drop 6.4s ease-in-out infinite;
+}
+
+.pauses-phrase--1 {
+    animation: pauses-slide-left 6.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.pauses-phrase--3 {
+    animation: pauses-slide-right 6.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.pauses-phrase-bar {
+    stroke: var(--accent);
+    stroke-width: 11;
+    stroke-linecap: round;
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+.pauses-phrase--1 .pauses-phrase-bar {
+    animation: pauses-eq-1 6.4s ease-in-out infinite;
+}
+.pauses-phrase--2 .pauses-phrase-bar {
+    animation: pauses-eq-2 6.4s ease-in-out infinite;
+}
+.pauses-phrase--3 .pauses-phrase-bar {
+    animation: pauses-eq-3 6.4s ease-in-out infinite;
+}
+.pauses-phrase-bar:nth-child(2) { animation-delay: 0.08s; }
+.pauses-phrase-bar:nth-child(3) { animation-delay: 0.16s; }
+.pauses-phrase-bar:nth-child(4) { animation-delay: 0.24s; }
+
+.pauses-gap {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: pauses-gap-open 6.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.pauses-gap-box {
+    fill: transparent;
+    stroke: var(--border-strong);
+    stroke-width: 1.5;
+    stroke-dasharray: 5 5;
+}
+
+.pauses-gap-track {
+    fill: var(--border);
+}
+
+.pauses-gap-fill {
+    fill: var(--illo-signal);
+    transform-box: fill-box;
+    transform-origin: left center;
+}
+
+.pauses-gap--1 .pauses-gap-fill {
+    animation: pauses-timer-1 6.4s ease-in-out infinite;
+}
+
+.pauses-gap--2 .pauses-gap-fill {
+    animation: pauses-timer-2 6.4s ease-in-out infinite;
+}
+
+/* Smooth hover lift without interrupting or snapping the ongoing cycle */
+[data-interactive-illo="pauses"]:hover .pauses-stage {
+    transform: scale(1.03);
+}
+
+[data-interactive-illo="pauses"]:hover .pauses-gap-box {
+    stroke: var(--illo-signal);
+    stroke-opacity: 0.65;
+}
+
+@keyframes pauses-cut-slice {
+    0%, 100% { transform: scaleY(0.2); opacity: 0.25; }
+    8%, 18% { transform: scaleY(1); opacity: 1; }
+    30%, 88% { transform: scaleY(0.85); opacity: 0.65; }
+}
+
+@keyframes pauses-arrow-drop {
+    0%, 10%, 34%, 100% { transform: translateY(0); opacity: 0.45; }
+    20% { transform: translateY(6px); opacity: 1; }
+}
+
+@keyframes pauses-slide-left {
+    0%, 13%, 93%, 100% { transform: translateX(96px); }
+    25%, 84% { transform: translateX(0px); }
+}
+
+@keyframes pauses-slide-right {
+    0%, 13%, 93%, 100% { transform: translateX(-96px); }
+    25%, 84% { transform: translateX(0px); }
+}
+
+@keyframes pauses-gap-open {
+    0%, 14%, 92%, 100% { transform: scaleX(0.1); opacity: 0; }
+    26%, 84% { transform: scaleX(1); opacity: 1; }
+}
+
+@keyframes pauses-eq-1 {
+    0%, 26%, 40%, 100% { transform: scaleY(1); }
+    33% { transform: scaleY(1.24); }
+}
+
+@keyframes pauses-eq-2 {
+    0%, 50%, 64%, 100% { transform: scaleY(1); }
+    57% { transform: scaleY(1.24); }
+}
+
+@keyframes pauses-eq-3 {
+    0%, 73%, 85%, 100% { transform: scaleY(1); }
+    79% { transform: scaleY(1.24); }
+}
+
+@keyframes pauses-timer-1 {
+    0%, 37% { transform: scaleX(0); opacity: 0.4; }
+    50% { transform: scaleX(1); opacity: 1; }
+    84% { transform: scaleX(1); opacity: 0.75; }
+    92%, 100% { transform: scaleX(0); opacity: 0; }
+}
+
+@keyframes pauses-timer-2 {
+    0%, 61% { transform: scaleX(0); opacity: 0.4; }
+    73% { transform: scaleX(1); opacity: 1; }
+    84% { transform: scaleX(1); opacity: 0.75; }
+    92%, 100% { transform: scaleX(0); opacity: 0; }
+}
+
+/* ============================================================
+   3. RITUEL — Le petit rituel
+   2 points pleins identiques + rythme légèrement apaisé (5.8s)
+   ============================================================ */
+.rituel-stage {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rituel-track-bg {
+    fill: none;
+    stroke: var(--bg-inset);
+    stroke-width: 11;
+    stroke-linecap: round;
+}
+
+.rituel-track-edge {
+    fill: none;
+    stroke: var(--border-strong);
+    stroke-width: 1.5;
+}
+
+.rituel-flow {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 8;
+    stroke-linecap: round;
+    stroke-dasharray: 22 78;
+    animation: rituel-orbit 5.8s linear infinite;
+    transition: stroke-width 0.5s ease;
+}
+
+.rituel-flow-echo {
+    fill: none;
+    stroke: var(--illo-signal);
+    stroke-width: 8;
+    stroke-linecap: round;
+    stroke-dasharray: 22 78;
+    animation: rituel-orbit 5.8s linear infinite;
+    animation-delay: -2.9s;
+    transition: stroke-width 0.5s ease;
+}
+
+.rituel-pole {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: rituel-node-pulse 5.8s ease-in-out infinite;
+}
+
+.rituel-pole--left {
+    fill: var(--accent);
+}
+
+.rituel-pole--right {
+    fill: var(--illo-signal);
+    animation-delay: -2.9s;
+}
+
+.rituel-ping {
+    fill: none;
+    stroke-width: 2.2;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: rituel-sonar 5.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.rituel-ping--left {
+    stroke: var(--accent);
+}
+
+.rituel-ping--right {
+    stroke: var(--illo-signal);
+    animation-delay: -2.9s;
+}
+
+.rituel-hover-ring {
+    fill: none;
+    stroke-width: 2.2;
+    opacity: 0;
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: opacity 0.45s ease;
+}
+
+.rituel-hover-ring--left { stroke: var(--accent); }
+.rituel-hover-ring--right { stroke: var(--illo-signal); }
+
+.rituel-click-wave {
+    fill: none;
+    stroke-width: 2.8;
+    stroke-opacity: 0;
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+.rituel-click-wave--left { stroke: var(--accent); }
+.rituel-click-wave--right { stroke: var(--illo-signal); }
+
+/* Hover: slightly calmer spring lift + subtle stream thickening + gentle sonar */
+[data-interactive-illo="rituel"]:hover .rituel-stage {
+    transform: scale(1.035);
+}
+
+[data-interactive-illo="rituel"]:hover .rituel-flow,
+[data-interactive-illo="rituel"]:hover .rituel-flow-echo {
+    stroke-width: 9.2;
+}
+
+[data-interactive-illo="rituel"]:hover .rituel-hover-ring {
+    opacity: 1;
+    animation: rituel-hover-sonar 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+[data-interactive-illo="rituel"]:hover .rituel-hover-ring--right {
+    animation-delay: -1.1s;
+}
+
+[data-interactive-illo="rituel"].is-pulsing .rituel-click-wave {
+    animation: rituel-twin-burst 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes rituel-orbit {
+    from { stroke-dashoffset: 100; }
+    to { stroke-dashoffset: 0; }
+}
+
+@keyframes rituel-node-pulse {
+    0%, 26%, 100% { transform: scale(1); }
+    12% { transform: scale(1.16); }
+}
+
+@keyframes rituel-sonar {
+    0% { transform: scale(0.85); stroke-opacity: 0.55; }
+    35%, 100% { transform: scale(2.4); stroke-opacity: 0; }
+}
+
+@keyframes rituel-hover-sonar {
+    0% { transform: scale(0.95); stroke-opacity: 0.55; }
+    100% { transform: scale(2.45); stroke-opacity: 0; }
+}
+
+@keyframes rituel-twin-burst {
+    0% { transform: scale(0.9); stroke-opacity: 0.75; }
+    100% { transform: scale(3.0); stroke-opacity: 0; }
+}
+
+/* ============================================================
+   Reduced motion
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+    .hero-bars line,
+    .hero-flow--on-cobalt,
+    .hero-flow--on-coral,
+    .hero-ripple,
+    .pauses-cut,
+    .pauses-arrow,
+    .pauses-phrase--1,
+    .pauses-phrase--3,
+    .pauses-phrase-bar,
+    .pauses-gap,
+    .pauses-gap-fill,
+    .rituel-flow,
+    .rituel-flow-echo,
+    .rituel-pole,
+    .rituel-ping,
+    .rituel-hover-ring,
+    .rituel-click-wave {
+        animation: none !important;
+    }
+
+    .hero-flow--on-cobalt { stroke-dashoffset: -30; }
+    .hero-flow--on-coral { stroke-dashoffset: -56; }
+    .pauses-gap { opacity: 1; transform: scaleX(1); }
+    .pauses-gap-fill { transform: scaleX(0.65); }
+    .rituel-flow { stroke-dashoffset: 24; }
+    .rituel-flow-echo { stroke-dashoffset: 74; }
+    .rituel-ping { stroke-opacity: 0; }
+}

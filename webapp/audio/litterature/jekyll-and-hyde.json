@@ -1,0 +1,1397 @@
+[
+  {
+    "start": 0.62,
+    "end": 0.7,
+    "text": "Mr."
+  },
+  {
+    "start": 0.8,
+    "end": 1.34,
+    "text": "Utterson"
+  },
+  {
+    "start": 1.42,
+    "end": 1.56,
+    "text": "the"
+  },
+  {
+    "start": 1.58,
+    "end": 1.96,
+    "text": "lawyer"
+  },
+  {
+    "start": 2.46,
+    "end": 2.62,
+    "text": "was"
+  },
+  {
+    "start": 2.66,
+    "end": 2.72,
+    "text": "a"
+  },
+  {
+    "start": 2.74,
+    "end": 2.98,
+    "text": "man"
+  },
+  {
+    "start": 3.02,
+    "end": 3.1,
+    "text": "of"
+  },
+  {
+    "start": 3.1,
+    "end": 3.16,
+    "text": "a"
+  },
+  {
+    "start": 3.18,
+    "end": 3.52,
+    "text": "rugged"
+  },
+  {
+    "start": 3.58,
+    "end": 4.34,
+    "text": "countenance"
+  },
+  {
+    "start": 4.88,
+    "end": 5.04,
+    "text": "that"
+  },
+  {
+    "start": 5.1,
+    "end": 5.26,
+    "text": "was"
+  },
+  {
+    "start": 5.28,
+    "end": 5.54,
+    "text": "never"
+  },
+  {
+    "start": 5.58,
+    "end": 6.041,
+    "text": "lighted"
+  },
+  {
+    "start": 6.101,
+    "end": 6.301,
+    "text": "by"
+  },
+  {
+    "start": 6.341,
+    "end": 6.401,
+    "text": "a"
+  },
+  {
+    "start": 6.461,
+    "end": 6.981,
+    "text": "smile;"
+  },
+  {
+    "start": 7.981,
+    "end": 8.401,
+    "text": "cold,"
+  },
+  {
+    "start": 8.901,
+    "end": 9.521,
+    "text": "scanty"
+  },
+  {
+    "start": 9.661,
+    "end": 9.801,
+    "text": "and"
+  },
+  {
+    "start": 9.901,
+    "end": 10.521,
+    "text": "embarrassed"
+  },
+  {
+    "start": 10.561,
+    "end": 10.661,
+    "text": "in"
+  },
+  {
+    "start": 10.721,
+    "end": 11.381,
+    "text": "discourse;"
+  },
+  {
+    "start": 12.481,
+    "end": 12.981,
+    "text": "backward"
+  },
+  {
+    "start": 13.041,
+    "end": 13.121,
+    "text": "in"
+  },
+  {
+    "start": 13.201,
+    "end": 13.821,
+    "text": "sentiment;"
+  },
+  {
+    "start": 14.641,
+    "end": 14.981,
+    "text": "lean,"
+  },
+  {
+    "start": 15.481,
+    "end": 15.801,
+    "text": "long,"
+  },
+  {
+    "start": 16.661,
+    "end": 17.161,
+    "text": "dusty,"
+  },
+  {
+    "start": 17.421,
+    "end": 17.942,
+    "text": "dreary"
+  },
+  {
+    "start": 18.142,
+    "end": 18.282,
+    "text": "and"
+  },
+  {
+    "start": 18.302,
+    "end": 18.482,
+    "text": "yet"
+  },
+  {
+    "start": 18.522,
+    "end": 18.902,
+    "text": "somehow"
+  },
+  {
+    "start": 18.962,
+    "end": 19.442,
+    "text": "lovable."
+  },
+  {
+    "start": 20.922,
+    "end": 21.002,
+    "text": "At"
+  },
+  {
+    "start": 21.062,
+    "end": 21.482,
+    "text": "friendly"
+  },
+  {
+    "start": 21.502,
+    "end": 22.162,
+    "text": "meetings,"
+  },
+  {
+    "start": 22.442,
+    "end": 22.582,
+    "text": "and"
+  },
+  {
+    "start": 22.622,
+    "end": 22.822,
+    "text": "when"
+  },
+  {
+    "start": 22.882,
+    "end": 23.002,
+    "text": "the"
+  },
+  {
+    "start": 23.002,
+    "end": 23.322,
+    "text": "wine"
+  },
+  {
+    "start": 23.362,
+    "end": 23.522,
+    "text": "was"
+  },
+  {
+    "start": 23.562,
+    "end": 23.722,
+    "text": "to"
+  },
+  {
+    "start": 23.762,
+    "end": 23.922,
+    "text": "his"
+  },
+  {
+    "start": 23.982,
+    "end": 24.402,
+    "text": "taste,"
+  },
+  {
+    "start": 25.202,
+    "end": 25.642,
+    "text": "something"
+  },
+  {
+    "start": 25.742,
+    "end": 26.282,
+    "text": "eminently"
+  },
+  {
+    "start": 26.322,
+    "end": 26.742,
+    "text": "human"
+  },
+  {
+    "start": 26.942,
+    "end": 27.462,
+    "text": "beaconed"
+  },
+  {
+    "start": 27.522,
+    "end": 27.722,
+    "text": "from"
+  },
+  {
+    "start": 27.782,
+    "end": 27.982,
+    "text": "his"
+  },
+  {
+    "start": 28.202,
+    "end": 28.342,
+    "text": "eye;"
+  },
+  {
+    "start": 29.603,
+    "end": 29.983,
+    "text": "something"
+  },
+  {
+    "start": 30.023,
+    "end": 30.403,
+    "text": "indeed"
+  },
+  {
+    "start": 30.423,
+    "end": 30.623,
+    "text": "which"
+  },
+  {
+    "start": 30.683,
+    "end": 30.923,
+    "text": "never"
+  },
+  {
+    "start": 30.943,
+    "end": 31.223,
+    "text": "found"
+  },
+  {
+    "start": 31.283,
+    "end": 31.443,
+    "text": "its"
+  },
+  {
+    "start": 31.463,
+    "end": 31.683,
+    "text": "way"
+  },
+  {
+    "start": 31.763,
+    "end": 32.003,
+    "text": "into"
+  },
+  {
+    "start": 32.043,
+    "end": 32.243,
+    "text": "his"
+  },
+  {
+    "start": 32.343,
+    "end": 32.763,
+    "text": "talk,"
+  },
+  {
+    "start": 33.523,
+    "end": 33.723,
+    "text": "but"
+  },
+  {
+    "start": 33.763,
+    "end": 33.983,
+    "text": "which"
+  },
+  {
+    "start": 34.023,
+    "end": 34.403,
+    "text": "spoke"
+  },
+  {
+    "start": 34.503,
+    "end": 34.683,
+    "text": "not"
+  },
+  {
+    "start": 34.823,
+    "end": 35.123,
+    "text": "only"
+  },
+  {
+    "start": 35.403,
+    "end": 35.503,
+    "text": "in"
+  },
+  {
+    "start": 35.563,
+    "end": 35.743,
+    "text": "these"
+  },
+  {
+    "start": 35.863,
+    "end": 36.363,
+    "text": "silent"
+  },
+  {
+    "start": 36.423,
+    "end": 37.063,
+    "text": "symbols"
+  },
+  {
+    "start": 37.143,
+    "end": 37.223,
+    "text": "of"
+  },
+  {
+    "start": 37.243,
+    "end": 37.383,
+    "text": "the"
+  },
+  {
+    "start": 37.503,
+    "end": 38.103,
+    "text": "after-dinner"
+  },
+  {
+    "start": 38.143,
+    "end": 38.543,
+    "text": "face,"
+  },
+  {
+    "start": 39.523,
+    "end": 39.683,
+    "text": "but"
+  },
+  {
+    "start": 39.743,
+    "end": 39.943,
+    "text": "more"
+  },
+  {
+    "start": 39.963,
+    "end": 40.323,
+    "text": "often"
+  },
+  {
+    "start": 40.503,
+    "end": 40.643,
+    "text": "and"
+  },
+  {
+    "start": 40.683,
+    "end": 41.204,
+    "text": "loudly"
+  },
+  {
+    "start": 41.424,
+    "end": 41.504,
+    "text": "in"
+  },
+  {
+    "start": 41.544,
+    "end": 41.664,
+    "text": "the"
+  },
+  {
+    "start": 41.764,
+    "end": 42.064,
+    "text": "acts"
+  },
+  {
+    "start": 42.164,
+    "end": 42.244,
+    "text": "of"
+  },
+  {
+    "start": 42.324,
+    "end": 42.484,
+    "text": "his"
+  },
+  {
+    "start": 42.544,
+    "end": 42.904,
+    "text": "life."
+  },
+  {
+    "start": 44.324,
+    "end": 44.444,
+    "text": "He"
+  },
+  {
+    "start": 44.464,
+    "end": 44.624,
+    "text": "was"
+  },
+  {
+    "start": 44.704,
+    "end": 45.204,
+    "text": "austere"
+  },
+  {
+    "start": 45.244,
+    "end": 45.444,
+    "text": "with"
+  },
+  {
+    "start": 45.464,
+    "end": 45.984,
+    "text": "himself;"
+  },
+  {
+    "start": 46.784,
+    "end": 47.084,
+    "text": "drank"
+  },
+  {
+    "start": 47.184,
+    "end": 47.444,
+    "text": "gin"
+  },
+  {
+    "start": 47.504,
+    "end": 47.684,
+    "text": "when"
+  },
+  {
+    "start": 47.704,
+    "end": 47.844,
+    "text": "he"
+  },
+  {
+    "start": 47.844,
+    "end": 48.004,
+    "text": "was"
+  },
+  {
+    "start": 48.064,
+    "end": 48.424,
+    "text": "alone,"
+  },
+  {
+    "start": 48.864,
+    "end": 49.004,
+    "text": "to"
+  },
+  {
+    "start": 49.024,
+    "end": 49.624,
+    "text": "mortify"
+  },
+  {
+    "start": 49.684,
+    "end": 49.744,
+    "text": "a"
+  },
+  {
+    "start": 49.784,
+    "end": 50.184,
+    "text": "taste"
+  },
+  {
+    "start": 50.244,
+    "end": 50.404,
+    "text": "for"
+  },
+  {
+    "start": 50.424,
+    "end": 51.104,
+    "text": "vintages;"
+  },
+  {
+    "start": 52.144,
+    "end": 52.264,
+    "text": "and"
+  },
+  {
+    "start": 52.284,
+    "end": 52.504,
+    "text": "though"
+  },
+  {
+    "start": 52.504,
+    "end": 52.625,
+    "text": "he"
+  },
+  {
+    "start": 52.685,
+    "end": 53.065,
+    "text": "enjoyed"
+  },
+  {
+    "start": 53.085,
+    "end": 53.205,
+    "text": "the"
+  },
+  {
+    "start": 53.245,
+    "end": 53.765,
+    "text": "theatre,"
+  },
+  {
+    "start": 54.125,
+    "end": 54.305,
+    "text": "had"
+  },
+  {
+    "start": 54.365,
+    "end": 54.545,
+    "text": "not"
+  },
+  {
+    "start": 54.665,
+    "end": 55.005,
+    "text": "crossed"
+  },
+  {
+    "start": 55.005,
+    "end": 55.125,
+    "text": "the"
+  },
+  {
+    "start": 55.125,
+    "end": 55.465,
+    "text": "doors"
+  },
+  {
+    "start": 55.525,
+    "end": 55.605,
+    "text": "of"
+  },
+  {
+    "start": 55.785,
+    "end": 55.905,
+    "text": "one"
+  },
+  {
+    "start": 56.045,
+    "end": 56.205,
+    "text": "for"
+  },
+  {
+    "start": 56.205,
+    "end": 56.645,
+    "text": "twenty"
+  },
+  {
+    "start": 56.665,
+    "end": 57.105,
+    "text": "years."
+  },
+  {
+    "start": 58.545,
+    "end": 58.705,
+    "text": "But"
+  },
+  {
+    "start": 58.725,
+    "end": 58.825,
+    "text": "he"
+  },
+  {
+    "start": 58.845,
+    "end": 59.005,
+    "text": "had"
+  },
+  {
+    "start": 59.045,
+    "end": 59.125,
+    "text": "an"
+  },
+  {
+    "start": 59.145,
+    "end": 59.665,
+    "text": "approved"
+  },
+  {
+    "start": 59.805,
+    "end": 60.345,
+    "text": "tolerance"
+  },
+  {
+    "start": 60.425,
+    "end": 60.605,
+    "text": "for"
+  },
+  {
+    "start": 60.705,
+    "end": 61.085,
+    "text": "others;"
+  },
+  {
+    "start": 62.085,
+    "end": 62.625,
+    "text": "sometimes"
+  },
+  {
+    "start": 62.665,
+    "end": 63.225,
+    "text": "wondering,"
+  },
+  {
+    "start": 63.565,
+    "end": 63.945,
+    "text": "almost"
+  },
+  {
+    "start": 63.985,
+    "end": 64.145,
+    "text": "with"
+  },
+  {
+    "start": 64.205,
+    "end": 64.566,
+    "text": "envy,"
+  },
+  {
+    "start": 65.246,
+    "end": 65.326,
+    "text": "at"
+  },
+  {
+    "start": 65.386,
+    "end": 65.506,
+    "text": "the"
+  },
+  {
+    "start": 65.526,
+    "end": 65.786,
+    "text": "high"
+  },
+  {
+    "start": 65.866,
+    "end": 66.266,
+    "text": "pressure"
+  },
+  {
+    "start": 66.306,
+    "end": 66.386,
+    "text": "of"
+  },
+  {
+    "start": 66.446,
+    "end": 66.986,
+    "text": "spirits"
+  },
+  {
+    "start": 67.066,
+    "end": 67.646,
+    "text": "involved"
+  },
+  {
+    "start": 67.686,
+    "end": 67.786,
+    "text": "in"
+  },
+  {
+    "start": 67.806,
+    "end": 68.006,
+    "text": "their"
+  },
+  {
+    "start": 68.026,
+    "end": 68.846,
+    "text": "misdeeds;"
+  },
+  {
+    "start": 69.926,
+    "end": 70.066,
+    "text": "and"
+  },
+  {
+    "start": 70.106,
+    "end": 70.206,
+    "text": "in"
+  },
+  {
+    "start": 70.266,
+    "end": 70.426,
+    "text": "any"
+  },
+  {
+    "start": 70.486,
+    "end": 71.166,
+    "text": "extremity"
+  },
+  {
+    "start": 71.486,
+    "end": 72.086,
+    "text": "inclined"
+  },
+  {
+    "start": 72.266,
+    "end": 72.406,
+    "text": "to"
+  },
+  {
+    "start": 72.446,
+    "end": 72.746,
+    "text": "help"
+  },
+  {
+    "start": 72.946,
+    "end": 73.326,
+    "text": "rather"
+  },
+  {
+    "start": 73.326,
+    "end": 73.506,
+    "text": "than"
+  },
+  {
+    "start": 73.586,
+    "end": 73.726,
+    "text": "to"
+  },
+  {
+    "start": 73.766,
+    "end": 74.366,
+    "text": "reprove."
+  },
+  {
+    "start": 76.387,
+    "end": 76.447,
+    "text": "“I"
+  },
+  {
+    "start": 76.567,
+    "end": 77.127,
+    "text": "incline"
+  },
+  {
+    "start": 77.207,
+    "end": 77.367,
+    "text": "to"
+  },
+  {
+    "start": 77.427,
+    "end": 77.947,
+    "text": "Cain’s"
+  },
+  {
+    "start": 77.987,
+    "end": 78.587,
+    "text": "heresy,”"
+  },
+  {
+    "start": 78.827,
+    "end": 78.927,
+    "text": "he"
+  },
+  {
+    "start": 78.987,
+    "end": 79.187,
+    "text": "used"
+  },
+  {
+    "start": 79.207,
+    "end": 79.307,
+    "text": "to"
+  },
+  {
+    "start": 79.327,
+    "end": 79.527,
+    "text": "say"
+  },
+  {
+    "start": 79.587,
+    "end": 80.087,
+    "text": "quaintly:"
+  },
+  {
+    "start": 80.647,
+    "end": 80.727,
+    "text": "“I"
+  },
+  {
+    "start": 80.747,
+    "end": 80.927,
+    "text": "let"
+  },
+  {
+    "start": 81.007,
+    "end": 81.127,
+    "text": "my"
+  },
+  {
+    "start": 81.187,
+    "end": 81.487,
+    "text": "brother"
+  },
+  {
+    "start": 81.507,
+    "end": 81.667,
+    "text": "go"
+  },
+  {
+    "start": 81.727,
+    "end": 81.847,
+    "text": "to"
+  },
+  {
+    "start": 81.867,
+    "end": 81.987,
+    "text": "the"
+  },
+  {
+    "start": 82.007,
+    "end": 82.347,
+    "text": "devil"
+  },
+  {
+    "start": 82.527,
+    "end": 82.627,
+    "text": "in"
+  },
+  {
+    "start": 82.667,
+    "end": 82.847,
+    "text": "his"
+  },
+  {
+    "start": 82.967,
+    "end": 83.127,
+    "text": "own"
+  },
+  {
+    "start": 83.207,
+    "end": 83.467,
+    "text": "way.”"
+  },
+  {
+    "start": 85.707,
+    "end": 85.807,
+    "text": "In"
+  },
+  {
+    "start": 85.847,
+    "end": 86.027,
+    "text": "this"
+  },
+  {
+    "start": 86.067,
+    "end": 86.667,
+    "text": "character,"
+  },
+  {
+    "start": 86.967,
+    "end": 87.087,
+    "text": "it"
+  },
+  {
+    "start": 87.107,
+    "end": 87.247,
+    "text": "was"
+  },
+  {
+    "start": 87.287,
+    "end": 87.828,
+    "text": "frequently"
+  },
+  {
+    "start": 87.868,
+    "end": 88.028,
+    "text": "his"
+  },
+  {
+    "start": 88.068,
+    "end": 88.668,
+    "text": "fortune"
+  },
+  {
+    "start": 88.728,
+    "end": 88.868,
+    "text": "to"
+  },
+  {
+    "start": 88.868,
+    "end": 89.008,
+    "text": "be"
+  },
+  {
+    "start": 89.088,
+    "end": 89.208,
+    "text": "the"
+  },
+  {
+    "start": 89.228,
+    "end": 89.608,
+    "text": "last"
+  },
+  {
+    "start": 89.748,
+    "end": 90.348,
+    "text": "reputable"
+  },
+  {
+    "start": 90.368,
+    "end": 91.108,
+    "text": "acquaintance"
+  },
+  {
+    "start": 91.848,
+    "end": 92.008,
+    "text": "and"
+  },
+  {
+    "start": 92.088,
+    "end": 92.228,
+    "text": "the"
+  },
+  {
+    "start": 92.228,
+    "end": 92.608,
+    "text": "last"
+  },
+  {
+    "start": 92.688,
+    "end": 92.888,
+    "text": "good"
+  },
+  {
+    "start": 92.928,
+    "end": 93.528,
+    "text": "influence"
+  },
+  {
+    "start": 93.868,
+    "end": 93.948,
+    "text": "in"
+  },
+  {
+    "start": 93.988,
+    "end": 94.108,
+    "text": "the"
+  },
+  {
+    "start": 94.128,
+    "end": 94.588,
+    "text": "lives"
+  },
+  {
+    "start": 94.648,
+    "end": 94.728,
+    "text": "of"
+  },
+  {
+    "start": 94.788,
+    "end": 95.568,
+    "text": "downgoing"
+  },
+  {
+    "start": 95.628,
+    "end": 95.888,
+    "text": "men."
+  },
+  {
+    "start": 97.348,
+    "end": 97.508,
+    "text": "And"
+  },
+  {
+    "start": 97.688,
+    "end": 97.828,
+    "text": "to"
+  },
+  {
+    "start": 97.868,
+    "end": 98.148,
+    "text": "such"
+  },
+  {
+    "start": 98.208,
+    "end": 98.308,
+    "text": "as"
+  },
+  {
+    "start": 98.368,
+    "end": 98.788,
+    "text": "these,"
+  },
+  {
+    "start": 99.188,
+    "end": 99.349,
+    "text": "so"
+  },
+  {
+    "start": 99.389,
+    "end": 99.589,
+    "text": "long"
+  },
+  {
+    "start": 99.609,
+    "end": 99.709,
+    "text": "as"
+  },
+  {
+    "start": 99.729,
+    "end": 99.889,
+    "text": "they"
+  },
+  {
+    "start": 99.909,
+    "end": 100.169,
+    "text": "came"
+  },
+  {
+    "start": 100.209,
+    "end": 100.489,
+    "text": "about"
+  },
+  {
+    "start": 100.529,
+    "end": 100.689,
+    "text": "his"
+  },
+  {
+    "start": 100.729,
+    "end": 101.289,
+    "text": "chambers,"
+  },
+  {
+    "start": 101.909,
+    "end": 102.029,
+    "text": "he"
+  },
+  {
+    "start": 102.069,
+    "end": 102.349,
+    "text": "never"
+  },
+  {
+    "start": 102.369,
+    "end": 102.729,
+    "text": "marked"
+  },
+  {
+    "start": 102.789,
+    "end": 102.849,
+    "text": "a"
+  },
+  {
+    "start": 102.889,
+    "end": 103.189,
+    "text": "shade"
+  },
+  {
+    "start": 103.209,
+    "end": 103.289,
+    "text": "of"
+  },
+  {
+    "start": 103.349,
+    "end": 103.829,
+    "text": "change"
+  },
+  {
+    "start": 103.909,
+    "end": 103.989,
+    "text": "in"
+  },
+  {
+    "start": 104.029,
+    "end": 104.209,
+    "text": "his"
+  },
+  {
+    "start": 104.249,
+    "end": 104.769,
+    "text": "demeanour."
+  },
+  {
+    "start": 106.489,
+    "end": 106.629,
+    "text": "No"
+  },
+  {
+    "start": 106.689,
+    "end": 106.989,
+    "text": "doubt"
+  },
+  {
+    "start": 107.089,
+    "end": 107.209,
+    "text": "the"
+  },
+  {
+    "start": 107.209,
+    "end": 107.469,
+    "text": "feat"
+  },
+  {
+    "start": 107.529,
+    "end": 107.669,
+    "text": "was"
+  },
+  {
+    "start": 107.749,
+    "end": 108.029,
+    "text": "easy"
+  },
+  {
+    "start": 108.049,
+    "end": 108.169,
+    "text": "to"
+  },
+  {
+    "start": 108.189,
+    "end": 108.509,
+    "text": "Mr."
+  },
+  {
+    "start": 108.549,
+    "end": 109.009,
+    "text": "Utterson;"
+  },
+  {
+    "start": 109.449,
+    "end": 109.609,
+    "text": "for"
+  },
+  {
+    "start": 109.649,
+    "end": 109.769,
+    "text": "he"
+  },
+  {
+    "start": 109.769,
+    "end": 109.929,
+    "text": "was"
+  },
+  {
+    "start": 109.969,
+    "end": 110.889,
+    "text": "undemonstrative"
+  },
+  {
+    "start": 110.929,
+    "end": 111.01,
+    "text": "at"
+  },
+  {
+    "start": 111.03,
+    "end": 111.15,
+    "text": "the"
+  },
+  {
+    "start": 111.15,
+    "end": 111.57,
+    "text": "best,"
+  },
+  {
+    "start": 112.41,
+    "end": 112.55,
+    "text": "and"
+  },
+  {
+    "start": 112.59,
+    "end": 112.81,
+    "text": "even"
+  },
+  {
+    "start": 112.83,
+    "end": 112.99,
+    "text": "his"
+  },
+  {
+    "start": 113.01,
+    "end": 113.55,
+    "text": "friendship"
+  },
+  {
+    "start": 113.89,
+    "end": 114.15,
+    "text": "seemed"
+  },
+  {
+    "start": 114.15,
+    "end": 114.25,
+    "text": "to"
+  },
+  {
+    "start": 114.25,
+    "end": 114.37,
+    "text": "be"
+  },
+  {
+    "start": 114.41,
+    "end": 114.85,
+    "text": "founded"
+  },
+  {
+    "start": 114.89,
+    "end": 114.97,
+    "text": "in"
+  },
+  {
+    "start": 115.01,
+    "end": 115.07,
+    "text": "a"
+  },
+  {
+    "start": 115.13,
+    "end": 115.55,
+    "text": "similar"
+  },
+  {
+    "start": 115.61,
+    "end": 116.45,
+    "text": "catholicity"
+  },
+  {
+    "start": 116.63,
+    "end": 116.71,
+    "text": "of"
+  },
+  {
+    "start": 116.81,
+    "end": 117.57,
+    "text": "good-nature."
+  },
+  {
+    "start": 119.19,
+    "end": 119.27,
+    "text": "It"
+  },
+  {
+    "start": 119.33,
+    "end": 119.43,
+    "text": "is"
+  },
+  {
+    "start": 119.45,
+    "end": 119.57,
+    "text": "the"
+  },
+  {
+    "start": 119.57,
+    "end": 119.85,
+    "text": "mark"
+  },
+  {
+    "start": 119.93,
+    "end": 120.01,
+    "text": "of"
+  },
+  {
+    "start": 120.05,
+    "end": 120.11,
+    "text": "a"
+  },
+  {
+    "start": 120.13,
+    "end": 120.53,
+    "text": "modest"
+  },
+  {
+    "start": 120.61,
+    "end": 120.91,
+    "text": "man"
+  },
+  {
+    "start": 121.01,
+    "end": 121.15,
+    "text": "to"
+  },
+  {
+    "start": 121.23,
+    "end": 121.67,
+    "text": "accept"
+  },
+  {
+    "start": 121.73,
+    "end": 121.89,
+    "text": "his"
+  },
+  {
+    "start": 121.93,
+    "end": 122.35,
+    "text": "friendly"
+  },
+  {
+    "start": 122.39,
+    "end": 122.891,
+    "text": "circle"
+  },
+  {
+    "start": 123.031,
+    "end": 123.671,
+    "text": "ready-made"
+  },
+  {
+    "start": 123.891,
+    "end": 124.071,
+    "text": "from"
+  },
+  {
+    "start": 124.091,
+    "end": 124.211,
+    "text": "the"
+  },
+  {
+    "start": 124.211,
+    "end": 124.531,
+    "text": "hands"
+  },
+  {
+    "start": 124.551,
+    "end": 124.631,
+    "text": "of"
+  },
+  {
+    "start": 124.671,
+    "end": 125.451,
+    "text": "opportunity;"
+  },
+  {
+    "start": 126.591,
+    "end": 126.711,
+    "text": "and"
+  },
+  {
+    "start": 126.731,
+    "end": 126.951,
+    "text": "that"
+  },
+  {
+    "start": 127.011,
+    "end": 127.171,
+    "text": "was"
+  },
+  {
+    "start": 127.211,
+    "end": 127.331,
+    "text": "the"
+  },
+  {
+    "start": 127.331,
+    "end": 127.751,
+    "text": "lawyer’s"
+  },
+  {
+    "start": 127.791,
+    "end": 128.051,
+    "text": "way."
+  }
+]

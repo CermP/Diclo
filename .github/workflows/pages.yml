@@ -32,6 +32,27 @@ jobs:
           rm -rf webapp/audio/cc-inp
           mkdir -p webapp/audio/cc-inp
           cp -r "Fichiers audio/cc-inp 2026 annales anglais/"* webapp/audio/cc-inp/
+
+      - name: Verify multi-library catalog, PWA assets & artifact size
+        run: |
+          test -f webapp/audio/catalog.json
+          test -f webapp/manifest.webmanifest
+          test -f webapp/sw.js
+          test -f webapp/icons/icon-192.png
+          test -f webapp/icons/icon-512.png
+          test -f webapp/icons/icon-maskable-512.png
+          test -f webapp/icons/apple-touch-icon.png
+          for col in cc-inp discours litterature actualite; do
+            mp3_count=$(find "webapp/audio/$col" -maxdepth 1 -name '*.mp3' | wc -l)
+            json_count=$(find "webapp/audio/$col" -maxdepth 1 -name '*.json' ! -name 'meta.json' | wc -l)
+            echo "Collection $col: $mp3_count mp3, $json_count json"
+            test "$mp3_count" -gt 0
+            test "$json_count" -gt 0
+          done
+          du -sh webapp webapp/audio/*
+          size_mb=$(du -sm webapp | awk '{print $1}')
+          echo "Total webapp artifact size: ${size_mb} MB"
+          test "$size_mb" -lt 950
           
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

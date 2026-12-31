@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="500" height="300" preserveAspectRatio="xMidYMid meet" class="diclo-illo diclo-illo--rituel" role="img" aria-label="Boucle continue géométrique illustrant le rythme écouter, répéter, recommencer.">
+  <title>Le petit rituel</title>
+  <g class="rituel-stage">
+    <path class="rituel-track-bg" d="M 250 150 C 214 78, 96 78, 96 150 C 96 222, 214 222, 250 150 C 286 78, 404 78, 404 150 C 404 222, 286 222, 250 150 Z" fill="none" stroke="#eae7df" stroke-width="11" stroke-linecap="round"/>
+    <path class="rituel-track-edge" d="M 250 150 C 214 78, 96 78, 96 150 C 96 222, 214 222, 250 150 C 286 78, 404 78, 404 150 C 404 222, 286 222, 250 150 Z" fill="none" stroke="rgba(34,34,31,0.18)" stroke-width="1.5"/>
+    <path class="rituel-flow" pathLength="100" d="M 250 150 C 214 78, 96 78, 96 150 C 96 222, 214 222, 250 150 C 286 78, 404 78, 404 150 C 404 222, 286 222, 250 150 Z" fill="none" stroke="#3456d1" stroke-width="8" stroke-linecap="round" stroke-dasharray="22 78" stroke-dashoffset="24"/>
+    <path class="rituel-flow-echo" pathLength="100" d="M 250 150 C 214 78, 96 78, 96 150 C 96 222, 214 222, 250 150 C 286 78, 404 78, 404 150 C 404 222, 286 222, 250 150 Z" fill="none" stroke="#ef7b45" stroke-width="8" stroke-linecap="round" stroke-dasharray="22 78" stroke-dashoffset="74"/>
+    <circle class="rituel-ping rituel-ping--left" cx="154" cy="150" r="14" fill="none" stroke="#3456d1" stroke-width="2.5" stroke-opacity="0"/>
+    <circle class="rituel-ping rituel-ping--right" cx="346" cy="150" r="14" fill="none" stroke="#ef7b45" stroke-width="2.5" stroke-opacity="0"/>
+    <circle class="rituel-hover-ring rituel-hover-ring--left" cx="154" cy="150" r="14" fill="none" stroke="#3456d1" stroke-width="2.5" opacity="0"/>
+    <circle class="rituel-hover-ring rituel-hover-ring--right" cx="346" cy="150" r="14" fill="none" stroke="#ef7b45" stroke-width="2.5" opacity="0"/>
+    <circle class="rituel-click-wave rituel-click-wave--left" cx="154" cy="150" r="14" fill="none" stroke="#3456d1" stroke-width="3" stroke-opacity="0"/>
+    <circle class="rituel-click-wave rituel-click-wave--right" cx="346" cy="150" r="14" fill="none" stroke="#ef7b45" stroke-width="3" stroke-opacity="0"/>
+    <circle class="rituel-pole rituel-pole--left" cx="154" cy="150" r="10" fill="#3456d1"/>
+    <circle class="rituel-pole rituel-pole--right" cx="346" cy="150" r="10" fill="#ef7b45"/>
+  </g>
+</svg>

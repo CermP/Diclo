@@ -138,7 +138,7 @@ body.training-active {
     text-decoration: none;
     letter-spacing: -0.02em;
 }
-.topbar-logo:hover { color: var(--accent); }
+.topbar-logo:hover { color: var(--text-primary); }
 
 .topbar-tabs {
     display: flex;
