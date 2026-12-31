@@ -46,7 +46,7 @@
     <link rel="stylesheet" href="app.css?v=2">
     <link rel="stylesheet" href="design-system.css?v=5">
     <link rel="stylesheet" href="illustrations.css?v=7">
-    <link rel="stylesheet" href="app-design.css?v=5">
+    <link rel="stylesheet" href="app-design.css?v=7">
     <script src="design-system.js?v=5" defer></script>
 </head>
 
@@ -399,6 +399,7 @@
                             </svg></span>
                         <span class="status-text" id="shadowing-status-text">Prêt</span>
                         <span class="countdown hidden" id="countdown-timer">0.0s</span>
+                        <button type="button" class="status-stop-rec-btn hidden" id="btn-finish-recording" title="Terminer l’enregistrement maintenant">Terminer</button>
                     </div>
                     <div class="progress-track">
                         <div class="progress-fill" id="shadowing-progress"></div>
@@ -443,7 +444,10 @@
                                 <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
                                 <line x1="12" x2="12" y1="19" y2="22" />
                             </svg>Votre voix · <span id="comp-segment-label">Segment 1</span></span>
-                        <span id="comp-audio-status" role="status" aria-live="polite">Prêt à réécouter</span>
+                        <div class="comp-header-right">
+                            <span id="comp-audio-status" role="status" aria-live="polite">Prêt à réécouter</span>
+                            <button type="button" class="comp-close-btn" id="comp-close-btn" title="Fermer la comparaison (Échap)" aria-label="Fermer la comparaison">&times;</button>
+                        </div>
                     </div>
                     <div class="comp-waveforms" id="comp-waveforms" aria-label="Comparaison visuelle des ondes vocales">
                         <div class="comp-wave-row" id="comp-wave-row-native" title="Cliquer pour écouter le modèle natif (O)">
@@ -462,15 +466,16 @@
                         </div>
                     </div>
                     <div class="comp-actions">
-                        <button type="button" class="btn btn--ghost btn--sm" id="comp-play-original" title="Écouter le modèle natif (O)">Modèle
+                        <button type="button" class="btn btn--ghost btn--sm" id="comp-play-original" aria-pressed="false" title="Écouter ou mettre en pause le modèle natif (O)">Modèle
                             natif</button>
                         <button type="button" class="btn btn--ghost btn--sm comp-user-btn" id="comp-play-user" aria-pressed="false" title="Écouter ou mettre en pause votre voix (V)">Écouter ma voix</button>
-                        <button type="button" class="btn btn--ghost btn--sm" id="comp-retry-seg">Réessayer</button>
+                        <button type="button" class="btn btn--ghost btn--sm" id="comp-retry-seg" title="Réenregistrer ce passage">Réessayer</button>
+                        <button type="button" class="btn btn--ghost btn--sm" id="comp-next-seg" title="Passer au segment suivant (→)">Suivant →</button>
                     </div>
                 </div>
 
                 <!-- TIMELINE -->
-                <div class="timeline" id="timeline-container" title="Naviguer dans l'audio">
+                <div class="timeline" id="timeline-container">
                     <div class="timeline-track" id="timeline-track" role="slider" tabindex="0" aria-label="Progression"
                         aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
                         <div class="timeline-progress" id="timeline-progress"></div>
@@ -489,13 +494,15 @@
                     <div class="dc-bar">
                         <div class="dc-left-actions">
                             <button type="button" class="dc-btn dc-mic-btn" id="dc-mic-btn"
-                                title="Enregistrer ma voix au micro (M)" aria-label="Activer le micro" aria-pressed="false">
+                                title="Activer le mode Micro (M)" aria-label="Activer le micro" aria-pressed="false">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
                                     <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
                                     <line x1="12" x2="12" y1="19" y2="22" />
                                 </svg>
+                                <span class="dc-mic-label">Micro</span>
+                                <span class="dc-mic-dot" aria-hidden="true"></span>
                             </button>
                         </div>
                         <div class="dc-transport">
@@ -643,6 +650,12 @@
                             <input type="checkbox" id="highlight-word-toggle" checked>
                             <span class="toggle-track"><span class="toggle-knob"></span></span>
                             <span>Surligner mot</span>
+                        </label>
+
+                        <label class="toggle" for="highlight-speaking-toggle">
+                            <input type="checkbox" id="highlight-speaking-toggle">
+                            <span class="toggle-track"><span class="toggle-knob"></span></span>
+                            <span>Surligner à votre tour</span>
                         </label>
 
                         <label class="toggle" for="beep-toggle">
@@ -823,6 +836,12 @@
                     <span>Surligner le mot actuel</span>
                 </label>
 
+                <label class="toggle" for="drawer-highlight-speaking">
+                    <input type="checkbox" id="drawer-highlight-speaking">
+                    <span class="toggle-track"><span class="toggle-knob"></span></span>
+                    <span>Surligner les mots à votre tour</span>
+                </label>
+
                 <label class="toggle" for="drawer-beep">
                     <input type="checkbox" id="drawer-beep">
                     <span class="toggle-track"><span class="toggle-knob"></span></span>
@@ -963,7 +982,7 @@
                         </tr>
                         <tr>
                             <td><kbd>M</kbd></td>
-                            <td>Micro on/off</td>
+                            <td>Mode Micro on/off (et fermer la comparaison)</td>
                         </tr>
                         <tr>
                             <td><kbd>D</kbd></td>
@@ -1037,7 +1056,7 @@
 
     <script src="https://unpkg.com/wavesurfer.js@7/dist/wavesurfer.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/lamejs@1.2.1/lame.min.js"></script>
-    <script src="app.js?v=6"></script>
+    <script src="app.js?v=8"></script>
 </body>
 
 </html>

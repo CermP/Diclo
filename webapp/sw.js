@@ -2,7 +2,7 @@
 // Diclo — Service Worker (App Shell + Offline Audio LRU)
 // ========================================================
 
-const SHELL_CACHE = 'diclo-shell-v3';
+const SHELL_CACHE = 'diclo-shell-v5';
 const MEDIA_CACHE = 'diclo-media-v1';
 const MEDIA_META_KEY = '__diclo_media_lru__';
 const MAX_MEDIA_ENTRIES = 20; // ~10 lessons (mp3 + json pairs)
@@ -18,8 +18,8 @@ const SHELL_ASSETS = [
     './illustrations.css?v=7',
     './index.css?v=2',
     './app.css?v=2',
-    './app-design.css?v=5',
-    './app.js?v=6',
+    './app-design.css?v=7',
+    './app.js?v=8',
     './fonts/instrument-sans-latin.woff2',
     './fonts/instrument-sans-latin-ext.woff2',
     './fonts/ibm-plex-mono-latin.woff2',
@@ -174,13 +174,18 @@ async function handleShellRequest(request) {
         })
         .catch(() => null);
 
-    if (request.mode === 'navigate') {
+    const isLocalDev = self.location.hostname === 'localhost' || self.location.hostname === '127.0.0.1';
+
+    if (request.mode === 'navigate' || isLocalDev) {
         const net = await networkFetch;
         if (net) return net;
         if (cached) return cached;
-        const appFallback = await cache.match('./app.html');
-        if (appFallback) return appFallback;
-        return new Response('Hors ligne', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+        if (request.mode === 'navigate') {
+            const appFallback = await cache.match('./app.html');
+            if (appFallback) return appFallback;
+            return new Response('Hors ligne', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+        }
+        return new Response('Offline', { status: 503 });
     }
 
     if (cached) {

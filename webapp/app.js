@@ -29,6 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const toastContainer = document.getElementById('toast-container');
     function showToast(message, iconSvg = APP_ICONS.info) {
         if (!toastContainer) return;
+        toastContainer.replaceChildren();
         const toast = document.createElement('div');
         toast.className = 'toast';
         toast.innerHTML = `<span class="toast-icon">${iconSvg}</span> <span>${message}</span>`;
@@ -50,6 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
         loopMode: 0,
         hideText: false,
         highlightWord: true,
+        highlightWordSpeaking: false,
         beep: false,
         micRecord: false,
         fontFamily: 'font-sans',
@@ -74,7 +76,8 @@ document.addEventListener('DOMContentLoaded', () => {
             if (parsed.autoNextWord === undefined) {
                 parsed.autoNextWord = false;
             }
-            return { ...defaultSettings, ...parsed };
+            // Mic is always session-scoped (browsers drop MediaStream on reload)
+            return { ...defaultSettings, ...parsed, micRecord: false };
         } catch (e) { return { ...defaultSettings }; }
     }
     function saveSettings(settings) {
@@ -656,6 +659,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const autoNextToggle = document.getElementById('auto-next-toggle');
     const hideTextToggle = document.getElementById('hide-text-toggle');
     const highlightWordToggle = document.getElementById('highlight-word-toggle');
+    const highlightSpeakingToggle = document.getElementById('highlight-speaking-toggle');
     const beepToggle = document.getElementById('beep-toggle');
     const micRecordToggle = document.getElementById('mic-record-toggle');
     const loopPills = document.querySelectorAll('#desktop-controls .loop-pill');
@@ -682,6 +686,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const drawerAutoNext = document.getElementById('drawer-auto-next');
     const drawerHideText = document.getElementById('drawer-hide-text');
     const drawerHighlightWord = document.getElementById('drawer-highlight-word');
+    const drawerHighlightSpeaking = document.getElementById('drawer-highlight-speaking');
     const drawerBeep = document.getElementById('drawer-beep');
     const drawerMic = document.getElementById('drawer-mic');
 
@@ -690,11 +695,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const statusIcon = document.getElementById('status-icon');
     const shadStatusText = document.getElementById('shadowing-status-text');
     const countdownTimer = document.getElementById('countdown-timer');
+    const btnFinishRecording = document.getElementById('btn-finish-recording');
     const comparisonCard = document.getElementById('comparison-card');
     const compSegmentLabel = document.getElementById('comp-segment-label');
+    const compCloseBtn = document.getElementById('comp-close-btn');
     const compPlayOriginalBtn = document.getElementById('comp-play-original');
     const compPlayUserBtn = document.getElementById('comp-play-user');
     const compRetrySegBtn = document.getElementById('comp-retry-seg');
+    const compNextSegBtn = document.getElementById('comp-next-seg');
     const compWaveNativeCanvas = document.getElementById('comp-wave-native');
     const compWaveUserCanvas = document.getElementById('comp-wave-user');
     const compWaveRowNative = document.getElementById('comp-wave-row-native');
@@ -803,10 +811,14 @@ document.addEventListener('DOMContentLoaded', () => {
     let lastUserAudioBlobUrl = null;
     let lastOriginalSegmentSlice = null;
     let isRecordingIntended = false;
+    let activeRecordingFinishFn = null;
     let microphoneRequest = null;
     let microphoneEpoch = 0;
     let recordingGeneration = 0;
     let comparisonPlaybackToken = 0;
+    let activeCompNativeSource = null;
+    let compNativePlayheadRaf = null;
+    let compNativePlaying = false;
     const micFeedback = document.getElementById('mic-feedback');
     const compAudioStatus = document.getElementById('comp-audio-status');
 
@@ -861,7 +873,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function releaseMicrophone() {
         microphoneEpoch++;
-        stopRecording();
+        stopRecording({ discard: true });
         if (audioStream) audioStream.getTracks().forEach(track => track.stop());
         audioStream = null;
         microphoneRequest = null;
@@ -888,11 +900,54 @@ document.addEventListener('DOMContentLoaded', () => {
         return microphoneRequest;
     }
 
-    function resetComparison() {
-        recordingGeneration++;
+    function stopCompNativePlayback({ redraw = true } = {}) {
         comparisonPlaybackToken++;
-        stopRecording();
+        if (compNativePlayheadRaf) {
+            cancelAnimationFrame(compNativePlayheadRaf);
+            compNativePlayheadRaf = null;
+        }
+        if (activeCompNativeSource) {
+            stopBufferSource(activeCompNativeSource);
+            activeCompNativeSource = null;
+        }
+        if (compNativePlaying && shadAudio && !shadIsPlaying) {
+            shadAudio.pause();
+        }
+        compNativePlaying = false;
+        compNativeProgress = -1;
+        compWaveRowNative?.classList.remove('is-playing');
+        if (compPlayOriginalBtn) {
+            compPlayOriginalBtn.textContent = 'Modèle natif';
+            compPlayOriginalBtn.setAttribute('aria-pressed', 'false');
+        }
+        if (redraw) {
+            drawWaveformCanvas(compWaveNativeCanvas, compNativePeaks, '--accent', -1);
+        }
+    }
+
+    function stopComparisonPlayback({ resetStatus = true, redraw = true } = {}) {
+        stopCompNativePlayback({ redraw });
         stopCompUserPlayhead();
+        if (userAudio && !userAudio.paused) {
+            userAudio.pause();
+        }
+        compUserProgress = -1;
+        compWaveRowUser?.classList.remove('is-playing');
+        if (compPlayUserBtn) {
+            compPlayUserBtn.textContent = 'Écouter ma voix';
+            compPlayUserBtn.setAttribute('aria-pressed', 'false');
+        }
+        if (redraw) {
+            drawWaveformCanvas(compWaveUserCanvas, compUserPeaks, '--illo-signal', -1);
+        }
+        if (resetStatus && compAudioStatus) {
+            compAudioStatus.textContent = 'Prêt à réécouter';
+        }
+    }
+
+    function resetComparison() {
+        stopRecording({ discard: true });
+        stopComparisonPlayback({ resetStatus: false, redraw: false });
         if (userAudio) { userAudio.pause(); userAudio.removeAttribute('src'); userAudio.load(); }
         if (lastUserAudioBlobUrl) URL.revokeObjectURL(lastUserAudioBlobUrl);
         lastUserAudioBlobUrl = null;
@@ -904,10 +959,9 @@ document.addEventListener('DOMContentLoaded', () => {
         compUserDuration = 0;
         compNativeProgress = -1;
         compUserProgress = -1;
-        compWaveRowNative?.classList.remove('is-playing');
-        compWaveRowUser?.classList.remove('is-playing');
         if (compNativeDur) compNativeDur.textContent = '--s';
         if (compUserDur) compUserDur.textContent = '--s';
+        if (compAudioStatus) compAudioStatus.textContent = 'Prêt à réécouter';
         comparisonCard?.classList.add('hidden');
     }
 
@@ -1088,12 +1142,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
     async function startRecording(segmentIndex, playback = playbackGeneration) {
         if (!isMicEnabled()) return;
+        const seg = shadSegments[segmentIndex];
+        if (!seg) return;
         isRecordingIntended = true;
         try {
             const stream = await ensureMicrophone();
             if (!stream || !isRecordingIntended || !shadIsPlaying || playback !== playbackGeneration) return;
             const generation = recordingGeneration;
-            const originalSlice = { start: shadSegments[segmentIndex].start, end: shadSegments[segmentIndex].end };
+            const originalSlice = userSettings.granularity === 'word'
+                ? getSegmentWordBounds(seg)
+                : { start: seg.start, end: seg.end };
             const chunks = [];
             const mimeType = (typeof MediaRecorder.isTypeSupported === 'function' && MediaRecorder.isTypeSupported('audio/webm;codecs=opus'))
                 ? 'audio/webm;codecs=opus'
@@ -1103,9 +1161,12 @@ document.addEventListener('DOMContentLoaded', () => {
             mediaRecorder = recorder;
             recorder.ondataavailable = (e) => { if (e.data.size > 0) chunks.push(e.data); };
             recorder.onstop = () => {
-                if (generation !== recordingGeneration) return;
+                if (generation !== recordingGeneration || !isMicEnabled()) return;
                 const blob = new Blob(chunks, { type: recorder.mimeType || mimeType || 'audio/webm' });
-                if (!blob.size) { setMicFeedback('Aucun son enregistré. Activez le micro puis réessayez.', 'error'); return; }
+                if (!blob.size) {
+                    showToast('Enregistrement trop court — réessayez', APP_ICONS.warning);
+                    return;
+                }
                 if (lastUserAudioBlobUrl) URL.revokeObjectURL(lastUserAudioBlobUrl);
                 lastUserAudioBlobUrl = URL.createObjectURL(blob);
                 if (userAudio) { userAudio.src = lastUserAudioBlobUrl; userAudio.load(); }
@@ -1113,14 +1174,21 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (comparisonCard && compSegmentLabel) {
                     lastRecordedSegmentIndex = segmentIndex;
                     compSegmentLabel.textContent = `Segment ${segmentIndex + 1}`;
+                    if (compNextSegBtn) {
+                        compNextSegBtn.disabled = getNextSegmentIndex(segmentIndex) >= shadSegments.length;
+                    }
                     comparisonCard.classList.remove('hidden');
+                    if (toastContainer) toastContainer.replaceChildren();
                     if (compAudioStatus) compAudioStatus.textContent = 'Prêt à réécouter';
                     setMicFeedback('');
+                    if (!shadIsPlaying && shadStatusText) {
+                        shadStatusText.textContent = 'Enregistrement prêt — comparez votre voix';
+                    }
                     prepareComparisonWaveforms(originalSlice, blob, generation);
                 }
             };
             recorder.start();
-            setMicFeedback('Enregistrement en cours. Répétez à voix haute.');
+            setMicFeedback('');
         } catch (err) {
             console.warn("Micro:", err);
             syncMicToggle(false);
@@ -1131,49 +1199,108 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    function stopRecording() {
+    function stopRecording({ discard = false } = {}) {
+        if (discard) recordingGeneration++;
         isRecordingIntended = false;
+        activeRecordingFinishFn = null;
+        if (btnFinishRecording) btnFinishRecording.classList.add('hidden');
         if (mediaRecorder && mediaRecorder.state === 'recording') {
             try { mediaRecorder.stop(); } catch (e) {}
         }
     }
 
+    if (btnFinishRecording) {
+        btnFinishRecording.addEventListener('click', () => {
+            if (typeof activeRecordingFinishFn === 'function') activeRecordingFinishFn();
+        });
+    }
+
     if (compPlayOriginalBtn) {
         compPlayOriginalBtn.addEventListener('click', async () => {
-            if (lastOriginalSegmentSlice && shadAudio) {
-                stopShadowing();
-                userAudio?.pause();
-                const token = ++comparisonPlaybackToken;
-                const slice = { ...lastOriginalSegmentSlice };
-                const sliceSpan = Math.max(0.05, slice.end - slice.start);
-                shadAudio.currentTime = slice.start;
-                try { await shadAudio.play(); } catch (err) {
-                    if (compAudioStatus) compAudioStatus.textContent = 'Lecture impossible. Réessayez.';
+            if (compNativePlaying) {
+                stopComparisonPlayback({ resetStatus: true });
+                return;
+            }
+            if (!lastOriginalSegmentSlice || !shadAudio) return;
+            if (shadIsPlaying) stopShadowing();
+            stopComparisonPlayback({ resetStatus: false, redraw: true });
+            const token = ++comparisonPlaybackToken;
+            const slice = { ...lastOriginalSegmentSlice };
+            const speed = parseFloat(userSettings.speed) || 1.0;
+
+            const markNativeStopped = () => {
+                if (token !== comparisonPlaybackToken) return;
+                compNativePlaying = false;
+                activeCompNativeSource = null;
+                if (compNativePlayheadRaf) {
+                    cancelAnimationFrame(compNativePlayheadRaf);
+                    compNativePlayheadRaf = null;
+                }
+                compNativeProgress = -1;
+                compWaveRowNative?.classList.remove('is-playing');
+                compPlayOriginalBtn.textContent = 'Modèle natif';
+                compPlayOriginalBtn.setAttribute('aria-pressed', 'false');
+                drawWaveformCanvas(compWaveNativeCanvas, compNativePeaks, '--accent', -1);
+                if (compAudioStatus) compAudioStatus.textContent = 'Prêt à réécouter';
+            };
+
+            compNativePlaying = true;
+            compWaveRowNative?.classList.add('is-playing');
+            compPlayOriginalBtn.textContent = 'Pause modèle';
+            compPlayOriginalBtn.setAttribute('aria-pressed', 'true');
+            if (compAudioStatus) compAudioStatus.textContent = 'Écoute du modèle';
+
+            // Primary: Web Audio API for sample-accurate slice playback (no bleed in Mots mode)
+            const buffer = await getReadyAudioBuffer();
+            if (token !== comparisonPlaybackToken) return;
+            if (buffer) {
+                const handle = await playBufferSlice(buffer, slice.start, slice.end, speed, () => {
+                    markNativeStopped();
+                });
+                if (token !== comparisonPlaybackToken) {
+                    if (handle) stopBufferSource(handle.source);
                     return;
                 }
-                compWaveRowNative?.classList.add('is-playing');
-                if (compAudioStatus) compAudioStatus.textContent = 'Écoute du modèle';
-                const stopAt = () => {
-                    if (token !== comparisonPlaybackToken) {
-                        compNativeProgress = -1;
-                        compWaveRowNative?.classList.remove('is-playing');
-                        redrawComparisonWaveforms();
-                        return;
-                    }
-                    const ratio = Math.max(0, Math.min(1, (shadAudio.currentTime - slice.start) / sliceSpan));
-                    compNativeProgress = ratio;
-                    drawWaveformCanvas(compWaveNativeCanvas, compNativePeaks, '--accent', compNativeProgress);
-                    if (shadAudio.currentTime >= slice.end || shadAudio.paused) {
-                        shadAudio.pause();
-                        compNativeProgress = -1;
-                        compWaveRowNative?.classList.remove('is-playing');
-                        drawWaveformCanvas(compWaveNativeCanvas, compNativePeaks, '--accent', -1);
-                        if (compAudioStatus) compAudioStatus.textContent = 'Prêt à réécouter';
-                    }
-                    else requestAnimationFrame(stopAt);
-                };
-                requestAnimationFrame(stopAt);
+                if (handle) {
+                    activeCompNativeSource = handle.source;
+                    const ctx = getPlaybackAudioCtx();
+                    const wallDuration = Math.max(0.03, handle.bufDuration / handle.rate);
+                    const tickWebAudio = () => {
+                        if (token !== comparisonPlaybackToken || !compNativePlaying) return;
+                        const elapsed = ctx ? Math.max(0, ctx.currentTime - handle.startedAt) : 0;
+                        compNativeProgress = Math.max(0, Math.min(1, elapsed / wallDuration));
+                        drawWaveformCanvas(compWaveNativeCanvas, compNativePeaks, '--accent', compNativeProgress);
+                        if (compNativeProgress < 1) {
+                            compNativePlayheadRaf = requestAnimationFrame(tickWebAudio);
+                        }
+                    };
+                    compNativePlayheadRaf = requestAnimationFrame(tickWebAudio);
+                    return;
+                }
             }
+
+            // Fallback: HTMLAudioElement
+            const sliceSpan = Math.max(0.05, slice.end - slice.start);
+            shadAudio.playbackRate = speed;
+            shadAudio.currentTime = slice.start;
+            try { await shadAudio.play(); } catch (err) {
+                markNativeStopped();
+                if (compAudioStatus) compAudioStatus.textContent = 'Lecture impossible. Réessayez.';
+                return;
+            }
+            const stopAt = () => {
+                if (token !== comparisonPlaybackToken || !compNativePlaying) return;
+                const ratio = Math.max(0, Math.min(1, (shadAudio.currentTime - slice.start) / sliceSpan));
+                compNativeProgress = ratio;
+                drawWaveformCanvas(compWaveNativeCanvas, compNativePeaks, '--accent', compNativeProgress);
+                if (shadAudio.currentTime >= slice.end || shadAudio.paused) {
+                    shadAudio.pause();
+                    markNativeStopped();
+                } else {
+                    compNativePlayheadRaf = requestAnimationFrame(stopAt);
+                }
+            };
+            compNativePlayheadRaf = requestAnimationFrame(stopAt);
         });
     }
     if (compWaveRowNative) compWaveRowNative.addEventListener('click', () => compPlayOriginalBtn?.click());
@@ -1182,11 +1309,8 @@ document.addEventListener('DOMContentLoaded', () => {
         compPlayUserBtn.addEventListener('click', async () => {
             if (!userAudio || !lastUserAudioBlobUrl) return;
             if (!userAudio.paused) { userAudio.pause(); return; }
-            stopShadowing();
-            comparisonPlaybackToken++;
-            compNativeProgress = -1;
-            compWaveRowNative?.classList.remove('is-playing');
-            redrawComparisonWaveforms();
+            if (shadIsPlaying) stopShadowing();
+            stopCompNativePlayback({ redraw: true });
             userAudio.currentTime = 0;
             try { await userAudio.play(); } catch (err) {
                 if (compAudioStatus) compAudioStatus.textContent = 'Lecture impossible. Réessayez.';
@@ -1199,7 +1323,9 @@ document.addEventListener('DOMContentLoaded', () => {
             compPlayUserBtn.textContent = playing ? 'Pause ma voix' : 'Écouter ma voix';
             compPlayUserBtn.setAttribute('aria-pressed', String(playing));
         }
-        if (compAudioStatus) compAudioStatus.textContent = playing ? 'Écoute de votre voix' : 'Prêt à réécouter';
+        if (compAudioStatus && !compNativePlaying) {
+            compAudioStatus.textContent = playing ? 'Écoute de votre voix' : 'Prêt à réécouter';
+        }
         compWaveRowUser?.classList.toggle('is-playing', Boolean(playing));
         stopCompUserPlayhead();
         if (playing) {
@@ -1221,9 +1347,27 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
     if (userAudio) ['play', 'pause', 'ended'].forEach(event => userAudio.addEventListener(event, updateUserPlayback));
+    if (compCloseBtn) {
+        compCloseBtn.addEventListener('click', () => resetComparison());
+    }
     if (compRetrySegBtn) {
         compRetrySegBtn.addEventListener('click', () => {
-            if (lastRecordedSegmentIndex >= 0) { jumpToSegment(lastRecordedSegmentIndex); startShadowing(); }
+            const targetIdx = lastRecordedSegmentIndex;
+            resetComparison();
+            if (targetIdx >= 0 && targetIdx < shadSegments.length) {
+                jumpToSegment(targetIdx);
+                startShadowing();
+            }
+        });
+    }
+    if (compNextSegBtn) {
+        compNextSegBtn.addEventListener('click', () => {
+            const nextIdx = getNextSegmentIndex(lastRecordedSegmentIndex);
+            resetComparison();
+            if (nextIdx >= 0 && nextIdx < shadSegments.length) {
+                jumpToSegment(nextIdx);
+                startShadowing();
+            }
         });
     }
 
@@ -1300,6 +1444,12 @@ document.addEventListener('DOMContentLoaded', () => {
         if (drawerHighlightWord) drawerHighlightWord.checked = checked;
     }
 
+    function syncHighlightWordSpeaking(checked) {
+        const isChecked = Boolean(checked);
+        if (highlightSpeakingToggle) highlightSpeakingToggle.checked = isChecked;
+        if (drawerHighlightSpeaking) drawerHighlightSpeaking.checked = isChecked;
+    }
+
     function syncBeep(checked) {
         if (beepToggle) beepToggle.checked = checked;
         if (drawerBeep) drawerBeep.checked = checked;
@@ -1312,7 +1462,9 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!btn) return;
             btn.classList.toggle('is-active', checked);
             btn.setAttribute('aria-pressed', String(checked));
-            btn.setAttribute('aria-label', checked ? 'Désactiver le micro' : 'Activer le micro');
+            const label = checked ? 'Désactiver le mode Micro (M)' : 'Activer le mode Micro (M)';
+            btn.setAttribute('aria-label', label);
+            btn.title = label;
         });
     }
 
@@ -1359,6 +1511,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         syncHideText(userSettings.hideText);
         syncHighlightWord(userSettings.highlightWord !== false);
+        syncHighlightWordSpeaking(Boolean(userSettings.highlightWordSpeaking));
         syncBeep(userSettings.beep);
         syncMicToggle(userSettings.micRecord);
         syncLoopUI(userSettings.loopMode);
@@ -1495,6 +1648,17 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    // Highlight word during speaking phase (rhythm guide)
+    [highlightSpeakingToggle, drawerHighlightSpeaking].forEach(el => {
+        if (el) el.addEventListener('change', () => {
+            const checked = Boolean(el.checked);
+            syncHighlightWordSpeaking(checked);
+            userSettings.highlightWordSpeaking = checked;
+            saveSettings(userSettings);
+            if (!checked) clearActiveWordHighlight();
+        });
+    });
+
     // Beep
     [beepToggle, drawerBeep].forEach(el => {
         if (el) el.addEventListener('change', () => {
@@ -1506,19 +1670,17 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Mic
-    async function handleMicToggle(checked) {
+    async function handleMicToggle(checked, { silent = false } = {}) {
+        const hadMicOrCard = Boolean(audioStream) || Boolean(userSettings.micRecord) || Boolean(comparisonCard && !comparisonCard.classList.contains('hidden'));
         syncMicToggle(checked);
         userSettings.micRecord = checked;
         saveSettings(userSettings);
         if (checked) {
-            setMicFeedback('Autorisez le micro pour enregistrer votre répétition.');
+            setMicFeedback('');
             try {
                 const stream = await ensureMicrophone();
-                if (stream) {
-                    syncAutoPause(true);
-                    userSettings.autoPause = true;
-                    saveSettings(userSettings);
-                    setMicFeedback('Micro prêt. Votre voix sera enregistrée pendant la pause.');
+                if (stream && isMicEnabled()) {
+                    if (!silent) showToast('Micro activé — répétez pendant la pause', APP_ICONS.mic);
                 }
             } catch (e) {
                 syncMicToggle(false);
@@ -1528,8 +1690,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 setMicFeedback(microphoneErrorMessage(e), 'error');
             }
         } else {
+            const wasRecordingActive = Boolean(activeRecordingFinishFn);
             releaseMicrophone();
+            resetComparison();
+            if (wasRecordingActive && shadIsPlaying) {
+                stopShadowing();
+            }
             setMicFeedback('');
+            if (!silent && hadMicOrCard) {
+                showToast('Micro désactivé', APP_ICONS.info);
+            }
         }
     }
 
@@ -1570,6 +1740,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Granularity
     function handleGranularityChange(gran) {
+        resetComparison();
         syncGranularityUI(gran);
         userSettings.granularity = gran;
         if (gran === 'word') {
@@ -3208,7 +3379,8 @@ document.addEventListener('DOMContentLoaded', () => {
         lessonLoadGeneration++;
         if (libraryStartBtn) { libraryStartBtn.disabled = false; libraryStartBtn.textContent = "Commencer l'entraînement"; }
         stopShadowing();
-        handleMicToggle(false);
+        handleMicToggle(false, { silent: true });
+        resetComparison();
         userAudio?.pause();
         viewPlayer.classList.add('hidden');
         viewLibrary.classList.remove('hidden');
@@ -3846,6 +4018,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const bounds = getWordPlaybackBounds(globalIdx);
         if (bounds.end <= bounds.start) return;
         if (shadIsPlaying) stopShadowing();
+        stopComparisonPlayback({ resetStatus: true });
         stopWordSnippet(true);
         const token = ++wordSnippetToken;
         if (wSpan) {
@@ -3946,8 +4119,58 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    function updateSpeakingWordHighlight(segmentIndex, virtualTime, isRecording = false) {
+        if (!userSettings.highlightWordSpeaking) return;
+        const seg = shadSegments[segmentIndex];
+        if (!seg || !seg.words) return;
+
+        let activeWordIdx = -1;
+        if (virtualTime < seg.end) {
+            for (let i = seg.words.length - 1; i >= 0; i--) {
+                const word = seg.words[i];
+                if (!isSpokenWord(word)) continue;
+                if (virtualTime >= word.start && virtualTime < word.end) {
+                    activeWordIdx = i;
+                    break;
+                }
+            }
+            // Bridge tiny WhisperX inter-word quantization gaps (<= 140ms) for smooth pacing,
+            // while preserving genuine pauses (commas, breaths, sentence transitions).
+            if (activeWordIdx === -1) {
+                for (let i = 0; i < seg.words.length; i++) {
+                    const word = seg.words[i];
+                    if (!isSpokenWord(word)) continue;
+                    if (virtualTime < word.end) break;
+                    let nextSpoken = null;
+                    for (let j = i + 1; j < seg.words.length; j++) {
+                        if (isSpokenWord(seg.words[j])) { nextSpoken = seg.words[j]; break; }
+                    }
+                    if (nextSpoken && virtualTime < nextSpoken.start && (nextSpoken.start - word.end) <= 0.14) {
+                        activeWordIdx = i;
+                        break;
+                    }
+                }
+            }
+        }
+
+        if (activeWordIdx >= 0 && activeWordIdx < lastHighlightPosition) return;
+        if (activeWordIdx >= 0) lastHighlightPosition = activeWordIdx;
+        if (activeWordIdx === lastActiveWordIdx) return;
+        lastActiveWordIdx = activeWordIdx;
+
+        const currentSegEl = document.querySelector(`.segment-span[data-index="${segmentIndex}"]`);
+        if (!currentSegEl) return;
+        currentSegEl.querySelectorAll('.word-span').forEach((wEl, idx) => {
+            const isCurrent = idx === activeWordIdx;
+            wEl.classList.toggle('is-speaking-word', isCurrent);
+            wEl.classList.toggle('is-recording-word', isCurrent && isRecording);
+        });
+    }
+
     function clearActiveWordHighlight() {
-        document.querySelectorAll('.word-span.is-active-word').forEach(el => el.classList.remove('is-active-word'));
+        document.querySelectorAll('.word-span.is-active-word, .word-span.is-speaking-word, .word-span.is-recording-word').forEach(el => {
+            el.classList.remove('is-active-word', 'is-speaking-word', 'is-recording-word');
+        });
         lastActiveWordIdx = -1;
         lastHighlightPosition = -1;
     }
@@ -4141,6 +4364,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function jumpToSegment(index) {
         closeDicoPopover();
+        if (lastRecordedSegmentIndex !== -1 && index !== lastRecordedSegmentIndex) {
+            resetComparison();
+        }
         shadCurrentSegmentIndex = index;
         segmentLoopCounter = 0;
         if (index > 0 || getLessonProgress(currentLessonId)) {
@@ -4150,25 +4376,30 @@ document.addEventListener('DOMContentLoaded', () => {
         else highlightSegment(index);
     }
 
-    function stopShadowing() {
+    function stopShadowing({ keepRecording = false, statusLabel = 'En pause', statusIconSvg = APP_ICONS.pause } = {}) {
         stopWordSnippet(false);
         if (activeSegmentSource) {
             stopBufferSource(activeSegmentSource);
             activeSegmentSource = null;
         }
         playbackGeneration++;
-        comparisonPlaybackToken++;
         shadIsPlaying = false;
         updatePlayButtonUI(false);
         shadAudio.pause();
         cancelAnimationFrame(shadAnimFrame);
         stopTimeUpdater();
-        stopRecording();
+        if (!keepRecording) {
+            stopRecording({ discard: true });
+            stopComparisonPlayback({ resetStatus: true });
+        } else {
+            activeRecordingFinishFn = null;
+            if (btnFinishRecording) btnFinishRecording.classList.add('hidden');
+        }
         clearActiveWordHighlight();
         if (shadStatus) {
             shadStatus.className = 'status-bar';
-            shadStatusText.textContent = 'En pause';
-            if (statusIcon) statusIcon.innerHTML = APP_ICONS.pause;
+            shadStatusText.textContent = statusLabel;
+            if (statusIcon) statusIcon.innerHTML = statusIconSvg;
             shadProgress.style.width = '0%';
             countdownTimer.classList.add('hidden');
         }
@@ -4176,8 +4407,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function startShadowing() {
         stopWordSnippet(false);
-        comparisonPlaybackToken++;
-        userAudio?.pause();
+        stopComparisonPlayback({ resetStatus: true });
+        if (isMicEnabled() && comparisonCard && !comparisonCard.classList.contains('hidden')) {
+            resetComparison();
+        }
         if (shadCurrentSegmentIndex >= shadSegments.length) shadCurrentSegmentIndex = 0;
         shadIsPlaying = true;
         updatePlayButtonUI(true);
@@ -4221,7 +4454,6 @@ document.addEventListener('DOMContentLoaded', () => {
             const rawEnd = isWordMode ? wordBounds.end : seg.end;
             return Number.isFinite(shadAudio.duration) ? Math.min(shadAudio.duration, rawEnd) : rawEnd;
         };
-        lastOriginalSegmentSlice = { start: playStart, end: getPlayEnd() };
         highlightSegment(index);
 
         shadStatus.className = "status-bar state-listening";
@@ -4260,7 +4492,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (buffer) {
                     const speed = parseFloat(userSettings.speed) || 1.0;
                     const endSec = Math.min(buffer.duration, wordBounds.end);
-                    lastOriginalSegmentSlice = { start: playStart, end: endSec };
                     if (shadAudio.readyState >= 1) shadAudio.currentTime = playStart;
                     updateTimelineUI();
                     updateActiveWordHighlight(index, seg.start);
@@ -4305,7 +4536,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (!shadIsPlaying || generation !== playbackGeneration || started) return;
                 started = true;
                 try {
-                    lastOriginalSegmentSlice = { start: playStart, end: getPlayEnd() };
                     shadAudio.currentTime = playStart;
                     const seekApplied = Math.abs(shadAudio.currentTime - playStart) <= 0.08;
                     const playPromise = shadAudio.play();
@@ -4353,6 +4583,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function doSpeakingPhase(seg, index, generation) {
         if (!shadIsPlaying || generation !== playbackGeneration) return;
+        clearActiveWordHighlight();
         playBeep();
         const isRecording = isMicEnabled();
         if (isRecording) {
@@ -4360,32 +4591,56 @@ document.addEventListener('DOMContentLoaded', () => {
             shadStatus.className = "status-bar state-recording";
             shadStatusText.textContent = "À vous ! (Enregistrement)";
             if (statusIcon) statusIcon.innerHTML = APP_ICONS.mic;
+            if (btnFinishRecording) btnFinishRecording.classList.remove('hidden');
         } else {
             shadStatus.className = "status-bar state-speaking";
             shadStatusText.textContent = "À vous !";
             if (statusIcon) statusIcon.innerHTML = APP_ICONS.speaker;
+            if (btnFinishRecording) btnFinishRecording.classList.add('hidden');
         }
         countdownTimer.classList.remove('hidden');
         const mult = parseFloat(userSettings.pauseMult);
-        const duration = Math.max(1.0, (seg.end - seg.start) * mult);
+        const segSpan = Math.max(0.05, seg.end - seg.start);
+        const duration = Math.max(1.0, segSpan * mult);
+        const speed = parseFloat(userSettings.speed) || 1.0;
+        const speakingPaceSec = Math.min(segSpan / speed, duration);
         const pauseStartTime = performance.now();
         const pauseDurationMs = duration * 1000;
+
+        const finishRecordingNow = () => {
+            if (!shadIsPlaying || generation !== playbackGeneration || !isMicEnabled()) return;
+            cancelAnimationFrame(shadAnimFrame);
+            clearActiveWordHighlight();
+            stopRecording({ discard: false });
+            shadProgress.style.width = '0%';
+            countdownTimer.classList.add('hidden');
+            stopShadowing({
+                keepRecording: true,
+                statusLabel: 'Enregistrement prêt — comparez votre voix',
+                statusIconSvg: APP_ICONS.mic
+            });
+        };
+        activeRecordingFinishFn = isRecording ? finishRecordingNow : null;
 
         const updateProgress = () => {
             if (!shadIsPlaying || generation !== playbackGeneration) return;
             const elapsed = performance.now() - pauseStartTime;
             shadProgress.style.width = Math.min(100, (elapsed / pauseDurationMs) * 100) + '%';
             countdownTimer.textContent = Math.max(0, (pauseDurationMs - elapsed) / 1000).toFixed(1) + 's';
+            if (userSettings.highlightWordSpeaking) {
+                const virtualTime = seg.start + ((elapsed / 1000) / speakingPaceSec) * segSpan;
+                updateSpeakingWordHighlight(index, virtualTime, isRecording);
+            }
             if (elapsed < pauseDurationMs) {
                 shadAnimFrame = requestAnimationFrame(updateProgress);
             } else {
-                stopRecording();
-                shadProgress.style.width = '0%';
-                countdownTimer.classList.add('hidden');
+                clearActiveWordHighlight();
                 if (isRecording) {
-                    stopShadowing();
+                    finishRecordingNow();
                     return;
                 }
+                shadProgress.style.width = '0%';
+                countdownTimer.classList.add('hidden');
                 segmentLoopCounter++;
                 let shouldRepeat = false;
                 if (loopMode === -1) shouldRepeat = true;
@@ -4427,6 +4682,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (settingsModal && !settingsModal.classList.contains('hidden')) { closeModal(settingsModal); return; }
             if (!shortcutsModal.classList.contains('hidden')) { closeModal(shortcutsModal); return; }
             if (shadIsPlaying) { stopShadowing(); return; }
+            if (comparisonCard && !comparisonCard.classList.contains('hidden')) { resetComparison(); return; }
             return;
         }
 
