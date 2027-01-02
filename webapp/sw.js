@@ -2,7 +2,7 @@
 // Diclo — Service Worker (App Shell + Offline Audio LRU)
 // ========================================================
 
-const SHELL_CACHE = 'diclo-shell-v5';
+const SHELL_CACHE = 'diclo-shell-v6';
 const MEDIA_CACHE = 'diclo-media-v1';
 const MEDIA_META_KEY = '__diclo_media_lru__';
 const MAX_MEDIA_ENTRIES = 20; // ~10 lessons (mp3 + json pairs)
@@ -17,8 +17,8 @@ const SHELL_ASSETS = [
     './design-system.js?v=5',
     './illustrations.css?v=7',
     './index.css?v=2',
-    './app.css?v=2',
-    './app-design.css?v=7',
+    './app.css?v=3',
+    './app-design.css?v=8',
     './app.js?v=8',
     './fonts/instrument-sans-latin.woff2',
     './fonts/instrument-sans-latin-ext.woff2',

@@ -1033,7 +1033,6 @@ kbd {
     background: var(--amber-dim);
     color: var(--amber);
     box-shadow: 0 0 0 1px rgba(212,169,83,0.3);
-    font-weight: 500;
 }
 .segment-span.future { color: var(--text-secondary); }
 .segment-span.is-starred::after {
@@ -1074,10 +1073,9 @@ kbd {
 .word-span.is-active-word {
     background: var(--accent-dim);
     color: #fff !important;
-    font-weight: 600;
     box-shadow: 0 0 0 1.5px var(--accent);
     border-radius: 3px;
-    transition: all 0.06s;
+    transition: background 0.06s, color 0.06s;
 }
 
 .word-span.is-playing-snippet {

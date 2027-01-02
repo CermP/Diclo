@@ -110,7 +110,7 @@ button, input, select { font-family: var(--font-ui); }
 .segment-span:hover { background: var(--accent-dim); }
 .segment-span.active { color: var(--text-primary); background: var(--accent-dim); box-shadow: none; }
 .word-span.is-active-word { color: var(--button-text) !important; background: var(--accent); box-shadow: none; }
-.word-span.is-speaking-word { color: var(--button-text) !important; background: var(--green); font-weight: 600; border-radius: 3px; box-shadow: none; transition: background .06s, color .06s; }
+.word-span.is-speaking-word { color: var(--button-text) !important; background: var(--green); border-radius: 3px; box-shadow: none; transition: background .06s, color .06s; }
 .word-span.is-speaking-word.is-recording-word { background: var(--illo-signal-strong); }
 .text-display.text-hidden .word-span.is-active-word,
 .text-display.text-hidden .word-span.is-speaking-word { color: transparent !important; background: transparent !important; }
